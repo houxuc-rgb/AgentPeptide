@@ -1,0 +1,169 @@
+#  PHASE 4 / #4 CONDITION COPY: t_nf = 0.60 (AUDIT 57, pre-registered 2026-11-28).
+#  IDENTICAL to agent_claude_sonnet55.toml except ONE line: harness_config now names
+#  harness_released_nf060.toml instead of harness_released.toml.  Nothing else differs --
+#  verify with:  diff <(tail -n +2 agent_claude_sonnet55.toml) <(tail -n +6 THIS_FILE)
+#  The threshold lives in the harness config, so this file carries no threshold of its own.
+#  conservative  --- ONE SET OF VALUES FOR THE POLICY AXES, nothing more.
+#
+#  Read by experiments/harness/optimizers/agent.py::load_agent_config.
+#
+#  Why this file exists separately from harness_released.toml: PREREGISTRATION.md section 2 pins
+#  harness_released.toml by sha256 (1c31621c...bff54ac).  Appending agent keys there would change
+#  that hash and void the pin.  The agent axes therefore live here and point at the harness config
+#  by relative path; the manifest records BOTH files' sha256.
+#
+#  There is no `condition` switch in the code.  conservative and aggressive differ ONLY in the
+#  [policy] values below.  If a future difference cannot be expressed as an axis value, that is a
+#  signal to add an axis -- not an `if label == ...` branch.
+
+[agent]
+purpose = "production"
+harness_config = "harness_released_nf060.toml"
+# Mandatory, no default (CLAUDE.md constraint 3).  AGENTP_SEED overrides and is recorded.
+seed = 0
+# Hard cap on cache-MISS predictor forwards for the whole run.  Exceeding it RAISES
+# BudgetExhausted and aborts; it is never logged-and-continued.  Leave absent for unlimited.
+# predictor_limit = 2000
+
+[policy]
+label = "conservative"
+
+# --- proposer: who proposes the edit -------------------------------------------------------
+#   "llm"   the controller model names operation + position + residue; the edit is then APPLIED
+#           deterministically by tools.mutation, and the resulting sequence is re-diffed.  The
+#           model's self-reported edit is never trusted as the record (AUDIT 14.2: 12 documented
+#           disagreements between the self-report and the returned sequence).
+#   "rule"  the deterministic priority table (optimizers/aggressive.py), no LLM in the proposer.
+#   "esm2"  ESM2 delta-log-likelihood scan: a non-LLM, model-driven proposer.
+# This axis is the most direct answer to Reviewer 1's core objection, so it takes priority.
+proposer = "llm"
+
+# --- acceptance: who decides whether a candidate becomes the new best ----------------------
+#   "prompt"                 the controller model judges (what the submitted loop did)
+#   "s_strict_increase"      accept iff S strictly increases
+#   "target_non_regression"  the rule-engine rule (S strictly higher, or fail -> pass)
+acceptance = "prompt"
+
+# --- target_selection: which property to attack next --------------------------------------
+#   "llm"             the controller model picks one of hemolysis / solubility / non_fouling
+#   "fixed_priority"  the deterministic table (hemolysis > solubility > non-fouling > smallest
+#                     contribution), as implemented in optimizers/aggressive.py
+target_selection = "llm"
+
+# --- fallback: what happens when the proposer returns nothing usable ----------------------
+#   "stop"            end this sequence with stop_reason = proposer_exhausted
+#   "rule"            fall back to the deterministic priority table
+#   "next_candidate"  retry with the other target properties in turn
+# An invalid or non-conforming proposal is NEVER silently accepted: it comes here.
+#
+# DEVIATION TO DISCLOSE: the submitted conservative prompt declared esm2_mutate as the
+# fallback.  ESM2 is no longer reachable from inside this loop (it is an independent non-LLM
+# baseline, not a setting of the agent -- correction, user 2026-11-25), so "stop" is used and
+# the fallback therefore differs from the submitted one.  It cost nothing in practice: across
+# the 5 archived conservative pilots the ESM2 fallback was never taken (0 calls, AUDIT 32.5).
+# That is a measured no-op, not a licence to call the two equivalent.
+fallback = "stop"
+
+# --- edit_types ---------------------------------------------------------------------------
+# The submitted conservative tool (llm_mutate_sequence) was substitution-only BY CONSTRUCTION:
+# it rejected any proposal whose length differed from the input (AUDIT 32.2).  Note this
+# contradicts SI Table S5, which allows indels under conservative -- an inconsistency recorded
+# in AUDIT section 2, not resolved by this file.
+edit_types = ["substitution"]
+
+# --- round_budget -------------------------------------------------------------------------
+# "up to 5 mutation rounds" (manuscript Methods / REFINE-EXISTING prompt).  Enforced by
+# harness/termination.py, the single termination implementation; this value is injected into
+# its config so no second round counter exists.
+round_budget = 5
+
+[provider]
+# CLAUDE ARM of the cross-model comparison (T12).  This file is agent_conservative.toml with
+# ONLY this block changed: everything above it -- [agent] and the whole [policy] block, down to
+# round_budget -- is byte-identical, so the two arms differ in the controller vendor and in
+# nothing else.  Verify with:
+#   diff <(sed -n '1,74p' agent_conservative.toml) <(sed -n '1,74p' agent_claude_sonnet55.toml)
+#
+# KEEP THIS FILE PURE ASCII.  The sibling checkpoints.toml loader reads with read_text() and no
+# encoding, which already broke once on a cp936 box; do not introduce the habit here.
+name = "anthropic"
+
+# ---------------------------------------------------------------------------------------------
+#  MODEL ID: THIS IS AN ALIAS, NOT A PINNED SNAPSHOT -- same status as gpt-6-luna.
+#
+#  claude-sonnet-5-5 carries no date suffix and no dated snapshot alias is published for it, so
+#  the id can be re-pointed at new weights.  This is the same departure from the stated snapshot
+#  requirement already documented for the OpenAI arm, and it is recorded the same way: every
+#  call asserts requested == served, the manifest records the SERVED id, and
+#  model_id_pinned = false keeps any downstream table from implying reproducibility.
+# ---------------------------------------------------------------------------------------------
+model = "claude-sonnet-5-5"
+inner_model = "claude-sonnet-5-5"
+model_id_pinned = false
+
+# NO TEMPERATURE EXISTS ON THIS API.  Stated explicitly, not omitted, because silence here
+# cannot distinguish the three situations a run can be in and the manifest must.
+#
+# Measured, this environment, 2026-11-27 (not read off documentation): anthropic 2.14.0 sends
+# `anthropic-version: 2026-10-21`, and `Messages.create()` has no `temperature` parameter at all
+# (nor top_p / top_k).  Sampling controls were removed from the Messages API at that version.
+# The first smoke attempt therefore failed client-side, before any request was sent, with
+# `TypeError: Messages.create() got an unexpected keyword argument 'temperature'`.
+#
+# So this is NOT the OpenAI arm's situation and is deliberately not recorded as if it were:
+#   gpt-6-luna      the parameter exists, the model accepts only 1.0, the request carries 1.0
+#                   -> temperature_sent = true,  temperature_effective = 1.0
+#   claude-sonnet-5-5   the parameter does not exist; nothing is rejected, there is nowhere to
+#                   put it -> temperature_sent = false, temperature_effective = null
+#
+# `temperature_effective` stays NULL on purpose.  No effective sampling value is published for
+# a parameter that cannot be sent, so filling in a number from vendor documentation would be
+# inventing a value this run never had -- the same failure as recording a requested model id as
+# though it were the served one.  Equally rejected: pinning an older `anthropic-version` header
+# just to keep the parameter accepted.  That would run the comparison on a deprecated API
+# surface to preserve a field in a table, and the field is not worth the surface.
+#
+# CONSEQUENCE TO DISCLOSE, not a tuning choice: the two arms are no longer matched on sampling
+# temperature.  The OpenAI arm runs at an explicit 1.0; this arm runs at whatever this API
+# version does internally, which is unpublished and uncontrolled.  Replicate variance is high in
+# both arms and is tuned down in neither.
+temperature = "unsupported"
+temperature_reason = "parameter removed from Messages API at anthropic-version 2026-10-21"
+
+# Both call-site budgets identical to the OpenAI arm (2048 / 2048), deliberately unchanged.
+# This matters MORE here, not less: on this model family thinking is on by default and cannot be
+# disabled, and thinking tokens are charged against this same max_tokens budget, so a response
+# can hit the cap with the JSON unfinished.  Any response with stop_reason == "max_tokens" is a
+# TRUNCATED proposal and must be counted and reported, not treated as a sample -- the provider
+# counts them and the raw stop_reason is kept in llm_responses.jsonl.
+#
+# BOTH of the following are true, and neither replaces the other:
+#   (a) The paragraph above stands.  Thinking cannot be turned off on this model (sending
+#       `thinking: {"type": "disabled"}` is a 400), the tokens it spends come out of this same
+#       max_tokens, and a cap hit is therefore still a live failure mode to be counted.
+#   (b) Thinking is ADAPTIVE: the model decides per request whether to think and how much, so
+#       "on by default" does not mean "always spends thinking tokens".  On the hem_0 = KGKWR
+#       smoke (fb_claude_smoke_hem0_s0, 2026-11-27) the one proposal call returned
+#       stop_reason = "end_turn", output_tokens = 136 of 2048, and
+#       usage.output_tokens_details.thinking_tokens = 0 -- the input was easy enough that
+#       adaptive thinking chose not to think.  A 0 there is a measurement of this request, not
+#       evidence that thinking is off or that the budget is slack.
+# So the 2048 is NOT sized for the 136 that was observed; it is sized for the requests where
+# adaptive thinking does engage, which the same cap must also survive.  Do not shrink it from
+# the smoke's numbers, and do not read a 0 as "thinking is disabled here".
+#
+# Also recorded for the comparison: this API version returns no thinking text by default
+# (display "omitted"), so the raw payloads hold only `text` blocks.  The OpenAI arm's
+# equivalent figure is usage.completion_tokens_details.reasoning_tokens (153 on the same
+# hem_0 call, gpt-6-luna, fb_v1_73_s0).  The two columns are the same KIND of quantity --
+# tokens spent on hidden reasoning -- but they are produced by different mechanisms and must
+# be reported per vendor, never summed or differenced into one "reasoning cost" number.
+decision_max_tokens = 2048
+inner_max_tokens = 2048
+
+# NO SEED REACHES THIS API.  The Messages API has no seed parameter, so AnthropicProvider
+# accepts `seed` for interface parity and does not send it.  The manifest's
+# `seed_forwarded_to_api` therefore reads as "the seed the harness used", which still controls
+# the predictor, the start order and every non-LLM draw, but NOT the sampler.  The OpenAI arm
+# does forward a seed (best-effort there too).  Disclose this asymmetry rather than implying
+# both arms are seeded the same way.

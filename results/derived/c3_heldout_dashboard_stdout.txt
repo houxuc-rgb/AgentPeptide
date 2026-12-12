@@ -1,0 +1,59 @@
+====================================================================================
+C3  HELD-OUT LEG A: peptide-dashboard, all three properties
+====================================================================================
+independence check / proxy-robustness analysis; NOT an external validation metric (AUDIT 60.1)
+repo   https://github.com/ur-whitelab/peptide-dashboard
+commit b02d011a1ee64887e663730b66fdc2c1e92a0c43
+DOI    10.1021/acs.jcim.2c01317
+licence GPL-3.0 upstream; weights REFERENCED, never vendored
+
+This leg buys MODEL-FAMILY independence, NOT data independence: these models
+are trained on the same datasets as the in-loop predictor and are among
+PeptideBERT's own baselines. High agreement is architecture-robustness only.
+
+sequences scored: 5978  (starts 73, terminal 1168, enumeration feasible 4737)
+distinct sequences: 5119
+
+------------------------------------------------------------------------------------
+SPEARMAN RANK CORRELATION, HELD-OUT vs IN-LOOP, PER PROPERTY
+------------------------------------------------------------------------------------
+no threshold comparison at 0.5: the two models are calibrated differently
+
+group                             n       nonfouling (KEY)              hemolysis             solubility
+ALL POOLED                     5978   rho +0.7059 p 0         rho +0.3359 p 1e-157    rho +0.6252 p 0      
+starts                           73   rho +0.6886 p 2e-11     rho +0.4081 p 0.0003    rho +0.7295 p 2e-13  
+terminal                       1168   rho +0.7720 p 1e-231    rho +0.3652 p 4e-38     rho +0.6350 p 7e-133 
+enumeration_feasible           4737   rho +0.6862 p 0         rho +0.3250 p 5e-117    rho +0.6208 p 0      
+terminal:claude-sonnet-5-5      219   rho +0.6787 p 6e-31     rho +0.2259 p 0.0008    rho +0.6059 p 2e-23  
+terminal:gpt-6-luna             219   rho +0.7545 p 1e-41     rho +0.4113 p 2e-10     rho +0.5894 p 7e-22  
+terminal:random                 730   rho +0.7167 p 5e-116    rho +0.3918 p 3e-28     rho +0.6454 p 3e-87  
+  seed:fb_claude_v1_73_s0        73   rho +0.6693 p 1e-10     rho +0.1732 p 0.1       rho +0.6000 p 2e-08  
+  seed:fb_claude_v1_73_s1        73   rho +0.6848 p 2e-11     rho +0.2396 p 0.04      rho +0.6068 p 1e-08  
+  seed:fb_claude_v1_73_s2        73   rho +0.6816 p 3e-11     rho +0.2590 p 0.03      rho +0.6044 p 1e-08  
+  seed:fb_v1_73_s0               73   rho +0.7769 p 7e-16     rho +0.3622 p 0.002     rho +0.5678 p 2e-07  
+  seed:fb_v1_73_s1               73   rho +0.7227 p 5e-13     rho +0.4556 p 5e-05     rho +0.6316 p 2e-09  
+  seed:fb_v1_73_s2               73   rho +0.7610 p 6e-15     rho +0.4178 p 0.0002    rho +0.5717 p 1e-07  
+  seed:rc_v1_73_s0               73   rho +0.7089 p 2e-12     rho +0.4082 p 0.0003    rho +0.6645 p 1e-10  
+  seed:rc_v1_73_s1               73   rho +0.6642 p 1e-10     rho +0.4494 p 7e-05     rho +0.6994 p 6e-12  
+  seed:rc_v1_73_s2               73   rho +0.7378 p 1e-13     rho +0.4029 p 0.0004    rho +0.6024 p 2e-08  
+  seed:rc_v1_73_s3               73   rho +0.8026 p 1e-17     rho +0.4142 p 0.0003    rho +0.6211 p 5e-09  
+  seed:rc_v1_73_s4               73   rho +0.6356 p 2e-09     rho +0.3608 p 0.002     rho +0.6700 p 9e-11  
+  seed:rc_v1_73_s5               73   rho +0.6882 p 2e-11     rho +0.3573 p 0.002     rho +0.6962 p 8e-12  
+  seed:rc_v1_73_s6               73   rho +0.6801 p 4e-11     rho +0.4514 p 6e-05     rho +0.5476 p 5e-07  
+  seed:rc_v1_73_s7               73   rho +0.7485 p 3e-14     rho +0.3228 p 0.005     rho +0.5697 p 1e-07  
+  seed:rc_v1_73_s8               73   rho +0.6793 p 4e-11     rho +0.3331 p 0.004     rho +0.7229 p 5e-13  
+  seed:rc_v1_73_s9               73   rho +0.7779 p 6e-16     rho +0.3742 p 0.001     rho +0.6911 p 1e-11  
+
+NONFOULING IS THE COLUMN THAT MATTERS: it is the binding constraint.
+  pooled nonfouling Spearman = +0.7059 (p = 0, n = 5978)
+
+------------------------------------------------------------------------------------
+FEASIBILITY-STYLE COMPARISON, PREVALENCE-MATCHED (NOT a 0.5 comparison)
+------------------------------------------------------------------------------------
+  nonfouling   in-loop prevalence at 0.50 = 0.9530  ->  held-out threshold reproducing it = 0.753472
+  solubility   in-loop prevalence at 0.50 = 0.9975  ->  held-out threshold reproducing it = 0.200661
+  hemolysis    in-loop prevalence at 0.50 = 0.9958  ->  held-out threshold reproducing it = 0.948016
+  This is what was done; the two models were NOT compared at a shared 0.5.
+
+wrote results/derived/c3_heldout_dashboard.csv
+wrote results/derived/c3_heldout_dashboard_results.json

@@ -1,0 +1,132 @@
+#  PHASE 4 / #4 CONDITION COPY: t_nf = 0.60 (AUDIT 57, pre-registered 2026-11-28).
+#  IDENTICAL to agent_conservative.toml except ONE line: harness_config now names
+#  harness_released_nf060.toml instead of harness_released.toml.  Nothing else differs --
+#  verify with:  diff <(tail -n +2 agent_conservative.toml) <(tail -n +6 THIS_FILE)
+#  The threshold lives in the harness config, so this file carries no threshold of its own.
+#  conservative  --- ONE SET OF VALUES FOR THE POLICY AXES, nothing more.
+#
+#  Read by experiments/harness/optimizers/agent.py::load_agent_config.
+#
+#  Why this file exists separately from harness_released.toml: PREREGISTRATION.md section 2 pins
+#  harness_released.toml by sha256 (1c31621c...bff54ac).  Appending agent keys there would change
+#  that hash and void the pin.  The agent axes therefore live here and point at the harness config
+#  by relative path; the manifest records BOTH files' sha256.
+#
+#  There is no `condition` switch in the code.  conservative and aggressive differ ONLY in the
+#  [policy] values below.  If a future difference cannot be expressed as an axis value, that is a
+#  signal to add an axis -- not an `if label == ...` branch.
+
+[agent]
+purpose = "production"
+harness_config = "harness_released_nf060.toml"
+# Mandatory, no default (CLAUDE.md constraint 3).  AGENTP_SEED overrides and is recorded.
+seed = 0
+# Hard cap on cache-MISS predictor forwards for the whole run.  Exceeding it RAISES
+# BudgetExhausted and aborts; it is never logged-and-continued.  Leave absent for unlimited.
+# predictor_limit = 2000
+
+[policy]
+label = "conservative"
+
+# --- proposer: who proposes the edit -------------------------------------------------------
+#   "llm"   the controller model names operation + position + residue; the edit is then APPLIED
+#           deterministically by tools.mutation, and the resulting sequence is re-diffed.  The
+#           model's self-reported edit is never trusted as the record (AUDIT 14.2: 12 documented
+#           disagreements between the self-report and the returned sequence).
+#   "rule"  the deterministic priority table (optimizers/aggressive.py), no LLM in the proposer.
+#   "esm2"  ESM2 delta-log-likelihood scan: a non-LLM, model-driven proposer.
+# This axis is the most direct answer to Reviewer 1's core objection, so it takes priority.
+proposer = "llm"
+
+# --- acceptance: who decides whether a candidate becomes the new best ----------------------
+#   "prompt"                 the controller model judges (what the submitted loop did)
+#   "s_strict_increase"      accept iff S strictly increases
+#   "target_non_regression"  the rule-engine rule (S strictly higher, or fail -> pass)
+acceptance = "prompt"
+
+# --- target_selection: which property to attack next --------------------------------------
+#   "llm"             the controller model picks one of hemolysis / solubility / non_fouling
+#   "fixed_priority"  the deterministic table (hemolysis > solubility > non-fouling > smallest
+#                     contribution), as implemented in optimizers/aggressive.py
+target_selection = "llm"
+
+# --- fallback: what happens when the proposer returns nothing usable ----------------------
+#   "stop"            end this sequence with stop_reason = proposer_exhausted
+#   "rule"            fall back to the deterministic priority table
+#   "next_candidate"  retry with the other target properties in turn
+# An invalid or non-conforming proposal is NEVER silently accepted: it comes here.
+#
+# DEVIATION TO DISCLOSE: the submitted conservative prompt declared esm2_mutate as the
+# fallback.  ESM2 is no longer reachable from inside this loop (it is an independent non-LLM
+# baseline, not a setting of the agent -- correction, user 2026-11-25), so "stop" is used and
+# the fallback therefore differs from the submitted one.  It cost nothing in practice: across
+# the 5 archived conservative pilots the ESM2 fallback was never taken (0 calls, AUDIT 32.5).
+# That is a measured no-op, not a licence to call the two equivalent.
+fallback = "stop"
+
+# --- edit_types ---------------------------------------------------------------------------
+# The submitted conservative tool (llm_mutate_sequence) was substitution-only BY CONSTRUCTION:
+# it rejected any proposal whose length differed from the input (AUDIT 32.2).  Note this
+# contradicts SI Table S5, which allows indels under conservative -- an inconsistency recorded
+# in AUDIT section 2, not resolved by this file.
+edit_types = ["substitution"]
+
+# --- round_budget -------------------------------------------------------------------------
+# "up to 5 mutation rounds" (manuscript Methods / REFINE-EXISTING prompt).  Enforced by
+# harness/termination.py, the single termination implementation; this value is injected into
+# its config so no second round counter exists.
+round_budget = 5
+
+[provider]
+# Two-vendor abstraction by design; only "openai" is wired.  "anthropic" raises on construction:
+# no ANTHROPIC_API_KEY was available to verify snapshot access, token accounting or the
+# requested==served behaviour, and an unverified vendor must not sit on the critical path of a
+# pre-registered comparison.
+name = "openai"
+
+# ---------------------------------------------------------------------------------------------
+#  MODEL ID: THIS IS AN ALIAS, NOT A PINNED SNAPSHOT.  Decision: user, 2026-11-25.
+#
+#  Verified against the live API on 2026-11-25: gpt-6-luna is callable and requested == served.
+#  BUT the whole codename family (gpt-5.6-*, gpt-6*, gpt-6.1/6.2-*) exposes NO dated, immutable
+#  id: the model list carries a `created` date (luna = 2026-09-14) while the id itself has none,
+#  and no `gpt-6-luna-2026-09-14` alias exists.  The id can therefore be re-pointed at new
+#  weights at any time, exactly as the archived pilot's recorded "gpt-4o" became unrecoverable.
+#
+#  This departs from the stated requirement that model ids be full snapshots and not aliases.
+#  The only dated snapshot verified accessible with this key is gpt-5.2-2025-12-11.
+#
+#  Mitigation, not a fix: every call asserts requested == served and the manifest records the
+#  SERVED id (`controller_llm_served`) as the authority on what ran.  A result obtained today is
+#  still not guaranteed reproducible after the alias moves.  model_id_pinned = false records this
+#  in the manifest so no downstream table can imply otherwise.
+# ---------------------------------------------------------------------------------------------
+model = "gpt-6-luna"
+inner_model = "gpt-6-luna"
+model_id_pinned = false
+
+# TEMPERATURE = 1.0, SENT EXPLICITLY.  Decision: user, 2026-11-25.
+#
+# Verified against the live API 2026-11-25, this key, this model: temperature 0.3 -> HTTP 400
+# "Unsupported value: 'temperature' does not support 0.3 with this model. Only the default (1)
+# value is supported"; 0.0 -> the same 400; 1.0 -> accepted; omitting the parameter -> accepted.
+# So 1 is the only value this model will take, and the choice is only whether to send it.
+#
+# We send it.  Sending 1.0 and omitting the parameter are identical in effect, but they are not
+# identical in the record: omitted leaves temperature_sent = false and temperature_effective a
+# STRING inferred from the vendor's error text, while an explicit 1.0 makes the manifest state
+# the number that was actually in the request.  A reader checking reproducibility should not have
+# to trust a provider default that is documented nowhere in the run.
+#
+# Consequence to disclose, NOT a free choice: the archived pilot ran at 0.3 (AUDIT 14/32.5) and
+# this model cannot be set to 0.3, so replicate variance here is strictly higher than in those
+# runs.  That is a property of the model, not a tuning decision; gpt-5.2-2025-12-11 would accept
+# 0.3 but is a different model (user decision 2026-11-25: single controller, gpt-6-luna).
+temperature = 1.0
+# Output budget for the two one-word decision call sites (target_selection, acceptance).
+# NOT a token-saving micro-optimisation: on a reasoning model the hidden thinking tokens are
+# charged against this same budget, so a tight value fails the request outright rather than
+# truncating ("Could not finish the message because max_tokens or model output limit was
+# reached", observed with gpt-6-luna at 16).  Sized for the thinking, not for the one word.
+decision_max_tokens = 2048
+inner_max_tokens = 2048

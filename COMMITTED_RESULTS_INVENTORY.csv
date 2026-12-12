@@ -1,0 +1,101 @@
+committed_path,git_blob,quantity_ids
+results/derived/RESULTS_MANIFEST.csv,399be2ef4e73dd0a639a4e27258862b18cb4ab30,
+results/derived/RESULTS_MANIFEST.md,00f83654259a8bc0537fe97c6cb6bda362ddf153,
+results/derived/acceptance_ceiling_v1.csv,0148cf5dc5443962ddc8581891a633ebb3fe76f8,
+results/derived/acceptance_ceiling_v1_results.json,6edb5026e72aec819e874b6ce0b54cec43d5d5b4,A-1; A-2; A-3; A-4
+results/derived/acceptance_ceiling_v1_stdout.txt,1b28270574fff149a8e2456eb8fab05a238b99f0,
+results/derived/c1_descriptors.csv,297006b99b734c11853f1bf282d567e910649a63,
+results/derived/c1_descriptors_results.json,353209dacdb1cb44197f7d7afb4e28b0e2978a30,
+results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,R3-12; R3-13; R3-14; R3-15; R3-16; R3-17
+results/derived/c2_indistribution_results.json,f2212c563e8355d212de343329aabd1ffd2c27df,
+results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,R1-22; L-4; L-5; L-6; L-7
+results/derived/c3_heldout_dashboard.csv,f617047aa80cc6f709fdd2454a8094edc9d1a766,
+results/derived/c3_heldout_dashboard_results.json,f42bfad7c34bc5c545a9d5e1fcb44cba3bbc4b81,
+results/derived/c3_heldout_dashboard_stdout.txt,b6e09243418c9b88750d3de838a9d4a860bd848a,L-3; L-8; L-9
+results/derived/c4_heldout_hemopi2.csv,0f4eecbeb71d9f77b42233b3138adaeecf403c1a,
+results/derived/c4_heldout_hemopi2_results.json,8440e0ed5c1ea173d88a8ded82a9750b42976982,
+results/derived/c4_heldout_hemopi2_stdout.txt,11e0ef35cae6db78e55fae43b218dac991a506b5,
+results/derived/cleanup_1b_results.json,786b058c3296b4c51e2a76f75caa89c6390eae3d,
+results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,R4-1; R4-2; R4-3; R4-4; R4-5; R4-6; R4-7; R4-8; R4-13; R4-14; R4-15; L-1; L-2
+results/derived/d2_scoreblind_v1_results.json,b888387faafb8d13a3dc430dff09dfd3c6af2498,
+results/derived/d2_scoreblind_v1_stdout.txt,bde3c269e8ecd529dd8b5037ed3361f239673b44,D-5
+results/derived/d3_floor_nf060_results.json,389038214547f6e17500132b42626bdbc80e29f1,
+results/derived/d3_floor_nf060_stdout.txt,d3e6319c659ddf9b36d59fe3959a6a615cb2706f,D-4
+results/derived/d4_budget_random_results.json,da0a485b935b49a41730223896c0ba778ca20f53,
+results/derived/d4_budget_random_stdout.txt,055cd0973eb9c3db09ebffa4bbb9709dc0feff2b,R2-10; R2-11
+results/derived/d5_scoreblind_v1.csv,8ef7f8f9674805c70004693670428a701cedb695,
+results/derived/d5_scoreblind_v1_results.json,22349307c3c69b546325ae0b549ae7bc705c3610,
+results/derived/d5_scoreblind_v1_stdout.txt,a8187750c3105880ef8f08be17c6fcc68004bfb9,D-1; D-2; D-3; D-5
+results/derived/e1b_pool300_candidates.csv,e0c922b7f3c95a9ccef34c39a4ece363834ef188,
+results/derived/e1b_pool300_per_start.csv,62f0bc92d1392726effd42409469d812b2a94531,R4-10
+results/derived/e1b_pool300_results.json,af677842c786ac4aec5086984d2d3ecd8c753bc7,
+results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,R1-1; R1-2; R1-3; R1-4; R1-5; R1-6; R1-7; R1-8; R1-9; R1-10; R1-11; R1-12; R1-13; R1-14; R1-15; R1-16; R1-17; R1-18; R1-19; R1-20; R1-21; R4-9; R4-11; R4-12; R4-16; R4-17; R4-18
+results/derived/figure_edit_space_by_length.pdf,6021db857bfb29de809cd552e0d64efed6b86e04,
+results/derived/figure_mechanism.alignment.json,851d1e51072eab1ca65372521f5224673f1429c6,
+results/derived/figure_mechanism.pdf,f513d226bdce5d417dd4cf77e873366e7ee9063a,
+results/derived/figure_mechanism_si_pooled.pdf,43de0d5438a75d3b586bdf4219d7b11c2c3af3bf,
+results/derived/figure_nonfouling_threshold.pdf,fd69edb7342251262c40997a96a95173cfbac493,
+results/derived/figure_pool_partition.alignment.json,e0ffa2531b8d8b6bbbc0ba46fb85fdd8a307c04a,
+results/derived/figure_pool_partition.pdf,394e4452146df1c5ee8b9d1bfe20747f6bb9c21c,
+results/derived/figure_revision_sha256.json,cbe8b293e2c8f73b44acaeb9d5d55cfd1a07d8f1,
+results/derived/generator_heterogeneity_v1_counts.csv,e73bb3e474a23ec6ea6db23c0e085e9db9b52cd5,
+results/derived/generator_heterogeneity_v1_results.json,43b228d501d0dec0ffabee77d871ca7965342a02,
+results/derived/generator_heterogeneity_v1_stdout.txt,f4290ea15ea94b99ddbd39aba1fe26d160b8f7f4,
+results/derived/greedy_batch_grid_v1_batch_candidates.csv,6338c7022b01413bce5edebe8bca91cc18bac225,
+results/derived/greedy_batch_grid_v1_per_start.csv,599d72663d7d883116650744ae184e3be4800df5,
+results/derived/greedy_batch_grid_v1_results.json,71a6c9cb7581885766e4f630040e29610d19bfd7,
+results/derived/greedy_batch_grid_v1_runs.csv,165ac4fdc63c1266c6f49d83c73ff76007b8da40,
+results/derived/greedy_batch_grid_v1_spec.json,34fffde08be705ac4241c2f7c5c8a5cabf3a329e,
+results/derived/greedy_batch_grid_v1_stdout.txt,556d1029ec9d88e5e480aa4a16d8b0c8c24c8b6b,
+results/derived/greedy_batch_grid_v2_batch_candidates.csv,decf09f186d8c1fdb950709219841cc86543f933,
+results/derived/greedy_batch_grid_v2_per_start.csv,610656f98753119a732da7d69e81ec3306536482,
+results/derived/greedy_batch_grid_v2_results.json,382c6362405a6bdde88cb3d5daff4cf34f4aaaaa,
+results/derived/greedy_batch_grid_v2_runs.csv,b27883769c132728f19f0dd7366335823a30e1cf,
+results/derived/greedy_batch_grid_v2_spec.json,708bd3fc858e47162bcfb052b10e62ec2fbed476,
+results/derived/greedy_batch_grid_v2_stdout.txt,475fc1c99da76d0c9beb4c140b6a8302130a6d72,
+results/derived/greedy_cost_anchors_v1_results.json,afdd11f42fca75900003bebffcc2fc5e1b82482b,
+results/derived/greedy_cost_anchors_v1_stdout.txt,f77df2aa130c3f6586b7531acf9205f73ca79159,
+results/derived/greedy_cost_curve_v1.alignment.json,97be8314bfd287fc69f78604a8e44af82dbbe211,
+results/derived/greedy_cost_curve_v1.pdf,ec12a71edebb210cfcb24e9099be57db1b2d0bd7,
+results/derived/greedy_cost_curve_v2.alignment.json,97be8314bfd287fc69f78604a8e44af82dbbe211,
+results/derived/greedy_cost_curve_v2.pdf,28285d76cd459cbdf64e1f7d8f75ae7e721e5d39,
+results/derived/greedy_endpoint_replay_v1_results.json,5c522c0d7e12972daa4d061cd871ff793a671616,
+results/derived/greedy_endpoint_replay_v1_stdout.txt,65f435a81497179e437e20c2cf58555442aa3ca1,
+results/derived/greedy_k1_compare_v1_results.json,54000f85b17d0112f187bf36d366ef41f020aad4,
+results/derived/greedy_k1_compare_v1_stdout.txt,7bb32d1b947df8ea77c3e9a576011fc3035d46a4,
+results/derived/greedy_k1_grid_v1.csv,973f1a84aecc33a181f823854b44430c7a0942e6,
+results/derived/greedy_k1_grid_v1_results.json,fa464dc75d1d2f2957b57fd28ea58d5edcc230d9,
+results/derived/greedy_k1_grid_v1_stdout.txt,09b1331e22c0ba731139b747072210880983e863,
+results/derived/length_bias2_stdout.txt,da6747d397b5674077df22012d0950d291efdcde,R5-9; R5-10; R5-19; R5-20
+results/derived/length_tables_a2.csv,b4142f542122d4fd27dd37367863a56fbb571d8d,
+results/derived/length_tables_a2_results.json,64966b789dadaeaebe7bd357d95fc9c86d5dc2a1,R5-12; R5-13; R5-14; R5-15
+results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,R5-1; R5-2; R5-3; R5-4; R5-8; R5-11; R5-18
+results/derived/margin_arms_v1.csv,3ea76064259daccab70a0288d1578c8c5ed336cf,R2-14
+results/derived/margin_arms_v1_results.json,05b6c7666b29b75940a5483432dffafb0e0985c9,
+results/derived/margin_arms_v1_stdout.txt,cff64b9900866f088d192b3e7c6496550529c62a,R2-15
+results/derived/margin_v1_enumerations.csv,8bb6cf61c5d9ab36beb56fd5840dca1b817ca321,
+results/derived/margin_v1_results.json,1ab91a80495f423c5e8723f5dcb1437081c4f9e6,
+results/derived/margin_v1_stdout.txt,4579b717a6ed1a9754c95204c068453b6640eba4,
+results/derived/position_residue_bases_v1_first_edits.csv,5a037f111e89230ca3ca0e3bd3c72c54849a14aa,
+results/derived/position_residue_bases_v1_results.json,5e15c1f32f05e267107d3e235f9ccb640502cec1,R3-1; R3-2; R3-3; R3-4
+results/derived/position_residue_bases_v1_stdout.txt,a13d7646487d4b8fba582f5356d8336b2a8c800d,
+results/derived/raw_score_tables_v1.csv,5905b6461faf5602465e69a0b01cd97516a4cf5b,
+results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,R2-16; R3-10; R3-10a; S-2; S-3
+results/derived/raw_score_tables_v1_stdout.txt,03c2b0a6a3effb7caeac9e877d6a23eb6f50766d,
+results/derived/residue_weighting_v1_per_start.csv,4432e58bcb92975dda959fa7b0414a5f6f6ea1c3,R3-11; R3-11a
+results/derived/residue_weighting_v1_pooled.csv,a2ef36f6f97ff14c2f4e6817fb3a80503ef1a3d9,
+results/derived/residue_weighting_v1_results.json,34925cdffd9fc15a72373ff65457bdce5a6c7e1b,
+results/derived/residue_weighting_v1_stdout.txt,cd168f20f3c08b0d28fb3dbc57b0cb534ebdaedf,
+results/derived/sweep_c3_results.json,b6f87b19ea37d5e7299e07e85fec76e958316adf,
+results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,R2-5; R2-6; R5-5; R5-6; R5-7; S-1; S-4
+results/derived/threshold_sweep_stdout.txt,367b4eb0c6ea07d04b2abc6772a6f7df21c6cbfb,R5-16; R5-17
+results/derived/trivial_polar_v1_comparisons.csv,a22954fffde6b379018819e1ed228d1d0f966b62,R2-14
+results/derived/trivial_polar_v1_enumeration_check.json,e874aa1b9a9596350db781b6dd262c74365bdbd5,
+results/derived/trivial_polar_v1_homopolymers.csv,0148f2dc6a00bd1edd3c64cc9e2f24cdd236e6f8,
+results/derived/trivial_polar_v1_per_start.csv,207da47a3a7f76d47683c9369fd0bdec667f2514,
+results/derived/trivial_polar_v1_preregistration.json,8642d320597c0a0c535e14c2270f16b99b944c21,
+results/derived/trivial_polar_v1_raw.json.gz,c6809a8eddac400aba59f8b98f125be90f31ecc0,
+results/derived/trivial_polar_v1_results.json,d866dc8e35dd6619f06375a1def7530d054e9e52,P-5
+results/derived/trivial_polar_v1_run_costs.csv,58ddbea784dc7013c71bab493c16adbbf17d1bad,
+results/derived/trivial_polar_v1_stdout.txt,f86251e5a5dc88c71822cadcccad231a262cb367,
+results/derived/trivial_polar_v1_summary.csv,404cee025b478b2be35ba9d571306cc73edecf93,P-1; P-2; P-3; P-4

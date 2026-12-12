@@ -1,0 +1,640 @@
+{
+  "exp_id": "threshold_scan_two_layer__20261127T171129Z",
+  "created_utc": "2026-11-27T17:11:29.553059+00:00",
+  "config": {
+    "task": "two-layer threshold scan (read-only re-judging)",
+    "convention": "sol >= t AND nf >= t AND hem <= 1-t; t=0.50 == the active rule",
+    "thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "cap": 5,
+    "checkpoint_sha256": {
+      "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+      "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+      "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+      "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+      "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+      "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+      "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+      "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+      "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+    },
+    "pool300_csv": "experiments\\runs\\v1_select_starts_pool300__20261127T035320Z\\pool300_v1_scores.csv",
+    "pool300_csv_sha256": "8a026b460d2b0ac29c77a636d17358ead7f8bf97f462c0d40a62803fcde385f0",
+    "neighbours_run": "experiments\\runs\\v1_neighbourhoods_73__20261127T041737Z",
+    "neighbours_jsonl_sha256": "2dd5052b2e6bb9a7f457099eb7ebb8f23b4d663b3addc6b0f5777446046646aa",
+    "starts_file_sha256": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+    "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac"
+  },
+  "config_hash": "c3afe0cd07a63930ad31fe09064c32e67ac771eebc6a100f470c7f0d7429fb7a",
+  "seed": 0,
+  "budget": {
+    "predictor_limit": null,
+    "predictor_calls": 0,
+    "cache_hits": 0,
+    "cache_hit_rate": null,
+    "llm_calls": 0,
+    "llm_prompt_tokens": 0,
+    "llm_completion_tokens": 0,
+    "llm_cached_tokens": 0,
+    "wall_clock_s": 0.0
+  },
+  "predictor_calls": 0,
+  "cache_hits": 0,
+  "llm_calls": 0,
+  "llm_prompt_tokens": 0,
+  "llm_completion_tokens": 0,
+  "llm_cached_tokens": 0,
+  "wall_clock_s": 0.0,
+  "model_versions": {
+    "solubility": "released-sol:f46c83954fdcdf45",
+    "nonfouling": "released-nf:e0c4bcd6d754a11d",
+    "hemolysis": "released-hemo:07121944381aa40f"
+  },
+  "git_sha": "25f4eaea80e6399331aff6aa5e6b2e704a16bfdd",
+  "git_branch": "t14-v1-predictor",
+  "git_dirty": true,
+  "git_dirty_hash": "f7c994dfdfd55fb5948576526ca4062c5857ff18644735a54d3064bc124dffa8",
+  "git_dirty_hash_algo": "sha256(diff_bytes.strip() + b'\\n' + status_bytes.strip())/v2",
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "transformers": "5.24.1",
+    "numpy": "2.5.5"
+  },
+  "extra": {
+    "summary": {
+      "convention": "sol >= t AND nf >= t AND hem <= 1-t; t=0.50 == the active rule",
+      "anchors_verified": {
+        "layer1_t050": [
+          73,
+          {
+            "hem": 49,
+            "nf": 16,
+            "sol": 8
+          }
+        ],
+        "layer2_t050_pooled": 0.207992629275596,
+        "nested_superset_of_73": true
+      },
+      "layer1_task_size_300": [
+        {
+          "t": 0.5,
+          "n_failing": 73,
+          "by_pool": {
+            "hem": 49,
+            "nf": 16,
+            "sol": 8
+          },
+          "failing_pattern": {
+            "hemolysis": 6,
+            "nonfouling": 57,
+            "nonfouling,hemolysis": 3,
+            "solubility": 4,
+            "solubility,nonfouling": 3
+          },
+          "new_vs_previous_t": [],
+          "n_new_vs_previous_t": 0,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 0,
+          "new_vs_0_50_by_pool": {}
+        },
+        {
+          "t": 0.55,
+          "n_failing": 106,
+          "by_pool": {
+            "hem": 57,
+            "nf": 26,
+            "sol": 23
+          },
+          "failing_pattern": {
+            "hemolysis": 24,
+            "nonfouling": 67,
+            "nonfouling,hemolysis": 7,
+            "solubility": 3,
+            "solubility,nonfouling": 5
+          },
+          "new_vs_previous_t": [
+            "hem_11",
+            "hem_19",
+            "hem_3",
+            "hem_37",
+            "hem_54",
+            "hem_64",
+            "hem_67",
+            "hem_97",
+            "nf_1",
+            "nf_20",
+            "nf_35",
+            "nf_44",
+            "nf_57",
+            "nf_61",
+            "nf_62",
+            "nf_68",
+            "nf_72",
+            "nf_82",
+            "sol_15",
+            "sol_2",
+            "sol_26",
+            "sol_32",
+            "sol_47",
+            "sol_48",
+            "sol_56",
+            "sol_60",
+            "sol_61",
+            "sol_62",
+            "sol_65",
+            "sol_83",
+            "sol_87",
+            "sol_90",
+            "sol_94"
+          ],
+          "n_new_vs_previous_t": 33,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 33,
+          "new_vs_0_50_by_pool": {
+            "hem": 8,
+            "nf": 10,
+            "sol": 15
+          }
+        },
+        {
+          "t": 0.6,
+          "n_failing": 139,
+          "by_pool": {
+            "hem": 65,
+            "nf": 39,
+            "sol": 35
+          },
+          "failing_pattern": {
+            "hemolysis": 36,
+            "nonfouling": 76,
+            "nonfouling,hemolysis": 13,
+            "solubility": 3,
+            "solubility,nonfouling": 11
+          },
+          "new_vs_previous_t": [
+            "hem_23",
+            "hem_25",
+            "hem_49",
+            "hem_6",
+            "hem_66",
+            "hem_7",
+            "hem_74",
+            "hem_96",
+            "nf_3",
+            "nf_33",
+            "nf_37",
+            "nf_4",
+            "nf_42",
+            "nf_52",
+            "nf_59",
+            "nf_60",
+            "nf_63",
+            "nf_73",
+            "nf_74",
+            "nf_81",
+            "nf_89",
+            "sol_29",
+            "sol_36",
+            "sol_37",
+            "sol_39",
+            "sol_43",
+            "sol_6",
+            "sol_67",
+            "sol_68",
+            "sol_8",
+            "sol_88",
+            "sol_92",
+            "sol_98"
+          ],
+          "n_new_vs_previous_t": 33,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 66,
+          "new_vs_0_50_by_pool": {
+            "hem": 16,
+            "nf": 23,
+            "sol": 27
+          }
+        },
+        {
+          "t": 0.65,
+          "n_failing": 176,
+          "by_pool": {
+            "hem": 74,
+            "nf": 49,
+            "sol": 53
+          },
+          "failing_pattern": {
+            "hemolysis": 50,
+            "nonfouling": 84,
+            "nonfouling,hemolysis": 28,
+            "solubility": 3,
+            "solubility,nonfouling": 11
+          },
+          "new_vs_previous_t": [
+            "hem_4",
+            "hem_40",
+            "hem_56",
+            "hem_63",
+            "hem_69",
+            "hem_76",
+            "hem_79",
+            "hem_88",
+            "hem_92",
+            "nf_17",
+            "nf_29",
+            "nf_43",
+            "nf_45",
+            "nf_5",
+            "nf_50",
+            "nf_70",
+            "nf_71",
+            "nf_78",
+            "nf_85",
+            "sol_11",
+            "sol_20",
+            "sol_24",
+            "sol_25",
+            "sol_28",
+            "sol_30",
+            "sol_34",
+            "sol_4",
+            "sol_41",
+            "sol_5",
+            "sol_57",
+            "sol_63",
+            "sol_64",
+            "sol_69",
+            "sol_7",
+            "sol_79",
+            "sol_81",
+            "sol_96"
+          ],
+          "n_new_vs_previous_t": 37,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 103,
+          "new_vs_0_50_by_pool": {
+            "hem": 25,
+            "nf": 33,
+            "sol": 45
+          }
+        },
+        {
+          "t": 0.7,
+          "n_failing": 211,
+          "by_pool": {
+            "hem": 85,
+            "nf": 61,
+            "sol": 65
+          },
+          "failing_pattern": {
+            "hemolysis": 70,
+            "nonfouling": 78,
+            "nonfouling,hemolysis": 44,
+            "solubility": 1,
+            "solubility,hemolysis": 1,
+            "solubility,nonfouling": 16,
+            "solubility,nonfouling,hemolysis": 1
+          },
+          "new_vs_previous_t": [
+            "hem_1",
+            "hem_15",
+            "hem_21",
+            "hem_29",
+            "hem_32",
+            "hem_42",
+            "hem_50",
+            "hem_80",
+            "hem_83",
+            "hem_87",
+            "hem_90",
+            "nf_10",
+            "nf_12",
+            "nf_15",
+            "nf_24",
+            "nf_26",
+            "nf_30",
+            "nf_76",
+            "nf_77",
+            "nf_79",
+            "nf_86",
+            "nf_91",
+            "nf_95",
+            "sol_17",
+            "sol_19",
+            "sol_21",
+            "sol_3",
+            "sol_35",
+            "sol_38",
+            "sol_55",
+            "sol_58",
+            "sol_75",
+            "sol_77",
+            "sol_80",
+            "sol_9"
+          ],
+          "n_new_vs_previous_t": 35,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 138,
+          "new_vs_0_50_by_pool": {
+            "hem": 36,
+            "nf": 45,
+            "sol": 57
+          }
+        },
+        {
+          "t": 0.75,
+          "n_failing": 237,
+          "by_pool": {
+            "hem": 89,
+            "nf": 71,
+            "sol": 77
+          },
+          "failing_pattern": {
+            "hemolysis": 69,
+            "nonfouling": 70,
+            "nonfouling,hemolysis": 70,
+            "solubility,hemolysis": 2,
+            "solubility,nonfouling": 22,
+            "solubility,nonfouling,hemolysis": 4
+          },
+          "new_vs_previous_t": [
+            "hem_59",
+            "hem_71",
+            "hem_85",
+            "hem_99",
+            "nf_16",
+            "nf_32",
+            "nf_36",
+            "nf_38",
+            "nf_54",
+            "nf_56",
+            "nf_69",
+            "nf_7",
+            "nf_84",
+            "nf_93",
+            "sol_12",
+            "sol_23",
+            "sol_33",
+            "sol_44",
+            "sol_50",
+            "sol_51",
+            "sol_53",
+            "sol_70",
+            "sol_74",
+            "sol_85",
+            "sol_89",
+            "sol_99"
+          ],
+          "n_new_vs_previous_t": 26,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 164,
+          "new_vs_0_50_by_pool": {
+            "hem": 40,
+            "nf": 55,
+            "sol": 69
+          }
+        },
+        {
+          "t": 0.8,
+          "n_failing": 260,
+          "by_pool": {
+            "hem": 93,
+            "nf": 84,
+            "sol": 83
+          },
+          "failing_pattern": {
+            "hemolysis": 63,
+            "nonfouling": 68,
+            "nonfouling,hemolysis": 91,
+            "solubility,hemolysis": 2,
+            "solubility,nonfouling": 27,
+            "solubility,nonfouling,hemolysis": 9
+          },
+          "new_vs_previous_t": [
+            "hem_72",
+            "hem_77",
+            "hem_9",
+            "hem_98",
+            "nf_2",
+            "nf_21",
+            "nf_23",
+            "nf_31",
+            "nf_39",
+            "nf_41",
+            "nf_48",
+            "nf_53",
+            "nf_6",
+            "nf_80",
+            "nf_83",
+            "nf_94",
+            "nf_97",
+            "sol_0",
+            "sol_27",
+            "sol_71",
+            "sol_73",
+            "sol_76",
+            "sol_84"
+          ],
+          "n_new_vs_previous_t": 23,
+          "superset_of_73": true,
+          "n_new_vs_0_50": 187,
+          "new_vs_0_50_by_pool": {
+            "hem": 44,
+            "nf": 68,
+            "sol": 75
+          }
+        }
+      ],
+      "layer2_task_difficulty_73": [
+        {
+          "t": 0.5,
+          "pooled_base_rate": 0.207992629275596,
+          "per_start_base_rate_mean": 0.21942501542357346,
+          "per_start_base_rate_median": 0.21052631578947367,
+          "per_start_base_rate_sd": 0.12665810163467395,
+          "starts_with_at_least_one": 70,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "70/73",
+          "feasible_neighbours_median": 24,
+          "feasible_neighbours_mean": 24.73972602739726,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 60,
+          "feasible_neighbours_quartiles": [
+            15,
+            24,
+            35
+          ],
+          "starts_with_zero": 3,
+          "random_cap5_expected_per_start_sum": 46.19312818661939,
+          "random_cap5_expected_pooled_p": 50.25065082161258,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.55,
+          "pooled_base_rate": 0.12944834734538754,
+          "per_start_base_rate_mean": 0.13867116421189962,
+          "per_start_base_rate_median": 0.15789473684210525,
+          "per_start_base_rate_sd": 0.0967642403721928,
+          "starts_with_at_least_one": 66,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "66/73",
+          "feasible_neighbours_median": 16,
+          "feasible_neighbours_mean": 15.397260273972602,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 42,
+          "feasible_neighbours_quartiles": [
+            5,
+            16,
+            22
+          ],
+          "starts_with_zero": 7,
+          "random_cap5_expected_per_start_sum": 34.01017679155306,
+          "random_cap5_expected_pooled_p": 36.49977162909307,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.6,
+          "pooled_base_rate": 0.08107796844408614,
+          "per_start_base_rate_mean": 0.0881219757571596,
+          "per_start_base_rate_median": 0.07368421052631578,
+          "per_start_base_rate_sd": 0.0810663993213602,
+          "starts_with_at_least_one": 60,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "60/73",
+          "feasible_neighbours_median": 7,
+          "feasible_neighbours_mean": 9.643835616438356,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 34,
+          "feasible_neighbours_quartiles": [
+            1,
+            7,
+            16
+          ],
+          "starts_with_zero": 13,
+          "random_cap5_expected_per_start_sum": 23.50540546417336,
+          "random_cap5_expected_pooled_p": 25.168259927567075,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.65,
+          "pooled_base_rate": 0.049982724864678106,
+          "per_start_base_rate_mean": 0.055050296975315,
+          "per_start_base_rate_median": 0.031578947368421054,
+          "per_start_base_rate_sd": 0.06405668186590388,
+          "starts_with_at_least_one": 47,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "47/73",
+          "feasible_neighbours_median": 3,
+          "feasible_neighbours_mean": 5.945205479452055,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 27,
+          "feasible_neighbours_quartiles": [
+            0,
+            3,
+            11
+          ],
+          "starts_with_zero": 26,
+          "random_cap5_expected_per_start_sum": 15.648237142272427,
+          "random_cap5_expected_pooled_p": 16.508855568137353,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.7,
+          "pooled_base_rate": 0.025106530001151674,
+          "per_start_base_rate_mean": 0.02867013423970886,
+          "per_start_base_rate_median": 0.010526315789473684,
+          "per_start_base_rate_sd": 0.043580756885666205,
+          "starts_with_at_least_one": 39,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "39/73",
+          "feasible_neighbours_median": 1,
+          "feasible_neighbours_mean": 2.9863013698630136,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 18,
+          "feasible_neighbours_quartiles": [
+            0,
+            1,
+            4
+          ],
+          "starts_with_zero": 34,
+          "random_cap5_expected_per_start_sum": 8.707138744952314,
+          "random_cap5_expected_pooled_p": 8.71514521032122,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.75,
+          "pooled_base_rate": 0.010940919037199124,
+          "per_start_base_rate_mean": 0.012772513475469496,
+          "per_start_base_rate_median": 0.0,
+          "per_start_base_rate_sd": 0.02322197459009327,
+          "starts_with_at_least_one": 26,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "26/73",
+          "feasible_neighbours_median": 0,
+          "feasible_neighbours_mean": 1.3013698630136987,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 11,
+          "feasible_neighbours_quartiles": [
+            0,
+            0,
+            2
+          ],
+          "starts_with_zero": 47,
+          "random_cap5_expected_per_start_sum": 4.183611209727702,
+          "random_cap5_expected_pooled_p": 3.907002580171425,
+          "n_neighbours_pooled": 8683
+        },
+        {
+          "t": 0.8,
+          "pooled_base_rate": 0.0042612000460670275,
+          "per_start_base_rate_mean": 0.004885501424794864,
+          "per_start_base_rate_median": 0.0,
+          "per_start_base_rate_sd": 0.01236523451397722,
+          "starts_with_at_least_one": 16,
+          "n_starts": 73,
+          "exhaustive_distance1_ceiling": "16/73",
+          "feasible_neighbours_median": 0,
+          "feasible_neighbours_mean": 0.5068493150684932,
+          "feasible_neighbours_min": 0,
+          "feasible_neighbours_max": 8,
+          "feasible_neighbours_quartiles": [
+            0,
+            0,
+            0
+          ],
+          "starts_with_zero": 57,
+          "random_cap5_expected_per_start_sum": 1.6601859014113733,
+          "random_cap5_expected_pooled_p": 1.542139166829938,
+          "n_neighbours_pooled": 8683
+        }
+      ],
+      "cap": 5,
+      "sources": {
+        "pool300_csv": "experiments\\runs\\v1_select_starts_pool300__20261127T035320Z\\pool300_v1_scores.csv",
+        "pool300_csv_sha256": "8a026b460d2b0ac29c77a636d17358ead7f8bf97f462c0d40a62803fcde385f0",
+        "neighbours_run": "experiments\\runs\\v1_neighbourhoods_73__20261127T041737Z",
+        "neighbours_jsonl_sha256": "2dd5052b2e6bb9a7f457099eb7ebb8f23b4d663b3addc6b0f5777446046646aa",
+        "starts_file_sha256": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+        "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac"
+      },
+      "caveats": [
+        "Layer 1 is the real task at t. Layer 2 is the SAME 73 peptides under a higher standard, not the task at t.",
+        "Neither layer extrapolates the LLM arm: the loop's acceptance and stopping consult the 0.5 rule, so a new threshold requires re-running the arm.",
+        "random_cap5_* are closed-form WITH replacement; the archived AUDIT 41 figures used a without-replacement variant (<1 peptide difference there)."
+      ]
+    },
+    "predictor_calls_this_run": 0,
+    "notice": "No predictor call: existing scores re-judged only."
+  }
+}

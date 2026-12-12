@@ -1,0 +1,653 @@
+{
+ "harness_config": "experiments/config/harness_released.toml",
+ "harness_config_thresholds": {
+  "sol_min": 0.5,
+  "nf_min": 0.5,
+  "hem_max": 0.5
+ },
+ "inputs": {
+  "results/derived/margin_v1_enumerations.csv": "a44ba86a5dec001aacb3cce4b619c4610241df3d207e55cc32e77d028e3ef9cf",
+  "results/derived/margin_arms_v1.csv": "14dc3a9cf5a95b7dcad40e27d0c94e72911cf3a07a96f4640011783ae6858464",
+  "results/derived/length_tables_a2.csv": "e564051b108a5368924752bfd8c092194e2d28a4797a93f2433dd3a379ab23b1",
+  "data/starts_v1_73.json": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039"
+ },
+ "gate_checks": [
+  {
+   "pass": true,
+   "check": "input unchanged: results/derived/margin_v1_enumerations.csv",
+   "detail": "a44ba86a5dec001aacb3cce4b619c4610241df3d207e55cc32e77d028e3ef9cf"
+  },
+  {
+   "pass": true,
+   "check": "input unchanged: results/derived/margin_arms_v1.csv",
+   "detail": "14dc3a9cf5a95b7dcad40e27d0c94e72911cf3a07a96f4640011783ae6858464"
+  },
+  {
+   "pass": true,
+   "check": "input unchanged: results/derived/length_tables_a2.csv",
+   "detail": "e564051b108a5368924752bfd8c092194e2d28a4797a93f2433dd3a379ab23b1"
+  },
+  {
+   "pass": true,
+   "check": "input unchanged: data/starts_v1_73.json",
+   "detail": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039"
+  },
+  {
+   "pass": true,
+   "check": "thresholds from scoring.py are the pre-registered 0.50 on all three",
+   "detail": "{'sol_min': 0.5, 'nf_min': 0.5, 'hem_max': 0.5}"
+  },
+  {
+   "pass": true,
+   "check": "predictor/scale as released",
+   "detail": "('released', 'prob')"
+  },
+  {
+   "pass": true,
+   "check": "enumeration is the 19,236-row union",
+   "detail": "19236"
+  },
+  {
+   "pass": true,
+   "check": "substitution rows == 8,683",
+   "detail": "8683"
+  },
+  {
+   "pass": true,
+   "check": "indel rows == 10,143 insertions + 410 deletions",
+   "detail": "(10143, 410)"
+  },
+  {
+   "pass": true,
+   "check": "union feasible == 4,737",
+   "detail": "4737"
+  },
+  {
+   "pass": true,
+   "check": "73 starts",
+   "detail": "73"
+  },
+  {
+   "pass": true,
+   "check": "scoring.is_feasible reproduces stored_feasible on every row",
+   "detail": "0/19236 rows disagree"
+  },
+  {
+   "pass": true,
+   "check": "T1 rows sum to the 8,683 substitution candidates",
+   "detail": "8683"
+  },
+  {
+   "pass": true,
+   "check": "T3 reads the 1,168 committed arm rows",
+   "detail": "1168"
+  },
+  {
+   "pass": true,
+   "check": "T4 per-parent-length counts equal the committed length_tables_a2 T3 block",
+   "detail": "0 disagreements over 21 cells"
+  }
+ ],
+ "T1_by_removed_residue": {
+  "keyed_on": "from (the residue removed); contrast margin_v1.py:334, keyed on to",
+  "rows": [
+   {
+    "removed_residue": "A",
+    "n": 323,
+    "feasible": 133,
+    "feasible_rate": 0.4117647058823529
+   },
+   {
+    "removed_residue": "C",
+    "n": 19,
+    "feasible": 1,
+    "feasible_rate": 0.05263157894736842
+   },
+   {
+    "removed_residue": "D",
+    "n": 570,
+    "feasible": 41,
+    "feasible_rate": 0.07192982456140351
+   },
+   {
+    "removed_residue": "E",
+    "n": 988,
+    "feasible": 193,
+    "feasible_rate": 0.19534412955465588
+   },
+   {
+    "removed_residue": "F",
+    "n": 228,
+    "feasible": 104,
+    "feasible_rate": 0.45614035087719296
+   },
+   {
+    "removed_residue": "G",
+    "n": 646,
+    "feasible": 85,
+    "feasible_rate": 0.13157894736842105
+   },
+   {
+    "removed_residue": "H",
+    "n": 0,
+    "feasible": 0,
+    "feasible_rate": null
+   },
+   {
+    "removed_residue": "I",
+    "n": 228,
+    "feasible": 87,
+    "feasible_rate": 0.3815789473684211
+   },
+   {
+    "removed_residue": "K",
+    "n": 1349,
+    "feasible": 60,
+    "feasible_rate": 0.04447739065974796
+   },
+   {
+    "removed_residue": "L",
+    "n": 589,
+    "feasible": 213,
+    "feasible_rate": 0.3616298811544992
+   },
+   {
+    "removed_residue": "M",
+    "n": 57,
+    "feasible": 4,
+    "feasible_rate": 0.07017543859649122
+   },
+   {
+    "removed_residue": "N",
+    "n": 19,
+    "feasible": 0,
+    "feasible_rate": 0.0
+   },
+   {
+    "removed_residue": "P",
+    "n": 38,
+    "feasible": 0,
+    "feasible_rate": 0.0
+   },
+   {
+    "removed_residue": "Q",
+    "n": 19,
+    "feasible": 9,
+    "feasible_rate": 0.47368421052631576
+   },
+   {
+    "removed_residue": "R",
+    "n": 1159,
+    "feasible": 171,
+    "feasible_rate": 0.14754098360655737
+   },
+   {
+    "removed_residue": "S",
+    "n": 703,
+    "feasible": 55,
+    "feasible_rate": 0.07823613086770982
+   },
+   {
+    "removed_residue": "T",
+    "n": 532,
+    "feasible": 82,
+    "feasible_rate": 0.15413533834586465
+   },
+   {
+    "removed_residue": "V",
+    "n": 171,
+    "feasible": 76,
+    "feasible_rate": 0.4444444444444444
+   },
+   {
+    "removed_residue": "W",
+    "n": 836,
+    "feasible": 413,
+    "feasible_rate": 0.49401913875598086
+   },
+   {
+    "removed_residue": "Y",
+    "n": 209,
+    "feasible": 79,
+    "feasible_rate": 0.37799043062200954
+   }
+  ],
+  "residues_never_removed": [
+   "H"
+  ],
+  "n_residues_present": 19,
+  "pooled": {
+   "n": 8683,
+   "feasible": 1806,
+   "feasible_rate": 0.207992629275596
+  },
+  "ranked_by_rate": [
+   [
+    "W",
+    0.49401913875598086,
+    836
+   ],
+   [
+    "Q",
+    0.47368421052631576,
+    19
+   ],
+   [
+    "F",
+    0.45614035087719296,
+    228
+   ],
+   [
+    "V",
+    0.4444444444444444,
+    171
+   ],
+   [
+    "A",
+    0.4117647058823529,
+    323
+   ],
+   [
+    "I",
+    0.3815789473684211,
+    228
+   ],
+   [
+    "Y",
+    0.37799043062200954,
+    209
+   ],
+   [
+    "L",
+    0.3616298811544992,
+    589
+   ],
+   [
+    "E",
+    0.19534412955465588,
+    988
+   ],
+   [
+    "T",
+    0.15413533834586465,
+    532
+   ],
+   [
+    "R",
+    0.14754098360655737,
+    1159
+   ],
+   [
+    "G",
+    0.13157894736842105,
+    646
+   ],
+   [
+    "S",
+    0.07823613086770982,
+    703
+   ],
+   [
+    "D",
+    0.07192982456140351,
+    570
+   ],
+   [
+    "M",
+    0.07017543859649122,
+    57
+   ],
+   [
+    "C",
+    0.05263157894736842,
+    19
+   ],
+   [
+    "K",
+    0.04447739065974796,
+    1349
+   ],
+   [
+    "N",
+    0.0,
+    19
+   ],
+   [
+    "P",
+    0.0,
+    38
+   ]
+  ],
+  "W": {
+   "removed_residue": "W",
+   "n": 836,
+   "feasible": 413,
+   "feasible_rate": 0.49401913875598086
+  }
+ },
+ "T2_raw_property_distributions": {
+  "sol": {
+   "n": 19236,
+   "min": 0.0877254530787468,
+   "max": 0.9866662621498108,
+   "mean": 0.8229354769653796,
+   "median": 0.9108108878135681,
+   "p10_linear": 0.5081030428409576,
+   "q25_linear": 0.7570247054100037,
+   "q75_linear": 0.9587695449590683,
+   "p90_linear": 0.9767597913742065,
+   "median_nearest_rank": 0.9108036160469055,
+   "p90_nearest_rank": 0.9767614603042603,
+   "sd_sample": 0.196525731256813,
+   "sd_population": 0.19652062291086106
+  },
+  "nf": {
+   "n": 19236,
+   "min": 0.0035979198291897774,
+   "max": 0.9707801342010498,
+   "mean": 0.4000720114470755,
+   "median": 0.38485315442085266,
+   "p10_linear": 0.163127563893795,
+   "q25_linear": 0.26274504512548447,
+   "q75_linear": 0.5204239934682846,
+   "p90_linear": 0.6573277413845062,
+   "median_nearest_rank": 0.3848245143890381,
+   "p90_nearest_rank": 0.6573611497879028,
+   "sd_sample": 0.18933928161752825,
+   "sd_population": 0.18933436007088594
+  },
+  "hem": {
+   "n": 19236,
+   "min": 0.0034517254680395126,
+   "max": 0.7512901425361633,
+   "mean": 0.15842001021786276,
+   "median": 0.09324463084340096,
+   "p10_linear": 0.015390770975500345,
+   "q25_linear": 0.03216871805489063,
+   "q75_linear": 0.25282349437475204,
+   "p90_linear": 0.41401490569114685,
+   "median_nearest_rank": 0.0932241901755333,
+   "p90_nearest_rank": 0.41401490569114685,
+   "sd_sample": 0.157057367038028,
+   "sd_population": 0.15705328460383478
+  },
+  "sub_space_only": {
+   "sol": {
+    "n": 8683,
+    "min": 0.0877254530787468,
+    "max": 0.9866662621498108,
+    "mean": 0.8087122136857616,
+    "median": 0.9025108218193054,
+    "p10_linear": 0.4678889513015747,
+    "q25_linear": 0.7277782261371613,
+    "q75_linear": 0.9569275975227356,
+    "p90_linear": 0.9766934871673584,
+    "median_nearest_rank": 0.9025108218193054,
+    "p90_nearest_rank": 0.9766945838928223,
+    "sd_sample": 0.20700961833900344,
+    "sd_population": 0.20699769759854042
+   },
+   "nf": {
+    "n": 8683,
+    "min": 0.0035979198291897774,
+    "max": 0.9707801342010498,
+    "mean": 0.38408035187633754,
+    "median": 0.3710930347442627,
+    "p10_linear": 0.13685423731803895,
+    "q25_linear": 0.2385212779045105,
+    "q75_linear": 0.5028984248638153,
+    "p90_linear": 0.6587353587150574,
+    "median_nearest_rank": 0.3710930347442627,
+    "p90_nearest_rank": 0.6587680578231812,
+    "sd_sample": 0.19529310225038035,
+    "sd_population": 0.19528185621068023
+   },
+   "hem": {
+    "n": 8683,
+    "min": 0.004446059465408325,
+    "max": 0.7512901425361633,
+    "mean": 0.18429310095092005,
+    "median": 0.12118303775787354,
+    "p10_linear": 0.018617019802331925,
+    "q25_linear": 0.04097169637680054,
+    "q75_linear": 0.30437739193439484,
+    "p90_linear": 0.4531491994857788,
+    "median_nearest_rank": 0.12118303775787354,
+    "p90_nearest_rank": 0.45317086577415466,
+    "sd_sample": 0.16878973205921372,
+    "sd_population": 0.16878001222781241
+   }
+  }
+ },
+ "T3_terminal_margin_sd": {
+  "restriction": "terminal margin of peptides that ended feasible (final_feasible == True)",
+  "note": "both sd conventions are reported: sd_sample is the n-1 divisor, sd_population the n divisor. They differ in the third decimal here.",
+  "arms": {
+   "claude-sonnet-5-5": {
+    "n_rows": 219,
+    "n_feasible": 219,
+    "n_not_feasible": 0,
+    "per_seed": {
+     "fb_claude_v1_73_s0": {
+      "n_feasible": 73,
+      "mean": 0.12436726975114379,
+      "median": 0.12098604440689087,
+      "sd_sample": 0.07797289775641321,
+      "sd_population": 0.07743699520151753
+     },
+     "fb_claude_v1_73_s1": {
+      "n_feasible": 73,
+      "mean": 0.11567372859340824,
+      "median": 0.11893445253372192,
+      "sd_sample": 0.0752578141671852,
+      "sd_population": 0.07474057220172622
+     },
+     "fb_claude_v1_73_s2": {
+      "n_feasible": 73,
+      "mean": 0.11373625593642665,
+      "median": 0.11628758907318115,
+      "sd_sample": 0.07676731582907083,
+      "sd_population": 0.07623969915880414
+     }
+    },
+    "per_seed_sd_sample_range": [
+     0.0752578141671852,
+     0.07797289775641321
+    ],
+    "pooled": {
+     "mean": 0.1179257514269929,
+     "median": 0.11893445253372192,
+     "sd_sample": 0.07646205600562689,
+     "sd_population": 0.0762872853633664
+    }
+   },
+   "gpt-6-luna": {
+    "n_rows": 219,
+    "n_feasible": 215,
+    "n_not_feasible": 4,
+    "per_seed": {
+     "fb_v1_73_s0": {
+      "n_feasible": 70,
+      "mean": 0.11393653133085796,
+      "median": 0.10985641181468964,
+      "sd_sample": 0.08164321264195919,
+      "sd_population": 0.08105794909150854
+     },
+     "fb_v1_73_s1": {
+      "n_feasible": 72,
+      "mean": 0.11204223417573506,
+      "median": 0.10744418203830719,
+      "sd_sample": 0.08279937354156247,
+      "sd_population": 0.08222236739308927
+     },
+     "fb_v1_73_s2": {
+      "n_feasible": 73,
+      "mean": 0.11515914536502263,
+      "median": 0.113583505153656,
+      "sd_sample": 0.08435912867264656,
+      "sd_population": 0.08377933397621658
+     }
+    },
+    "per_seed_sd_sample_range": [
+     0.08164321264195919,
+     0.08435912867264656
+    ],
+    "pooled": {
+     "mean": 0.11371728216492852,
+     "median": 0.11272391676902771,
+     "sd_sample": 0.08258179476560377,
+     "sd_population": 0.08238952024450052
+    }
+   },
+   "random": {
+    "n_rows": 730,
+    "n_feasible": 499,
+    "n_not_feasible": 231,
+    "per_seed": {
+     "rc_v1_73_s0": {
+      "n_feasible": 45,
+      "mean": 0.10574860274791717,
+      "median": 0.0956341028213501,
+      "sd_sample": 0.0776814999295784,
+      "sd_population": 0.07681352296707482
+     },
+     "rc_v1_73_s1": {
+      "n_feasible": 45,
+      "mean": 0.10361261897616916,
+      "median": 0.08852756023406982,
+      "sd_sample": 0.06817569287240959,
+      "sd_population": 0.067413929378275
+     },
+     "rc_v1_73_s2": {
+      "n_feasible": 52,
+      "mean": 0.09377828584267543,
+      "median": 0.07662039995193481,
+      "sd_sample": 0.06789680348950845,
+      "sd_population": 0.06724078034152559
+     },
+     "rc_v1_73_s3": {
+      "n_feasible": 56,
+      "mean": 0.10007233545184135,
+      "median": 0.08860167860984802,
+      "sd_sample": 0.07616014526773915,
+      "sd_population": 0.0754770808396463
+     },
+     "rc_v1_73_s4": {
+      "n_feasible": 55,
+      "mean": 0.10484297668392008,
+      "median": 0.08540940284729004,
+      "sd_sample": 0.0867267589792135,
+      "sd_population": 0.08593471719266517
+     },
+     "rc_v1_73_s5": {
+      "n_feasible": 48,
+      "mean": 0.10452787826458614,
+      "median": 0.10350507497787476,
+      "sd_sample": 0.07056928975326673,
+      "sd_population": 0.06983032394746574
+     },
+     "rc_v1_73_s6": {
+      "n_feasible": 47,
+      "mean": 0.07241535567222758,
+      "median": 0.050608307123184204,
+      "sd_sample": 0.06539873738661454,
+      "sd_population": 0.06469926553911044
+     },
+     "rc_v1_73_s7": {
+      "n_feasible": 50,
+      "mean": 0.0951033467054367,
+      "median": 0.07418467104434967,
+      "sd_sample": 0.07341768395123098,
+      "sd_population": 0.07267979905329666
+     },
+     "rc_v1_73_s8": {
+      "n_feasible": 51,
+      "mean": 0.09646685947390164,
+      "median": 0.09190839529037476,
+      "sd_sample": 0.08181274178178152,
+      "sd_population": 0.08100668525941608
+     },
+     "rc_v1_73_s9": {
+      "n_feasible": 50,
+      "mean": 0.07833840131759644,
+      "median": 0.0561552494764328,
+      "sd_sample": 0.06338983366748539,
+      "sd_population": 0.06275273374239272
+     }
+    },
+    "per_seed_sd_sample_range": [
+     0.06338983366748539,
+     0.0867267589792135
+    ],
+    "pooled": {
+     "mean": 0.09555290070528497,
+     "median": 0.08066901564598083,
+     "sd_sample": 0.07382750788275619,
+     "sd_population": 0.07375349532492002
+    }
+   }
+  }
+ },
+ "T4_ins_minus_sub_by_parent_length": {
+  "method": "rates computed as feasible/n in full precision, then subtracted. The rates_rounded_* columns show what pre-rounding the rates does instead.",
+  "rows": [
+   {
+    "parent_length": 4,
+    "sub_n": 76,
+    "sub_feasible": 22,
+    "sub_rate_full": 0.2894736842105263,
+    "ins_n": 96,
+    "ins_feasible": 63,
+    "ins_rate_full": 0.65625,
+    "ins_minus_sub_full": 0.3667763157894737,
+    "ins_minus_sub_3dp": 0.367,
+    "ins_minus_sub_4dp": 0.3668,
+    "rates_rounded_3dp_then_subtracted": 0.367,
+    "rates_rounded_4dp_then_subtracted": 0.3667
+   },
+   {
+    "parent_length": 5,
+    "sub_n": 3800,
+    "sub_feasible": 921,
+    "sub_rate_full": 0.24236842105263157,
+    "ins_n": 4600,
+    "ins_feasible": 1872,
+    "ins_rate_full": 0.40695652173913044,
+    "ins_minus_sub_full": 0.16458810068649887,
+    "ins_minus_sub_3dp": 0.165,
+    "ins_minus_sub_4dp": 0.1646,
+    "rates_rounded_3dp_then_subtracted": 0.165,
+    "rates_rounded_4dp_then_subtracted": 0.1646
+   },
+   {
+    "parent_length": 6,
+    "sub_n": 570,
+    "sub_feasible": 145,
+    "sub_rate_full": 0.2543859649122807,
+    "ins_n": 670,
+    "ins_feasible": 237,
+    "ins_rate_full": 0.3537313432835821,
+    "ins_minus_sub_full": 0.09934537837130136,
+    "ins_minus_sub_3dp": 0.099,
+    "ins_minus_sub_4dp": 0.0993,
+    "rates_rounded_3dp_then_subtracted": 0.1,
+    "rates_rounded_4dp_then_subtracted": 0.0993
+   },
+   {
+    "parent_length": 7,
+    "sub_n": 1064,
+    "sub_feasible": 293,
+    "sub_rate_full": 0.27537593984962405,
+    "ins_n": 1224,
+    "ins_feasible": 339,
+    "ins_rate_full": 0.2769607843137255,
+    "ins_minus_sub_full": 0.0015848444641014536,
+    "ins_minus_sub_3dp": 0.002,
+    "ins_minus_sub_4dp": 0.0016,
+    "rates_rounded_3dp_then_subtracted": 0.002,
+    "rates_rounded_4dp_then_subtracted": 0.0016
+   }
+  ],
+  "disagreements_with_length_tables_a2": []
+ }
+}

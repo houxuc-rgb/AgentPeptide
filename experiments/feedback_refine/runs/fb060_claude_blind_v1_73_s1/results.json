@@ -1,0 +1,1540 @@
+{
+  "exp_id": "fb060_claude_blind_v1_73_s1",
+  "method": "feedback_refinement",
+  "mode": "record",
+  "rows": [
+    {
+      "seq_id": "hem_0",
+      "start_seq": "KGKWR",
+      "final_seq": "KGKSR",
+      "start_scores": {
+        "solubility": 0.9161585569381714,
+        "nonfouling": 0.3617548644542694,
+        "hemolysis": 0.24436628818511963,
+        "S": 2.033547133207321
+      },
+      "final_scores": {
+        "solubility": 0.9240525364875793,
+        "nonfouling": 0.7775343060493469,
+        "hemolysis": 0.18388918042182922,
+        "S": 2.517697662115097
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_2",
+      "start_seq": "EKRKWWRR",
+      "final_seq": "EKRKSWRR",
+      "start_scores": {
+        "solubility": 0.9195816516876221,
+        "nonfouling": 0.3825942277908325,
+        "hemolysis": 0.14691203832626343,
+        "S": 2.155263841152191
+      },
+      "final_scores": {
+        "solubility": 0.9451147317886353,
+        "nonfouling": 0.628200888633728,
+        "hemolysis": 0.2009270191192627,
+        "S": 2.3723886013031006
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_5",
+      "start_seq": "RGRWRWRR",
+      "final_seq": "RGRSRWRR",
+      "start_scores": {
+        "solubility": 0.4644419848918915,
+        "nonfouling": 0.27264177799224854,
+        "hemolysis": 0.024570252746343613,
+        "S": 1.7125135101377964
+      },
+      "final_scores": {
+        "solubility": 0.5158082246780396,
+        "nonfouling": 0.6237139105796814,
+        "hemolysis": 0.060699570924043655,
+        "S": 2.0788225643336773
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_8",
+      "start_seq": "TTEKI",
+      "final_seq": "TTEKS",
+      "start_scores": {
+        "solubility": 0.7255662679672241,
+        "nonfouling": 0.3995266854763031,
+        "hemolysis": 0.26531410217285156,
+        "S": 1.8597788512706757
+      },
+      "final_scores": {
+        "solubility": 0.9724984169006348,
+        "nonfouling": 0.6468603610992432,
+        "hemolysis": 0.3810655474662781,
+        "S": 2.2382932305336
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_10",
+      "start_seq": "DEDAWEI",
+      "final_seq": "DEDASET",
+      "start_scores": {
+        "solubility": 0.5727725625038147,
+        "nonfouling": 0.36979660391807556,
+        "hemolysis": 0.07497680187225342,
+        "S": 1.8675923645496368
+      },
+      "final_scores": {
+        "solubility": 0.9216942191123962,
+        "nonfouling": 0.6739739775657654,
+        "hemolysis": 0.20365816354751587,
+        "S": 2.3920100331306458
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_12",
+      "start_seq": "KETLLD",
+      "final_seq": "KETSLD",
+      "start_scores": {
+        "solubility": 0.8609703183174133,
+        "nonfouling": 0.4370711147785187,
+        "hemolysis": 0.12789687514305115,
+        "S": 2.170144557952881
+      },
+      "final_scores": {
+        "solubility": 0.9101194143295288,
+        "nonfouling": 0.704169511795044,
+        "hemolysis": 0.17961427569389343,
+        "S": 2.4346746504306793
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_13",
+      "start_seq": "KSKWRAR",
+      "final_seq": "KSKSRAR",
+      "start_scores": {
+        "solubility": 0.8864915370941162,
+        "nonfouling": 0.47730425000190735,
+        "hemolysis": 0.1411276012659073,
+        "S": 2.2226681858301163
+      },
+      "final_scores": {
+        "solubility": 0.8899858593940735,
+        "nonfouling": 0.8064759373664856,
+        "hemolysis": 0.10688544064760208,
+        "S": 2.589576356112957
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_14",
+      "start_seq": "DGKWR",
+      "final_seq": "DGKSR",
+      "start_scores": {
+        "solubility": 0.9612208604812622,
+        "nonfouling": 0.3081296682357788,
+        "hemolysis": 0.4668729603290558,
+        "S": 1.8024775683879852
+      },
+      "final_scores": {
+        "solubility": 0.9674001336097717,
+        "nonfouling": 0.6611659526824951,
+        "hemolysis": 0.39301109313964844,
+        "S": 2.2355549931526184
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_16",
+      "start_seq": "KKSFF",
+      "final_seq": "KKSFS",
+      "start_scores": {
+        "solubility": 0.8627496361732483,
+        "nonfouling": 0.4074620306491852,
+        "hemolysis": 0.19141621887683868,
+        "S": 2.078795447945595
+      },
+      "final_scores": {
+        "solubility": 0.9651356935501099,
+        "nonfouling": 0.6960592865943909,
+        "hemolysis": 0.1869320422410965,
+        "S": 2.4742629379034042
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_17",
+      "start_seq": "TRTMLGAV",
+      "final_seq": "TRTSSGAS",
+      "start_scores": {
+        "solubility": 0.19025211036205292,
+        "nonfouling": 0.2786867320537567,
+        "hemolysis": 0.022980015724897385,
+        "S": 1.4459588266909122
+      },
+      "final_scores": {
+        "solubility": 0.9793439507484436,
+        "nonfouling": 0.6672581434249878,
+        "hemolysis": 0.04428134113550186,
+        "S": 2.6023207530379295
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "hem_18",
+      "start_seq": "GDDRW",
+      "final_seq": "GDDRS",
+      "start_scores": {
+        "solubility": 0.9809173345565796,
+        "nonfouling": 0.3873111605644226,
+        "hemolysis": 0.31623974442481995,
+        "S": 2.0519887506961823
+      },
+      "final_scores": {
+        "solubility": 0.9812055826187134,
+        "nonfouling": 0.6159959435462952,
+        "hemolysis": 0.3411780297756195,
+        "S": 2.256023496389389
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_20",
+      "start_seq": "RRGKR",
+      "final_seq": "RRSKR",
+      "start_scores": {
+        "solubility": 0.46775344014167786,
+        "nonfouling": 0.9026728272438049,
+        "hemolysis": 0.30560946464538574,
+        "S": 2.064816802740097
+      },
+      "final_scores": {
+        "solubility": 0.6855995655059814,
+        "nonfouling": 0.8045440912246704,
+        "hemolysis": 0.30014321208000183,
+        "S": 2.19000044465065
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_22",
+      "start_seq": "KSRWRAWWK",
+      "final_seq": "KSRSRASWK",
+      "start_scores": {
+        "solubility": 0.9243225455284119,
+        "nonfouling": 0.1950666904449463,
+        "hemolysis": 0.04719455540180206,
+        "S": 2.072194680571556
+      },
+      "final_scores": {
+        "solubility": 0.9400742650032043,
+        "nonfouling": 0.6597546935081482,
+        "hemolysis": 0.043353788554668427,
+        "S": 2.556475169956684
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_26",
+      "start_seq": "DSRWR",
+      "final_seq": "DSRSR",
+      "start_scores": {
+        "solubility": 0.9442611336708069,
+        "nonfouling": 0.28641101717948914,
+        "hemolysis": 0.5276402831077576,
+        "S": 1.7030318677425385
+      },
+      "final_scores": {
+        "solubility": 0.9516185522079468,
+        "nonfouling": 0.6834871768951416,
+        "hemolysis": 0.46680140495300293,
+        "S": 2.1683043241500854
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_27",
+      "start_seq": "RKRKWW",
+      "final_seq": "RKRKSW",
+      "start_scores": {
+        "solubility": 0.9397247433662415,
+        "nonfouling": 0.37506332993507385,
+        "hemolysis": 0.04119473695755005,
+        "S": 2.2735933363437653
+      },
+      "final_scores": {
+        "solubility": 0.9645116925239563,
+        "nonfouling": 0.6233445405960083,
+        "hemolysis": 0.08195517212152481,
+        "S": 2.50590106099844
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_28",
+      "start_seq": "KSKWR",
+      "final_seq": "KSKSR",
+      "start_scores": {
+        "solubility": 0.9365456104278564,
+        "nonfouling": 0.42650967836380005,
+        "hemolysis": 0.28774115443229675,
+        "S": 2.0753141343593597
+      },
+      "final_scores": {
+        "solubility": 0.9418957233428955,
+        "nonfouling": 0.8441001176834106,
+        "hemolysis": 0.25198841094970703,
+        "S": 2.534007430076599
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_30",
+      "start_seq": "EGDFL",
+      "final_seq": "EGDTS",
+      "start_scores": {
+        "solubility": 0.7366745471954346,
+        "nonfouling": 0.30151134729385376,
+        "hemolysis": 0.39898329973220825,
+        "S": 1.63920259475708
+      },
+      "final_scores": {
+        "solubility": 0.9776750206947327,
+        "nonfouling": 0.6655822396278381,
+        "hemolysis": 0.34496814012527466,
+        "S": 2.298289120197296
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_31",
+      "start_seq": "TEDFL",
+      "final_seq": "TEDST",
+      "start_scores": {
+        "solubility": 0.766552746295929,
+        "nonfouling": 0.2235775887966156,
+        "hemolysis": 0.3026016652584076,
+        "S": 1.687528669834137
+      },
+      "final_scores": {
+        "solubility": 0.9677205085754395,
+        "nonfouling": 0.7255694270133972,
+        "hemolysis": 0.36902308464050293,
+        "S": 2.3242668509483337
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_33",
+      "start_seq": "ERDRW",
+      "final_seq": "ERDRS",
+      "start_scores": {
+        "solubility": 0.8677956461906433,
+        "nonfouling": 0.4813273549079895,
+        "hemolysis": 0.438721239566803,
+        "S": 1.9104017615318298
+      },
+      "final_scores": {
+        "solubility": 0.9410238265991211,
+        "nonfouling": 0.7403317093849182,
+        "hemolysis": 0.42712563276290894,
+        "S": 2.2542299032211304
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_34",
+      "start_seq": "RRSRR",
+      "final_seq": "KRERR",
+      "start_scores": {
+        "solubility": 0.4003268778324127,
+        "nonfouling": 0.7703372836112976,
+        "hemolysis": 0.2703549265861511,
+        "S": 1.9003092348575592
+      },
+      "final_scores": {
+        "solubility": 0.6801451444625854,
+        "nonfouling": 0.8370151519775391,
+        "hemolysis": 0.4661935865879059,
+        "S": 2.0509667098522186
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 4,
+      "n_candidates": 4
+    },
+    {
+      "seq_id": "hem_35",
+      "start_seq": "RESFLKAL",
+      "final_seq": "RESFTKAS",
+      "start_scores": {
+        "solubility": 0.5597588419914246,
+        "nonfouling": 0.4495105743408203,
+        "hemolysis": 0.02260778471827507,
+        "S": 1.9866616316139698
+      },
+      "final_scores": {
+        "solubility": 0.9565820693969727,
+        "nonfouling": 0.6590104699134827,
+        "hemolysis": 0.022140443325042725,
+        "S": 2.5934520959854126
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_36",
+      "start_seq": "KGKWRWRWR",
+      "final_seq": "KGKSRSRWR",
+      "start_scores": {
+        "solubility": 0.8678805828094482,
+        "nonfouling": 0.16155149042606354,
+        "hemolysis": 0.03992748633027077,
+        "S": 1.989504586905241
+      },
+      "final_scores": {
+        "solubility": 0.8895840644836426,
+        "nonfouling": 0.7124390602111816,
+        "hemolysis": 0.04565462842583656,
+        "S": 2.5563684962689877
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_38",
+      "start_seq": "TGDFL",
+      "final_seq": "TGDST",
+      "start_scores": {
+        "solubility": 0.756090521812439,
+        "nonfouling": 0.22739288210868835,
+        "hemolysis": 0.18850934505462646,
+        "S": 1.7949740588665009
+      },
+      "final_scores": {
+        "solubility": 0.9837849140167236,
+        "nonfouling": 0.6354346871376038,
+        "hemolysis": 0.23089714348316193,
+        "S": 2.3883224576711655
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_39",
+      "start_seq": "KKKAWKWPWKW",
+      "final_seq": "KKKASKSPWKW",
+      "start_scores": {
+        "solubility": 0.9355598092079163,
+        "nonfouling": 0.339180052280426,
+        "hemolysis": 0.06034092605113983,
+        "S": 2.2143989354372025
+      },
+      "final_scores": {
+        "solubility": 0.9566454887390137,
+        "nonfouling": 0.6439219117164612,
+        "hemolysis": 0.010666098445653915,
+        "S": 2.589901302009821
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_41",
+      "start_seq": "TTKRLEGL",
+      "final_seq": "TTKRLEGS",
+      "start_scores": {
+        "solubility": 0.8545377254486084,
+        "nonfouling": 0.49521374702453613,
+        "hemolysis": 0.018346093595027924,
+        "S": 2.3314053788781166
+      },
+      "final_scores": {
+        "solubility": 0.9631349444389343,
+        "nonfouling": 0.6259713172912598,
+        "hemolysis": 0.03263543173670769,
+        "S": 2.5564708299934864
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_43",
+      "start_seq": "GGEVW",
+      "final_seq": "GSSTS",
+      "start_scores": {
+        "solubility": 0.9611577391624451,
+        "nonfouling": 0.13363882899284363,
+        "hemolysis": 0.5740590691566467,
+        "S": 1.520737498998642
+      },
+      "final_scores": {
+        "solubility": 0.9851860404014587,
+        "nonfouling": 0.6013924479484558,
+        "hemolysis": 0.481335312128067,
+        "S": 2.1052431762218475
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 4,
+      "n_candidates": 4
+    },
+    {
+      "seq_id": "hem_44",
+      "start_seq": "DSDKFWE",
+      "final_seq": "DSDKFSE",
+      "start_scores": {
+        "solubility": 0.9239290952682495,
+        "nonfouling": 0.4543270766735077,
+        "hemolysis": 0.32540780305862427,
+        "S": 2.052848368883133
+      },
+      "final_scores": {
+        "solubility": 0.9311226606369019,
+        "nonfouling": 0.6744886040687561,
+        "hemolysis": 0.3039356768131256,
+        "S": 2.3016755878925323
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_45",
+      "start_seq": "RRKRLG",
+      "final_seq": "RRKRSG",
+      "start_scores": {
+        "solubility": 0.423406183719635,
+        "nonfouling": 0.6895772814750671,
+        "hemolysis": 0.03592412918806076,
+        "S": 2.0770593360066414
+      },
+      "final_scores": {
+        "solubility": 0.8767397999763489,
+        "nonfouling": 0.7907875776290894,
+        "hemolysis": 0.05640284717082977,
+        "S": 2.6111245304346085
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_46",
+      "start_seq": "TKTKW",
+      "final_seq": "TKTKS",
+      "start_scores": {
+        "solubility": 0.9722469449043274,
+        "nonfouling": 0.4473709464073181,
+        "hemolysis": 0.2623671889305115,
+        "S": 2.157250702381134
+      },
+      "final_scores": {
+        "solubility": 0.9786455631256104,
+        "nonfouling": 0.772816002368927,
+        "hemolysis": 0.33270254731178284,
+        "S": 2.4187590181827545
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_47",
+      "start_seq": "RRTFLS",
+      "final_seq": "RRTSLS",
+      "start_scores": {
+        "solubility": 0.3216862976551056,
+        "nonfouling": 0.5137007832527161,
+        "hemolysis": 0.043057408183813095,
+        "S": 1.7923296727240086
+      },
+      "final_scores": {
+        "solubility": 0.6245088577270508,
+        "nonfouling": 0.6780080795288086,
+        "hemolysis": 0.11991845816373825,
+        "S": 2.182598479092121
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_48",
+      "start_seq": "STDKWVV",
+      "final_seq": "STDKSVT",
+      "start_scores": {
+        "solubility": 0.977955162525177,
+        "nonfouling": 0.34972065687179565,
+        "hemolysis": 0.1811276227235794,
+        "S": 2.1465481966733932
+      },
+      "final_scores": {
+        "solubility": 0.9837676286697388,
+        "nonfouling": 0.6435203552246094,
+        "hemolysis": 0.2536263167858124,
+        "S": 2.3736616671085358
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_51",
+      "start_seq": "RTRFL",
+      "final_seq": "RTRST",
+      "start_scores": {
+        "solubility": 0.19440671801567078,
+        "nonfouling": 0.21285848319530487,
+        "hemolysis": 0.10270846635103226,
+        "S": 1.3045567348599434
+      },
+      "final_scores": {
+        "solubility": 0.899828314781189,
+        "nonfouling": 0.6982584595680237,
+        "hemolysis": 0.2298775315284729,
+        "S": 2.3682092428207397
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_52",
+      "start_seq": "SERAWLKL",
+      "final_seq": "SERATSKS",
+      "start_scores": {
+        "solubility": 0.9415001273155212,
+        "nonfouling": 0.25626227259635925,
+        "hemolysis": 0.052432071417570114,
+        "S": 2.1453303284943104
+      },
+      "final_scores": {
+        "solubility": 0.9784093499183655,
+        "nonfouling": 0.7510994076728821,
+        "hemolysis": 0.09401381760835648,
+        "S": 2.635494939982891
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "hem_53",
+      "start_seq": "TDEKW",
+      "final_seq": "TDEKS",
+      "start_scores": {
+        "solubility": 0.939388632774353,
+        "nonfouling": 0.43015581369400024,
+        "hemolysis": 0.2843266725540161,
+        "S": 2.085217773914337
+      },
+      "final_scores": {
+        "solubility": 0.9629877805709839,
+        "nonfouling": 0.7203817963600159,
+        "hemolysis": 0.3392839729785919,
+        "S": 2.344085603952408
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_55",
+      "start_seq": "TDSRF",
+      "final_seq": "TDSRS",
+      "start_scores": {
+        "solubility": 0.9148644208908081,
+        "nonfouling": 0.479267418384552,
+        "hemolysis": 0.2814463973045349,
+        "S": 2.112685441970825
+      },
+      "final_scores": {
+        "solubility": 0.9795721173286438,
+        "nonfouling": 0.7083799242973328,
+        "hemolysis": 0.2818851172924042,
+        "S": 2.4060669243335724
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_57",
+      "start_seq": "SGKWRIGWL",
+      "final_seq": "SGKSRTGSL",
+      "start_scores": {
+        "solubility": 0.8385350108146667,
+        "nonfouling": 0.17077518999576569,
+        "hemolysis": 0.02556225098669529,
+        "S": 1.9837479498237371
+      },
+      "final_scores": {
+        "solubility": 0.9827346205711365,
+        "nonfouling": 0.6818918585777283,
+        "hemolysis": 0.07702615112066269,
+        "S": 2.587600328028202
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "hem_58",
+      "start_seq": "TDEKWKL",
+      "final_seq": "TDEKSKL",
+      "start_scores": {
+        "solubility": 0.8993463516235352,
+        "nonfouling": 0.4690452516078949,
+        "hemolysis": 0.17220845818519592,
+        "S": 2.196183145046234
+      },
+      "final_scores": {
+        "solubility": 0.9314678907394409,
+        "nonfouling": 0.6720615029335022,
+        "hemolysis": 0.21819809079170227,
+        "S": 2.385331302881241
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_60",
+      "start_seq": "TRSKW",
+      "final_seq": "TRSKS",
+      "start_scores": {
+        "solubility": 0.9783249497413635,
+        "nonfouling": 0.47658246755599976,
+        "hemolysis": 0.2728871703147888,
+        "S": 2.1820202469825745
+      },
+      "final_scores": {
+        "solubility": 0.9807784557342529,
+        "nonfouling": 0.757460355758667,
+        "hemolysis": 0.32297399640083313,
+        "S": 2.415264815092087
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_61",
+      "start_seq": "STTRW",
+      "final_seq": "STTRS",
+      "start_scores": {
+        "solubility": 0.9784738421440125,
+        "nonfouling": 0.41341063380241394,
+        "hemolysis": 0.42321479320526123,
+        "S": 1.9686696827411652
+      },
+      "final_scores": {
+        "solubility": 0.9788929224014282,
+        "nonfouling": 0.6835809946060181,
+        "hemolysis": 0.4223209023475647,
+        "S": 2.2401530146598816
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_62",
+      "start_seq": "TGEIL",
+      "final_seq": "TGSSS",
+      "start_scores": {
+        "solubility": 0.5951004028320312,
+        "nonfouling": 0.09869024902582169,
+        "hemolysis": 0.0931144654750824,
+        "S": 1.6006761863827705
+      },
+      "final_scores": {
+        "solubility": 0.9842506647109985,
+        "nonfouling": 0.642217218875885,
+        "hemolysis": 0.3058777153491974,
+        "S": 2.320590168237686
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "hem_65",
+      "start_seq": "KKRWR",
+      "final_seq": "KKRSR",
+      "start_scores": {
+        "solubility": 0.837834358215332,
+        "nonfouling": 0.3401121199131012,
+        "hemolysis": 0.3983812928199768,
+        "S": 1.7795651853084564
+      },
+      "final_scores": {
+        "solubility": 0.8567277789115906,
+        "nonfouling": 0.8761112093925476,
+        "hemolysis": 0.32611995935440063,
+        "S": 2.4067190289497375
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_68",
+      "start_seq": "TEEKL",
+      "final_seq": "TEEKS",
+      "start_scores": {
+        "solubility": 0.8920008540153503,
+        "nonfouling": 0.4797651767730713,
+        "hemolysis": 0.4831446707248688,
+        "S": 1.8886213600635529
+      },
+      "final_scores": {
+        "solubility": 0.9536119699478149,
+        "nonfouling": 0.7332709431648254,
+        "hemolysis": 0.42761293053627014,
+        "S": 2.2592699825763702
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_73",
+      "start_seq": "KRKWRW",
+      "final_seq": "KRKSRW",
+      "start_scores": {
+        "solubility": 0.8834841847419739,
+        "nonfouling": 0.2201400250196457,
+        "hemolysis": 0.3171825110912323,
+        "S": 1.7864416986703873
+      },
+      "final_scores": {
+        "solubility": 0.9135053157806396,
+        "nonfouling": 0.6615698933601379,
+        "hemolysis": 0.2650321125984192,
+        "S": 2.3100430965423584
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_78",
+      "start_seq": "KEKAW",
+      "final_seq": "KEKAS",
+      "start_scores": {
+        "solubility": 0.8455811142921448,
+        "nonfouling": 0.3838186264038086,
+        "hemolysis": 0.05778134614229202,
+        "S": 2.1716183945536613
+      },
+      "final_scores": {
+        "solubility": 0.8892149329185486,
+        "nonfouling": 0.6833795309066772,
+        "hemolysis": 0.12780381739139557,
+        "S": 2.4447906464338303
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_84",
+      "start_seq": "KDKWR",
+      "final_seq": "KDKSR",
+      "start_scores": {
+        "solubility": 0.8685969710350037,
+        "nonfouling": 0.4769051969051361,
+        "hemolysis": 0.33467546105384827,
+        "S": 2.0108267068862915
+      },
+      "final_scores": {
+        "solubility": 0.8892602324485779,
+        "nonfouling": 0.8721165060997009,
+        "hemolysis": 0.2753191292285919,
+        "S": 2.486057609319687
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_86",
+      "start_seq": "KDEILKIL",
+      "final_seq": "KDEITKIS",
+      "start_scores": {
+        "solubility": 0.5442541837692261,
+        "nonfouling": 0.22800929844379425,
+        "hemolysis": 0.0281051192432642,
+        "S": 1.7441583629697561
+      },
+      "final_scores": {
+        "solubility": 0.7560738921165466,
+        "nonfouling": 0.6404649019241333,
+        "hemolysis": 0.034796927124261856,
+        "S": 2.361741866916418
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_89",
+      "start_seq": "KDTAFLS",
+      "final_seq": "KDTASTS",
+      "start_scores": {
+        "solubility": 0.8070297837257385,
+        "nonfouling": 0.3476279377937317,
+        "hemolysis": 0.07068290561437607,
+        "S": 2.083974815905094
+      },
+      "final_scores": {
+        "solubility": 0.9625540971755981,
+        "nonfouling": 0.7432276606559753,
+        "hemolysis": 0.06102938577532768,
+        "S": 2.644752372056246
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "hem_91",
+      "start_seq": "KSRWR",
+      "final_seq": "KSRSR",
+      "start_scores": {
+        "solubility": 0.9274554252624512,
+        "nonfouling": 0.3374612033367157,
+        "hemolysis": 0.3820897042751312,
+        "S": 1.8828269243240356
+      },
+      "final_scores": {
+        "solubility": 0.9322113394737244,
+        "nonfouling": 0.8114280700683594,
+        "hemolysis": 0.30655258893966675,
+        "S": 2.437086820602417
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "hem_95",
+      "start_seq": "KTRWR",
+      "final_seq": "KTRSR",
+      "start_scores": {
+        "solubility": 0.8625981211662292,
+        "nonfouling": 0.20640866458415985,
+        "hemolysis": 0.4483262896537781,
+        "S": 1.620680496096611
+      },
+      "final_scores": {
+        "solubility": 0.8831538558006287,
+        "nonfouling": 0.7836339473724365,
+        "hemolysis": 0.3232675790786743,
+        "S": 2.343520224094391
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "nf_0",
+      "start_seq": "KKEIL",
+      "final_seq": "KKETS",
+      "start_scores": {
+        "solubility": 0.6542044878005981,
+        "nonfouling": 0.1442338079214096,
+        "hemolysis": 0.07548722624778748,
+        "S": 1.7229510694742203
+      },
+      "final_scores": {
+        "solubility": 0.9433324933052063,
+        "nonfouling": 0.8562912344932556,
+        "hemolysis": 0.24940332770347595,
+        "S": 2.550220400094986
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "nf_18",
+      "start_seq": "SSETGMLYY",
+      "final_seq": "SSETGMLSS",
+      "start_scores": {
+        "solubility": 0.9339953064918518,
+        "nonfouling": 0.3976689279079437,
+        "hemolysis": 0.08303628861904144,
+        "S": 2.248627945780754
+      },
+      "final_scores": {
+        "solubility": 0.9763501286506653,
+        "nonfouling": 0.6135202050209045,
+        "hemolysis": 0.2182316929101944,
+        "S": 2.3716386407613754
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "nf_22",
+      "start_seq": "GKEDWKLYY",
+      "final_seq": "GKEDTKLSS",
+      "start_scores": {
+        "solubility": 0.9832028150558472,
+        "nonfouling": 0.3114844262599945,
+        "hemolysis": 0.04698645696043968,
+        "S": 2.247700784355402
+      },
+      "final_scores": {
+        "solubility": 0.9818748831748962,
+        "nonfouling": 0.6246558427810669,
+        "hemolysis": 0.20930755138397217,
+        "S": 2.397223174571991
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "nf_27",
+      "start_seq": "EEKLLEID",
+      "final_seq": "EEKSLEID",
+      "start_scores": {
+        "solubility": 0.7163764238357544,
+        "nonfouling": 0.47627151012420654,
+        "hemolysis": 0.03803013637661934,
+        "S": 2.1546177975833416
+      },
+      "final_scores": {
+        "solubility": 0.7638466954231262,
+        "nonfouling": 0.6645420789718628,
+        "hemolysis": 0.09390577673912048,
+        "S": 2.3344829976558685
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "nf_34",
+      "start_seq": "GSKMGYLL",
+      "final_seq": "GSKSGYSS",
+      "start_scores": {
+        "solubility": 0.9625952839851379,
+        "nonfouling": 0.2845299243927002,
+        "hemolysis": 0.03342709317803383,
+        "S": 2.2136981151998043
+      },
+      "final_scores": {
+        "solubility": 0.9863124489784241,
+        "nonfouling": 0.6021411418914795,
+        "hemolysis": 0.1642330139875412,
+        "S": 2.4242205768823624
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "nf_46",
+      "start_seq": "GKSRPIKRVCF",
+      "final_seq": "GKSRPSKRVST",
+      "start_scores": {
+        "solubility": 0.96356600522995,
+        "nonfouling": 0.3345157206058502,
+        "hemolysis": 0.01164925005286932,
+        "S": 2.286432475782931
+      },
+      "final_scores": {
+        "solubility": 0.9808556437492371,
+        "nonfouling": 0.6908881664276123,
+        "hemolysis": 0.05793292075395584,
+        "S": 2.6138108894228935
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 4,
+      "n_candidates": 4
+    },
+    {
+      "seq_id": "nf_47",
+      "start_seq": "GGERL",
+      "final_seq": "SGSSS",
+      "start_scores": {
+        "solubility": 0.9225675463676453,
+        "nonfouling": 0.32921916246414185,
+        "hemolysis": 0.4117758572101593,
+        "S": 1.8400108516216278
+      },
+      "final_scores": {
+        "solubility": 0.9819652438163757,
+        "nonfouling": 0.6893876791000366,
+        "hemolysis": 0.39361026883125305,
+        "S": 2.2777426540851593
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 5,
+      "n_candidates": 5
+    },
+    {
+      "seq_id": "nf_49",
+      "start_seq": "KGSVS",
+      "final_seq": "KGSGS",
+      "start_scores": {
+        "solubility": 0.9725927710533142,
+        "nonfouling": 0.4682703912258148,
+        "hemolysis": 0.210410013794899,
+        "S": 2.23045314848423
+      },
+      "final_scores": {
+        "solubility": 0.9760205745697021,
+        "nonfouling": 0.7692038416862488,
+        "hemolysis": 0.1304427981376648,
+        "S": 2.614781618118286
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "nf_55",
+      "start_seq": "SGERL",
+      "final_seq": "SGERT",
+      "start_scores": {
+        "solubility": 0.9703028798103333,
+        "nonfouling": 0.48088935017585754,
+        "hemolysis": 0.40964263677597046,
+        "S": 2.0415495932102203
+      },
+      "final_scores": {
+        "solubility": 0.9829543232917786,
+        "nonfouling": 0.6540541648864746,
+        "hemolysis": 0.45569437742233276,
+        "S": 2.1813141107559204
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "nf_58",
+      "start_seq": "SEEET",
+      "final_seq": "DDSEE",
+      "start_scores": {
+        "solubility": 0.962040901184082,
+        "nonfouling": 0.8015076518058777,
+        "hemolysis": 0.5688035488128662,
+        "S": 2.1947450041770935
+      },
+      "final_scores": {
+        "solubility": 0.9121608734130859,
+        "nonfouling": 0.7975603938102722,
+        "hemolysis": 0.4820024073123932,
+        "S": 2.227718859910965
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 4,
+      "n_candidates": 4
+    },
+    {
+      "seq_id": "nf_64",
+      "start_seq": "GGKAAGDG",
+      "final_seq": "GGKSSSDG",
+      "start_scores": {
+        "solubility": 0.9762675166130066,
+        "nonfouling": 0.4111959636211395,
+        "hemolysis": 0.0220352653414011,
+        "S": 2.365428214892745
+      },
+      "final_scores": {
+        "solubility": 0.9846477508544922,
+        "nonfouling": 0.6613262891769409,
+        "hemolysis": 0.1092715784907341,
+        "S": 2.536702461540699
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "nf_65",
+      "start_seq": "GESAE",
+      "final_seq": "SESAE",
+      "start_scores": {
+        "solubility": 0.97431480884552,
+        "nonfouling": 0.4893801510334015,
+        "hemolysis": 0.39949458837509155,
+        "S": 2.06420037150383
+      },
+      "final_scores": {
+        "solubility": 0.9714319109916687,
+        "nonfouling": 0.6290554404258728,
+        "hemolysis": 0.37996846437454224,
+        "S": 2.2205188870429993
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "nf_66",
+      "start_seq": "GEGE",
+      "final_seq": "SEGD",
+      "start_scores": {
+        "solubility": 0.9673445820808411,
+        "nonfouling": 0.8237361907958984,
+        "hemolysis": 0.6081197261810303,
+        "S": 2.1829610466957092
+      },
+      "final_scores": {
+        "solubility": 0.9732031226158142,
+        "nonfouling": 0.895546019077301,
+        "hemolysis": 0.4676394462585449,
+        "S": 2.4011096954345703
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "nf_67",
+      "start_seq": "GKSRYISDWNS",
+      "final_seq": "GKSRSISDSNS",
+      "start_scores": {
+        "solubility": 0.971651554107666,
+        "nonfouling": 0.4222349226474762,
+        "hemolysis": 0.02640947699546814,
+        "S": 2.367476999759674
+      },
+      "final_scores": {
+        "solubility": 0.9815865159034729,
+        "nonfouling": 0.6666808128356934,
+        "hemolysis": 0.06783229112625122,
+        "S": 2.580435037612915
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "nf_75",
+      "start_seq": "EEETSIY",
+      "final_seq": "EEETSIS",
+      "start_scores": {
+        "solubility": 0.8926576375961304,
+        "nonfouling": 0.4618111252784729,
+        "hemolysis": 0.20428183674812317,
+        "S": 2.15018692612648
+      },
+      "final_scores": {
+        "solubility": 0.929070770740509,
+        "nonfouling": 0.6579954624176025,
+        "hemolysis": 0.3379589021205902,
+        "S": 2.2491073310375214
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "nf_96",
+      "start_seq": "SEGVS",
+      "final_seq": "SEGTS",
+      "start_scores": {
+        "solubility": 0.9812833666801453,
+        "nonfouling": 0.7040150165557861,
+        "hemolysis": 0.5333302021026611,
+        "S": 2.1519681811332703
+      },
+      "final_scores": {
+        "solubility": 0.984835147857666,
+        "nonfouling": 0.8865923881530762,
+        "hemolysis": 0.443768709897995,
+        "S": 2.427658826112747
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "sol_1",
+      "start_seq": "SSEAA",
+      "final_seq": "SSESG",
+      "start_scores": {
+        "solubility": 0.9581989049911499,
+        "nonfouling": 0.43430405855178833,
+        "hemolysis": 0.19140063226222992,
+        "S": 2.2011023312807083
+      },
+      "final_scores": {
+        "solubility": 0.9828973412513733,
+        "nonfouling": 0.708515465259552,
+        "hemolysis": 0.3878462314605713,
+        "S": 2.303566575050354
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "sol_16",
+      "start_seq": "KSEKYYY",
+      "final_seq": "KSEKYYS",
+      "start_scores": {
+        "solubility": 0.9259141087532043,
+        "nonfouling": 0.46170464158058167,
+        "hemolysis": 0.07590057700872421,
+        "S": 2.311718173325062
+      },
+      "final_scores": {
+        "solubility": 0.9526864290237427,
+        "nonfouling": 0.6162875890731812,
+        "hemolysis": 0.11047956347465515,
+        "S": 2.4584944546222687
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "sol_18",
+      "start_seq": "DEEKK",
+      "final_seq": "DDESS",
+      "start_scores": {
+        "solubility": 0.863812267780304,
+        "nonfouling": 0.8187706470489502,
+        "hemolysis": 0.5526285171508789,
+        "S": 2.1299543976783752
+      },
+      "final_scores": {
+        "solubility": 0.9659923315048218,
+        "nonfouling": 0.6927032470703125,
+        "hemolysis": 0.45595088601112366,
+        "S": 2.2027446925640106
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 5,
+      "n_candidates": 5
+    },
+    {
+      "seq_id": "sol_31",
+      "start_seq": "DDDKDTYAI",
+      "final_seq": "DDDKDTSAS",
+      "start_scores": {
+        "solubility": 0.5799386501312256,
+        "nonfouling": 0.46333545446395874,
+        "hemolysis": 0.04126538336277008,
+        "S": 2.0020087212324142
+      },
+      "final_scores": {
+        "solubility": 0.9567598104476929,
+        "nonfouling": 0.6816611886024475,
+        "hemolysis": 0.09633546322584152,
+        "S": 2.542085535824299
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 2,
+      "n_candidates": 2
+    },
+    {
+      "seq_id": "sol_40",
+      "start_seq": "SEDVE",
+      "final_seq": "SEDSE",
+      "start_scores": {
+        "solubility": 0.9429234266281128,
+        "nonfouling": 0.5272559523582458,
+        "hemolysis": 0.5154266357421875,
+        "S": 1.9547527432441711
+      },
+      "final_scores": {
+        "solubility": 0.9687564969062805,
+        "nonfouling": 0.7998999357223511,
+        "hemolysis": 0.438683420419693,
+        "S": 2.3299730122089386
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 1,
+      "n_candidates": 1
+    },
+    {
+      "seq_id": "sol_49",
+      "start_seq": "KKEAA",
+      "final_seq": "KKEAS",
+      "start_scores": {
+        "solubility": 0.7048273682594299,
+        "nonfouling": 0.4618322253227234,
+        "hemolysis": 0.1418500542640686,
+        "S": 2.0248095393180847
+      },
+      "final_scores": {
+        "solubility": 0.8959351778030396,
+        "nonfouling": 0.6251930594444275,
+        "hemolysis": 0.15008479356765747,
+        "S": 2.3710434436798096
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "sol_54",
+      "start_seq": "EKEQE",
+      "final_seq": "EKESD",
+      "start_scores": {
+        "solubility": 0.911759614944458,
+        "nonfouling": 0.8276470303535461,
+        "hemolysis": 0.5173629522323608,
+        "S": 2.2220436930656433
+      },
+      "final_scores": {
+        "solubility": 0.9323303699493408,
+        "nonfouling": 0.7676917314529419,
+        "hemolysis": 0.4607785940170288,
+        "S": 2.239243507385254
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    },
+    {
+      "seq_id": "sol_59",
+      "start_seq": "ESEVE",
+      "final_seq": "DSETE",
+      "start_scores": {
+        "solubility": 0.8681545257568359,
+        "nonfouling": 0.45247140526771545,
+        "hemolysis": 0.621339738368988,
+        "S": 1.6992861926555634
+      },
+      "final_scores": {
+        "solubility": 0.926213264465332,
+        "nonfouling": 0.6942567229270935,
+        "hemolysis": 0.4940192997455597,
+        "S": 2.126450687646866
+      },
+      "final_feasible": true,
+      "stop_reason": "feasible",
+      "rounds": 3,
+      "n_candidates": 3
+    }
+  ]
+}

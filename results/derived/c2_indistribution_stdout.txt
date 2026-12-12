@@ -1,0 +1,90 @@
+====================================================================================
+C2  IN-DISTRIBUTION CHECK AGAINST EACH TASK'S TRAINING DATA (length first)
+====================================================================================
+independence check / proxy-robustness analysis; NOT an external validation metric (AUDIT 60.1)
+
+PER-SEQUENCE DISTRIBUTIONAL CHECK: **NOT DONE**.
+  The training sets are not obtainable here -- not in this repository and not
+  shipped with the released checkpoints (model.pt / network.py / config.yaml,
+  the last recording no length limit). Ranges are taken from the papers, as C2
+  directs, and no estimate is substituted for the check that was not run.
+
+------------------------------------------------------------------------------------
+LENGTH DISTRIBUTION OF EVERYTHING THIS WORK SCORES
+------------------------------------------------------------------------------------
+group                            n    min    max     mean   median
+starts                          73      4     11    6.260      5.0
+terminal:claude-sonnet-5-5     219      4     11    6.260      5.0
+terminal:gpt-6-luna            219      4     11    6.260      5.0
+terminal:random                730      4     11    6.260      5.0
+enumeration_all              19236      3     12    7.203      7.0
+enumeration_feasible          4737      4     12    6.566      6.0
+ALL SCORED (pooled)          20477      3     12    7.146      7.0
+
+pooled length histogram: 3:4, 4:272, 5:4602, 6:5306, 7:1941, 8:2962, 9:2848, 10:1177, 11:678, 12:687
+
+------------------------------------------------------------------------------------
+FRACTION OF SCORED SEQUENCES BELOW EACH TASK'S TRAINING MINIMUM
+------------------------------------------------------------------------------------
+
+sol  (PROSO II)
+   length range reported as 18-198 residues; being verified against the primary source separately (not re-derived here)
+   training minimum: 18 residues (supplied)
+   group                            n    below   fraction
+   starts                          73       73     1.0000
+   terminal:claude-sonnet-5-5     219      219     1.0000
+   terminal:gpt-6-luna            219      219     1.0000
+   terminal:random                730      730     1.0000
+   enumeration_all              19236    19236     1.0000
+   enumeration_feasible          4737     4737     1.0000
+   ALL SCORED (pooled)          20477    20477     1.0000
+
+nf  (nonfouling training set)
+   the '2-20 residues' figure is the model card's RECOMMENDED-USE range, not the training range; the packaged training data has minimum length 5 (positives 5-11)
+   training minimum: 5 residues (supplied)
+   group                            n    below   fraction
+   starts                          73        1     0.0137
+   terminal:claude-sonnet-5-5     219        3     0.0137
+   terminal:gpt-6-luna            219        3     0.0137
+   terminal:random                730       10     0.0137
+   enumeration_all              19236      259     0.0135
+   enumeration_feasible          4737       45     0.0095
+   ALL SCORED (pooled)          20477      276     0.0135
+
+hem  (DBAASPv3)
+   9,316 sequences, 19.6% hemolytic. The earlier description 'typical lengths well above those scored here' is CONTRADICTED by the packaged data: minimum length 1, median 17, and 23.7% of it at or below length 12, so it covers this length regime best of the three
+   training minimum: 1 residues (supplied)
+   group                            n    below   fraction
+   starts                          73        0     0.0000
+   terminal:claude-sonnet-5-5     219        0     0.0000
+   terminal:gpt-6-luna            219        0     0.0000
+   terminal:random                730        0     0.0000
+   enumeration_all              19236        0     0.0000
+   enumeration_feasible          4737        0     0.0000
+   ALL SCORED (pooled)          20477        0     0.0000
+
+------------------------------------------------------------------------------------
+ACTUAL TRAINING LENGTH DISTRIBUTIONS (peptide-dashboard packaging)
+------------------------------------------------------------------------------------
+These are the datasets AS PACKAGED BY peptide-dashboard, whose models C3
+states are trained on the SAME datasets as the in-loop predictor. They are
+NOT the in-loop predictor's own training files, which remain unobtainable,
+so this is a check against the same corpora, one step removed.
+
+  hem   n=9316 (pos 1826, neg 7490)  pos 1-77  neg 1-190  overall 1-190  median 17
+        training sequences at length <= 12 (our longest scored): 2210 of 9316 = 0.2372
+  nf    n=17185 (pos 3600, neg 13585)  pos 5-11  neg 5-198  overall 5-198  median 94
+        training sequences at length <= 12 (our longest scored): 7205 of 17185 = 0.4193
+  sol   n=18453 (pos 8785, neg 9668)  pos 19-198  neg 22-198  overall 19-198  median 143
+        training sequences at length <= 12 (our longest scored): 0 of 18453 = 0.0000
+
+------------------------------------------------------------------------------------
+READING (pre-registered, AUDIT 60.6)
+------------------------------------------------------------------------------------
+The nonfouling match is itself a finding to report: it is consistent with
+nonfouling being the only constraint that behaves informatively. Where a task is
+scored far below its training minimum, the predictor is being queried outside
+the regime it was fitted on, which is a statement about the PROXY, not about
+the peptides. #10 remains owed.
+
+wrote results/derived/c2_indistribution_results.json

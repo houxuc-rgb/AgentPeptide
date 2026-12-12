@@ -1,0 +1,63 @@
+{
+  "scope": "three originally compared arms; all seed-level recovery counts",
+  "input_blobs_sha256": {
+    "data/starts_v1_73.json": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+    "results/derived/margin_arms_v1.csv": "14dc3a9cf5a95b7dcad40e27d0c94e72911cf3a07a96f4640011783ae6858464"
+  },
+  "generator_sizes": {
+    "hem": 49,
+    "nf": 16,
+    "sol": 8
+  },
+  "tests": [
+    {
+      "arm": "claude-sonnet-5-5",
+      "test": "start-level label permutation on seed-averaged binary feasibility",
+      "statistic": "weighted between-generator sum of squares",
+      "observed": 0,
+      "permutations": 100000,
+      "permutation_seed": 20261129,
+      "exceedances": 100000,
+      "p_value_plus_one": 1.0,
+      "mean_recovered_fraction_by_generator": {
+        "hem": 1,
+        "nf": 1,
+        "sol": 1
+      },
+      "warning": "Exploratory; minimum generator has only 8 independent starts and power is low. Repeated seeds are not independent starts. Generator is observational, not randomized; this is not a causal test. No multiple-testing adjustment across arms."
+    },
+    {
+      "arm": "gpt-6-luna",
+      "test": "start-level label permutation on seed-averaged binary feasibility",
+      "statistic": "weighted between-generator sum of squares",
+      "observed": 0.019581120119280537,
+      "permutations": 100000,
+      "permutation_seed": 20261129,
+      "exceedances": 23544,
+      "p_value_plus_one": 0.23544764552354477,
+      "mean_recovered_fraction_by_generator": {
+        "hem": 0.9931972789115646,
+        "nf": 0.9583333333333334,
+        "sol": 0.9583333333333334
+      },
+      "warning": "Exploratory; minimum generator has only 8 independent starts and power is low. Repeated seeds are not independent starts. Generator is observational, not randomized; this is not a causal test. No multiple-testing adjustment across arms."
+    },
+    {
+      "arm": "random",
+      "test": "start-level label permutation on seed-averaged binary feasibility",
+      "statistic": "weighted between-generator sum of squares",
+      "observed": 0.07521019709253553,
+      "permutations": 100000,
+      "permutation_seed": 20261129,
+      "exceedances": 39219,
+      "p_value_plus_one": 0.39219607803921963,
+      "mean_recovered_fraction_by_generator": {
+        "hem": 0.6836734693877551,
+        "nf": 0.64375,
+        "sol": 0.7625
+      },
+      "warning": "Exploratory; minimum generator has only 8 independent starts and power is low. Repeated seeds are not independent starts. Generator is observational, not randomized; this is not a causal test. No multiple-testing adjustment across arms."
+    }
+  ],
+  "interpretation": "Only the 73 originally infeasible starts are included. Smallest generator n=8; low power and p-values must be reported together. Generator is not randomized; no inference of causation. Zero LLM or predictor calls."
+}

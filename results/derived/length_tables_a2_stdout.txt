@@ -1,0 +1,120 @@
+==============================================================================
+GATES
+==============================================================================
+[PASS] boundary is the pre-registered 0.50 on all three properties
+        {'sol': 0.5, 'nf': 0.5, 'hem': 0.5}
+[PASS] thresholds taken from scoring.py under AGENTP_HARNESS_CONFIG
+        experiments/config/harness_released.toml
+[PASS] hemolysis scale / predictor as released
+        {'scale': 'prob', 'predictor': 'released'}
+[PASS] substitution rows == 8,683
+        8683
+[PASS] edits.jsonl rows == 10,553
+        10553
+[PASS] union == 8,683 + 10,553 == 19,236 (B1: edits.jsonl is NOT the whole space)
+        {'sub': 8683, 'indel': 10553, 'union': 19236}
+[PASS] edits.jsonl holds only insertion/deletion rows, so the union double-counts nothing
+        {'insertion': 10143, 'deletion': 410}
+[PASS] 73 starts
+        73
+[PASS] aggressive run declares reuse of this substitution enumeration
+        v1_neighbourhoods_73__20261127T041737Z
+[PASS] both runs pin the same starts file
+        a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039
+[PASS] identical predictor checkpoints across both runs
+        equal
+[PASS] llm_calls == 0 in both runs
+        {'neigh': 0, 'agg': 0}
+[PASS] scoring.is_feasible reproduces the stored feasible flag
+        0/19236 rows disagree
+[PASS] union feasible == 4,737
+        4737
+
+14/14 checks pass.
+
+==============================================================================
+T1  feasible rate by RESULT length x operation  (boundary 0.50)
+==============================================================================
+len_res     sub n/feas/rate    ins n/feas/rate    del n/feas/rate
+-----------------------------------------------------------------
+3                         -                  -      4     0 0.0000
+4            76    22 0.2895                  -    179    23 0.1285
+5          3800   921 0.2424     96    63 0.6562     26     8 0.3077
+6           570   145 0.2544   4600  1872 0.4070     51    10 0.1961
+7          1064   293 0.2754    670   237 0.3537     71    10 0.1408
+8          1520   246 0.1618   1224   339 0.2770     48     3 0.0625
+9          1026    79 0.0770   1720   189 0.1099                  -
+10                        -   1146   149 0.1300     31    11 0.3548
+11          627   100 0.1595                  -                  -
+12                        -    687    17 0.0247                  -
+
+==============================================================================
+T2  mean predictor score by RESULT length
+==============================================================================
+len_res         n        hem         nf        sol
+--------------------------------------------------
+3               4     0.5930     0.5646     0.9480
+4             255     0.4536     0.4886     0.9090
+5            3922     0.3130     0.4138     0.8150
+6            5221     0.2107     0.4651     0.8389
+7            1805     0.1165     0.4247     0.7902
+8            2792     0.0684     0.3807     0.7801
+9            2746     0.0381     0.3193     0.7723
+10           1177     0.0420     0.3306     0.8866
+11            627     0.0394     0.3537     0.9462
+12            687     0.0317     0.2915     0.9548
+
+==============================================================================
+T3  feasible rate by PARENT length: insertion against substitution
+==============================================================================
+controls for parent length: insertion and substitution are compared within
+the same parent size, so the comparison is not confounded by length itself
+parent          ins n/rate       sub n/rate       del n/rate    ins - sub     order
+-----------------------------------------------------------------------------------
+4                96 0.6562        76 0.2895         4 0.0000       0.3668   ins>sub
+5              4600 0.4070      3800 0.2424       179 0.1285       0.1646   ins>sub
+6               670 0.3537       570 0.2544        26 0.3077       0.0993   ins>sub
+7              1224 0.2770      1064 0.2754        51 0.1961       0.0016   ins>sub
+8              1720 0.1099      1520 0.1618        71 0.1408      -0.0520   ins<sub
+9              1146 0.1300      1026 0.0770        48 0.0625       0.0530   ins>sub
+11              687 0.0247       627 0.1595        31 0.3548      -0.1347   ins<sub
+
+sign changes in (insertion rate - substitution rate), by parent length:
+  parent 7 -> 8 : ins>sub -> ins<sub  (+0.0016 -> -0.0520)
+  parent 8 -> 9 : ins<sub -> ins>sub  (-0.0520 -> +0.0530)
+  parent 9 -> 11 : ins>sub -> ins<sub  (+0.0530 -> -0.1347)
+
+==============================================================================
+DOCUMENTED VALUE AGAINST RECOMPUTATION
+==============================================================================
+standing rule 5: both values are reported; the document is not edited.
+
+41 documented values agree.
+0 documented values disagree.
+2 documented values are this same number printed from an already-rounded one.
+  DOUBLE-ROUNDED T3 parent 4 sub: doc 0.290 | recomputed 0.2895
+      the document's last digit is a rounding of the 4-place value, not of this one
+  DOUBLE-ROUNDED T3 parent 11 sub: doc 0.160 | recomputed 0.1595
+      the document's last digit is a rounding of the 4-place value, not of this one
+
+present in the enumeration but NOT listed in the document (10):
+  T1 len 3 del: n=4 rate=0.0000
+  T1 len 10 del: n=31 rate=0.3548
+  T1 len 10 ins: n=1146 rate=0.1300
+  T2 len 4: n=255 hem=0.4536 nf=0.4886 sol=0.9090
+  T2 len 6: n=5221 hem=0.2107 nf=0.4651 sol=0.8389
+  T2 len 8: n=2792 hem=0.0684 nf=0.3807 sol=0.7801
+  T2 len 10: n=1177 hem=0.0420 nf=0.3306 sol=0.8866
+  T2 len 11: n=627 hem=0.0394 nf=0.3537 sol=0.9462
+  T3 parent 6: sub=0.2544(n=570) ins=0.3537(n=670) del=0.3077(n=26)
+  T3 parent 9: sub=0.0770(n=1026) ins=0.1300(n=1146) del=0.0625(n=48)
+
+crossing point of the T3 reversal:
+  doc:         parent length 7 to 8
+  recomputed:  7->8 (ins>sub to ins<sub); 8->9 (ins<sub to ins>sub); 9->11 (ins>sub to ins<sub)
+  the documented 7->8 crossing is present: True
+  it is the only sign change:              False
+
+wrote results/derived/length_tables_a2.csv
+
+wrote results/derived/length_tables_a2_results.json

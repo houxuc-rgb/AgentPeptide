@@ -1,0 +1,60 @@
+====================================================================================================
+B7 / B8  PER-ARM MARGINS
+====================================================================================================
+thresholds from scoring.py / experiments/config/harness_released.toml
+  t_nf = 0.5   t_sol = 0.5   t_hem = 0.5
+rows loaded: 1168
+stored-vs-recomputed S drift: 0 rows
+rows where final_feasible disagrees with (m >= 0) or is_feasible(): 0 of 1168
+
+====================================================================================================
+B7  PER-ARM TERMINAL MARGINS  (terminal summary restricted to peptides that ended feasible)
+====================================================================================================
+
+--- gpt-6-luna --- 219 rows, 215 ended feasible, 4 did NOT
+run                        n  feas notfea | terminal m (feasible only)   | start m (all)          | dmargin (all)         
+fb_v1_73_s0               73    70      3 | mean +0.11394 med +0.10986 | mean -0.13179 med -0.10233 | mean +0.24064 med +0.21993
+fb_v1_73_s1               73    72      1 | mean +0.11204 med +0.10744 | mean -0.13179 med -0.10233 | mean +0.24216 med +0.22087
+fb_v1_73_s2               73    73      0 | mean +0.11516 med +0.11358 | mean -0.13179 med -0.10233 | mean +0.24695 med +0.22793
+  pooled terminal m (feasible only): n=215 mean +0.113717 median +0.112724 IQR 0.140445 min +0.000075 max +0.336814
+  pooled start m (all rows):         n=219 mean -0.131793 median -0.102331
+
+--- claude-sonnet-5-5 --- 219 rows, 219 ended feasible, 0 did NOT
+run                        n  feas notfea | terminal m (feasible only)   | start m (all)          | dmargin (all)         
+fb_claude_v1_73_s0        73    73      0 | mean +0.12437 med +0.12099 | mean -0.13179 med -0.10233 | mean +0.25616 med +0.23056
+fb_claude_v1_73_s1        73    73      0 | mean +0.11567 med +0.11893 | mean -0.13179 med -0.10233 | mean +0.24747 med +0.22911
+fb_claude_v1_73_s2        73    73      0 | mean +0.11374 med +0.11629 | mean -0.13179 med -0.10233 | mean +0.24553 med +0.22911
+  pooled terminal m (feasible only): n=219 mean +0.117926 median +0.118934 IQR 0.126668 min +0.003134 max +0.306476
+  pooled start m (all rows):         n=219 mean -0.131793 median -0.102331
+
+--- random --- 730 rows, 499 ended feasible, 231 did NOT
+run                        n  feas notfea | terminal m (feasible only)   | start m (all)          | dmargin (all)         
+rc_v1_73_s0               73    45     28 | mean +0.10575 med +0.09563 | mean -0.13179 med -0.10233 | mean +0.16480 med +0.13967
+rc_v1_73_s1               73    45     28 | mean +0.10361 med +0.08853 | mean -0.13179 med -0.10233 | mean +0.15989 med +0.14116
+rc_v1_73_s2               73    52     21 | mean +0.09378 med +0.07662 | mean -0.13179 med -0.10233 | mean +0.17431 med +0.15237
+rc_v1_73_s3               73    56     17 | mean +0.10007 med +0.08860 | mean -0.13179 med -0.10233 | mean +0.18649 med +0.17683
+rc_v1_73_s4               73    55     18 | mean +0.10484 med +0.08541 | mean -0.13179 med -0.10233 | mean +0.19279 med +0.18071
+rc_v1_73_s5               73    48     25 | mean +0.10453 med +0.10351 | mean -0.13179 med -0.10233 | mean +0.17328 med +0.17251
+rc_v1_73_s6               73    47     26 | mean +0.07242 med +0.05061 | mean -0.13179 med -0.10233 | mean +0.14618 med +0.12568
+rc_v1_73_s7               73    50     23 | mean +0.09510 med +0.07418 | mean -0.13179 med -0.10233 | mean +0.16911 med +0.14532
+rc_v1_73_s8               73    51     22 | mean +0.09647 med +0.09191 | mean -0.13179 med -0.10233 | mean +0.16921 med +0.14143
+rc_v1_73_s9               73    50     23 | mean +0.07834 med +0.05616 | mean -0.13179 med -0.10233 | mean +0.14951 med +0.14409
+  pooled terminal m (feasible only): n=499 mean +0.095553 median +0.080669 IQR 0.102033 min +0.000015 max +0.382361
+  pooled start m (all rows):         n=730 mean -0.131793 median -0.102331
+
+====================================================================================================
+B8  SIDE BY SIDE: RETIRED COMPOSITE S vs NEW MARGIN, SAME ROWS
+====================================================================================================
+arm                       n | retired S (terminal)     | margin m (terminal)      | per-property terminal margins (mean)
+gpt-6-luna              219 | mean +2.30680 med +2.31491 | mean +0.11146 med +0.10444 | nf +0.17972  sol +0.37671  hem +0.25037
+claude-sonnet-5-5       219 | mean +2.35091 med +2.36340 | mean +0.11793 med +0.11893 | nf +0.17477  sol +0.41256  hem +0.26357
+random                  730 | mean +2.23686 med +2.25237 | mean +0.03676 med +0.04002 | nf +0.06710  sol +0.37128  hem +0.29848
+
+change from start, same rows:
+arm                  | dS (retired)           | dmargin (new)         
+gpt-6-luna           | mean +0.302041 med +0.271483 | mean +0.243250 med +0.220871
+claude-sonnet-5-5    | mean +0.346148 med +0.321404 | mean +0.249719 med +0.229113
+random               | mean +0.232107 med +0.195353 | mean +0.168556 med +0.151967
+
+wrote results/derived/margin_arms_v1.csv
+wrote results/derived/margin_arms_v1_results.json

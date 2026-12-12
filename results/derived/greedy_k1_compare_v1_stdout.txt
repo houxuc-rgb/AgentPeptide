@@ -1,0 +1,11 @@
+PASS seed 0: 73 rows and 800 trace events exactly match; 45 feasible, 218 evaluations, 870 forwards, 3 cache hits
+PASS seed 1: 73 rows and 776 trace events exactly match; 45 feasible, 210 evaluations, 849 forwards, 0 cache hits
+PASS seed 2: 73 rows and 734 trace events exactly match; 52 feasible, 196 evaluations, 804 forwards, 3 cache hits
+PASS seed 3: 73 rows and 734 trace events exactly match; 56 feasible, 196 evaluations, 807 forwards, 0 cache hits
+PASS seed 4: 73 rows and 767 trace events exactly match; 55 feasible, 207 evaluations, 834 forwards, 6 cache hits
+PASS seed 5: 73 rows and 788 trace events exactly match; 48 feasible, 214 evaluations, 861 forwards, 0 cache hits
+PASS seed 6: 73 rows and 815 trace events exactly match; 47 feasible, 223 evaluations, 888 forwards, 0 cache hits
+PASS seed 7: 73 rows and 767 trace events exactly match; 50 feasible, 207 evaluations, 837 forwards, 3 cache hits
+PASS seed 8: 73 rows and 770 trace events exactly match; 51 feasible, 208 evaluations, 840 forwards, 3 cache hits
+PASS seed 9: 73 rows and 728 trace events exactly match; 50 feasible, 194 evaluations, 801 forwards, 0 cache hits
+PASS: all 730 peptide runs match; totals {'n_runs': 10, 'n_peptide_runs': 730, 'feasible': 499, 'candidate_evaluations': 2073, 'predictor_forwards': 8391, 'cache_hits': 18, 'llm_calls': 0, 'mean_recovered': 49.9, 'mean_evaluations_per_start': 2.83972602739726}

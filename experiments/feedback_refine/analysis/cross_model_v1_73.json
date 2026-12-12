@@ -1,0 +1,1396 @@
+{
+  "arms": {
+    "claude": {
+      "mcnemar": {
+        "all_pairs": {
+          "all": [
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s0",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s1",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 9.5367431640625e-07,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s2",
+              "random_only": 21
+            },
+            {
+              "llm_only": 0,
+              "p": 1.52587890625e-05,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s3",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 7.62939453125e-06,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s4",
+              "random_only": 18
+            },
+            {
+              "llm_only": 0,
+              "p": 5.960464477539063e-08,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s5",
+              "random_only": 25
+            },
+            {
+              "llm_only": 0,
+              "p": 2.9802322387695312e-08,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s6",
+              "random_only": 26
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s7",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 4.76837158203125e-07,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s8",
+              "random_only": 22
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s0 vs rc_v1_73_s9",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s0",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s1",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 9.5367431640625e-07,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s2",
+              "random_only": 21
+            },
+            {
+              "llm_only": 0,
+              "p": 1.52587890625e-05,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s3",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 7.62939453125e-06,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s4",
+              "random_only": 18
+            },
+            {
+              "llm_only": 0,
+              "p": 5.960464477539063e-08,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s5",
+              "random_only": 25
+            },
+            {
+              "llm_only": 0,
+              "p": 2.9802322387695312e-08,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s6",
+              "random_only": 26
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s7",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 4.76837158203125e-07,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s8",
+              "random_only": 22
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s1 vs rc_v1_73_s9",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s0",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s1",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 9.5367431640625e-07,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s2",
+              "random_only": 21
+            },
+            {
+              "llm_only": 0,
+              "p": 1.52587890625e-05,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s3",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 7.62939453125e-06,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s4",
+              "random_only": 18
+            },
+            {
+              "llm_only": 0,
+              "p": 5.960464477539063e-08,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s5",
+              "random_only": 25
+            },
+            {
+              "llm_only": 0,
+              "p": 2.9802322387695312e-08,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s6",
+              "random_only": 26
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s7",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 4.76837158203125e-07,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s8",
+              "random_only": 22
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_claude_v1_73_s2 vs rc_v1_73_s9",
+              "random_only": 23
+            }
+          ],
+          "n_tests": 30,
+          "p_max": 1.52587890625e-05,
+          "p_min": 7.450580596923828e-09
+        },
+        "consensus": {
+          "fb_claude_v1_73_s0": {
+            "llm_only": 0,
+            "p": 0.0001220703125,
+            "pairs": 73,
+            "random_only": 14
+          },
+          "fb_claude_v1_73_s1": {
+            "llm_only": 0,
+            "p": 0.0001220703125,
+            "pairs": 73,
+            "random_only": 14
+          },
+          "fb_claude_v1_73_s2": {
+            "llm_only": 0,
+            "p": 0.0001220703125,
+            "pairs": 73,
+            "random_only": 14
+          }
+        },
+        "seed_index": {
+          "fb_claude_v1_73_s0 vs rc_v1_73_s0": {
+            "llm_only": 0,
+            "p": 7.450580596923828e-09,
+            "pairs": 73,
+            "random_only": 28
+          },
+          "fb_claude_v1_73_s1 vs rc_v1_73_s1": {
+            "llm_only": 0,
+            "p": 7.450580596923828e-09,
+            "pairs": 73,
+            "random_only": 28
+          },
+          "fb_claude_v1_73_s2 vs rc_v1_73_s2": {
+            "llm_only": 0,
+            "p": 9.5367431640625e-07,
+            "pairs": 73,
+            "random_only": 21
+          }
+        }
+      },
+      "missing": [],
+      "runs": [
+        {
+          "agent_config_sha256": "6fcc4b0f1aef98bc",
+          "cache_hits": 3,
+          "cached_tokens": 0,
+          "calls": 118,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 19750,
+          "counterfactual": {
+            "actual": 0.6712328767123288,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.35255687995414026,
+            "site_only": 0.49098774333093
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 31,
+            "first_introduced": {
+              "D": 3,
+              "E": 4,
+              "K": 6,
+              "S": 56,
+              "T": 4
+            },
+            "first_positions": {
+              "0": 3,
+              "1": 1,
+              "2": 2,
+              "3": 22,
+              "4": 31,
+              "5": 3,
+              "6": 3,
+              "7": 5,
+              "8": 2,
+              "9": 1
+            },
+            "first_proposals_removing_W": 31,
+            "first_removed": {
+              "A": 2,
+              "C": 1,
+              "F": 5,
+              "G": 3,
+              "I": 1,
+              "K": 4,
+              "L": 14,
+              "M": 1,
+              "S": 1,
+              "T": 1,
+              "V": 4,
+              "W": 31,
+              "Y": 5
+            },
+            "introduced": {
+              "D": 7,
+              "E": 5,
+              "G": 1,
+              "K": 8,
+              "S": 78,
+              "T": 7
+            },
+            "n_proposals": 106,
+            "positions": {
+              "0": 6,
+              "1": 3,
+              "2": 3,
+              "3": 37,
+              "4": 36,
+              "5": 6,
+              "6": 5,
+              "7": 6,
+              "8": 2,
+              "9": 1,
+              "10": 1
+            },
+            "removed": {
+              "A": 3,
+              "C": 1,
+              "D": 1,
+              "E": 4,
+              "F": 9,
+              "G": 5,
+              "I": 3,
+              "K": 6,
+              "L": 19,
+              "M": 3,
+              "Q": 1,
+              "R": 3,
+              "S": 1,
+              "T": 1,
+              "V": 5,
+              "W": 36,
+              "Y": 5
+            }
+          },
+          "final_feasible": 73,
+          "first_feasible": 49,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "f692820f92",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 573,
+          "llm_calls": 118,
+          "loop_stop_reasons": {
+            "feasible": 73
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "claude-sonnet-5-5",
+          "model_served_manifest": "claude-sonnet-5-5",
+          "n_starts": 73,
+          "parse_failures": 12,
+          "predictor_calls": 534,
+          "prompt_tokens": 55452,
+          "revisits": 0,
+          "rounds_total": 106,
+          "run": "fb_claude_v1_73_s0",
+          "seed": 0,
+          "served": {
+            "claude-sonnet-5-5": 118
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "end_turn": 118
+          },
+          "sum_k_i": 106,
+          "temperature_record": {
+            "temperature": null,
+            "temperature_effective": null,
+            "temperature_reason": "parameter removed from Messages API at anthropic-version 2026-10-21",
+            "temperature_sent": false
+          },
+          "vendor": "anthropic",
+          "wall_clock_s": 276.703
+        },
+        {
+          "agent_config_sha256": "6fcc4b0f1aef98bc",
+          "cache_hits": 0,
+          "cached_tokens": 0,
+          "calls": 114,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 18094,
+          "counterfactual": {
+            "actual": 0.684931506849315,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.3503063907173496,
+            "site_only": 0.47512617159336695
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 30,
+            "first_introduced": {
+              "D": 3,
+              "E": 5,
+              "K": 7,
+              "S": 57,
+              "T": 1
+            },
+            "first_positions": {
+              "0": 4,
+              "2": 2,
+              "3": 21,
+              "4": 31,
+              "5": 4,
+              "6": 3,
+              "7": 5,
+              "8": 2,
+              "9": 1
+            },
+            "first_proposals_removing_W": 30,
+            "first_removed": {
+              "A": 2,
+              "C": 1,
+              "F": 4,
+              "G": 3,
+              "I": 1,
+              "K": 4,
+              "L": 15,
+              "M": 1,
+              "P": 1,
+              "Q": 1,
+              "R": 1,
+              "S": 1,
+              "T": 1,
+              "V": 3,
+              "W": 30,
+              "Y": 4
+            },
+            "introduced": {
+              "D": 6,
+              "E": 8,
+              "G": 1,
+              "K": 8,
+              "S": 77,
+              "T": 6
+            },
+            "n_proposals": 106,
+            "positions": {
+              "0": 8,
+              "1": 2,
+              "2": 3,
+              "3": 34,
+              "4": 38,
+              "5": 7,
+              "6": 4,
+              "7": 6,
+              "8": 2,
+              "9": 1,
+              "10": 1
+            },
+            "removed": {
+              "A": 4,
+              "C": 1,
+              "D": 2,
+              "E": 4,
+              "F": 8,
+              "G": 5,
+              "I": 3,
+              "K": 8,
+              "L": 19,
+              "M": 2,
+              "P": 1,
+              "Q": 1,
+              "R": 2,
+              "S": 1,
+              "T": 1,
+              "V": 5,
+              "W": 34,
+              "Y": 5
+            }
+          },
+          "final_feasible": 73,
+          "first_feasible": 50,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "f692820f92",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 369,
+          "llm_calls": 114,
+          "loop_stop_reasons": {
+            "feasible": 73
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "claude-sonnet-5-5",
+          "model_served_manifest": "claude-sonnet-5-5",
+          "n_starts": 73,
+          "parse_failures": 8,
+          "predictor_calls": 537,
+          "prompt_tokens": 52958,
+          "revisits": 0,
+          "rounds_total": 106,
+          "run": "fb_claude_v1_73_s1",
+          "seed": 1,
+          "served": {
+            "claude-sonnet-5-5": 114
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "end_turn": 114
+          },
+          "sum_k_i": 106,
+          "temperature_record": {
+            "temperature": null,
+            "temperature_effective": null,
+            "temperature_reason": "parameter removed from Messages API at anthropic-version 2026-10-21",
+            "temperature_sent": false
+          },
+          "vendor": "anthropic",
+          "wall_clock_s": 267.156
+        },
+        {
+          "agent_config_sha256": "6fcc4b0f1aef98bc",
+          "cache_hits": 0,
+          "cached_tokens": 0,
+          "calls": 115,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 19754,
+          "counterfactual": {
+            "actual": 0.7123287671232876,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.3569600110696001,
+            "site_only": 0.4859408795962509
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 31,
+            "first_introduced": {
+              "D": 4,
+              "E": 5,
+              "K": 7,
+              "S": 55,
+              "T": 2
+            },
+            "first_positions": {
+              "0": 4,
+              "2": 2,
+              "3": 22,
+              "4": 30,
+              "5": 3,
+              "6": 3,
+              "7": 5,
+              "8": 3,
+              "9": 1
+            },
+            "first_proposals_removing_W": 31,
+            "first_removed": {
+              "A": 2,
+              "C": 1,
+              "F": 4,
+              "G": 3,
+              "I": 2,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "Q": 1,
+              "R": 1,
+              "S": 1,
+              "T": 1,
+              "V": 3,
+              "W": 31,
+              "Y": 5
+            },
+            "introduced": {
+              "D": 7,
+              "E": 6,
+              "K": 8,
+              "S": 75,
+              "T": 6
+            },
+            "n_proposals": 102,
+            "positions": {
+              "0": 7,
+              "1": 1,
+              "2": 4,
+              "3": 35,
+              "4": 35,
+              "5": 6,
+              "6": 4,
+              "7": 5,
+              "8": 3,
+              "9": 1,
+              "10": 1
+            },
+            "removed": {
+              "A": 3,
+              "C": 1,
+              "D": 1,
+              "E": 5,
+              "F": 8,
+              "G": 4,
+              "I": 3,
+              "K": 5,
+              "L": 17,
+              "M": 3,
+              "Q": 1,
+              "R": 4,
+              "S": 1,
+              "T": 1,
+              "V": 5,
+              "W": 35,
+              "Y": 5
+            }
+          },
+          "final_feasible": 73,
+          "first_feasible": 52,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "f692820f92",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 486,
+          "llm_calls": 115,
+          "loop_stop_reasons": {
+            "feasible": 73
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "claude-sonnet-5-5",
+          "model_served_manifest": "claude-sonnet-5-5",
+          "n_starts": 73,
+          "parse_failures": 13,
+          "predictor_calls": 525,
+          "prompt_tokens": 53261,
+          "revisits": 0,
+          "rounds_total": 102,
+          "run": "fb_claude_v1_73_s2",
+          "seed": 2,
+          "served": {
+            "claude-sonnet-5-5": 115
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "end_turn": 115
+          },
+          "sum_k_i": 102,
+          "temperature_record": {
+            "temperature": null,
+            "temperature_effective": null,
+            "temperature_reason": "parameter removed from Messages API at anthropic-version 2026-10-21",
+            "temperature_sent": false
+          },
+          "vendor": "anthropic",
+          "wall_clock_s": 276.485
+        }
+      ]
+    },
+    "luna": {
+      "mcnemar": {
+        "all_pairs": {
+          "all": [
+            {
+              "llm_only": 1,
+              "p": 4.172325134277344e-07,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s0",
+              "random_only": 26
+            },
+            {
+              "llm_only": 1,
+              "p": 4.172325134277344e-07,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s1",
+              "random_only": 26
+            },
+            {
+              "llm_only": 2,
+              "p": 0.00012111663818359375,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s2",
+              "random_only": 20
+            },
+            {
+              "llm_only": 2,
+              "p": 0.001312255859375,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s3",
+              "random_only": 16
+            },
+            {
+              "llm_only": 1,
+              "p": 0.000274658203125,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s4",
+              "random_only": 16
+            },
+            {
+              "llm_only": 1,
+              "p": 2.9802322387695312e-06,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s5",
+              "random_only": 23
+            },
+            {
+              "llm_only": 1,
+              "p": 1.5497207641601562e-06,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s6",
+              "random_only": 24
+            },
+            {
+              "llm_only": 2,
+              "p": 3.5881996154785156e-05,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s7",
+              "random_only": 22
+            },
+            {
+              "llm_only": 2,
+              "p": 6.604194641113281e-05,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s8",
+              "random_only": 21
+            },
+            {
+              "llm_only": 1,
+              "p": 1.0967254638671875e-05,
+              "pair": "fb_v1_73_s0 vs rc_v1_73_s9",
+              "random_only": 21
+            },
+            {
+              "llm_only": 1,
+              "p": 1.1175870895385742e-07,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s0",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 1.4901161193847656e-08,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s1",
+              "random_only": 27
+            },
+            {
+              "llm_only": 1,
+              "p": 1.0967254638671875e-05,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s2",
+              "random_only": 21
+            },
+            {
+              "llm_only": 1,
+              "p": 0.00014495849609375,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s3",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 1.52587890625e-05,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s4",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 1.1920928955078125e-07,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s5",
+              "random_only": 24
+            },
+            {
+              "llm_only": 0,
+              "p": 5.960464477539063e-08,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s6",
+              "random_only": 25
+            },
+            {
+              "llm_only": 1,
+              "p": 2.9802322387695312e-06,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s7",
+              "random_only": 23
+            },
+            {
+              "llm_only": 1,
+              "p": 5.7220458984375e-06,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s8",
+              "random_only": 22
+            },
+            {
+              "llm_only": 1,
+              "p": 2.9802322387695312e-06,
+              "pair": "fb_v1_73_s1 vs rc_v1_73_s9",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s0",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 7.450580596923828e-09,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s1",
+              "random_only": 28
+            },
+            {
+              "llm_only": 0,
+              "p": 9.5367431640625e-07,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s2",
+              "random_only": 21
+            },
+            {
+              "llm_only": 0,
+              "p": 1.52587890625e-05,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s3",
+              "random_only": 17
+            },
+            {
+              "llm_only": 0,
+              "p": 7.62939453125e-06,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s4",
+              "random_only": 18
+            },
+            {
+              "llm_only": 0,
+              "p": 5.960464477539063e-08,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s5",
+              "random_only": 25
+            },
+            {
+              "llm_only": 0,
+              "p": 2.9802322387695312e-08,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s6",
+              "random_only": 26
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s7",
+              "random_only": 23
+            },
+            {
+              "llm_only": 0,
+              "p": 4.76837158203125e-07,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s8",
+              "random_only": 22
+            },
+            {
+              "llm_only": 0,
+              "p": 2.384185791015625e-07,
+              "pair": "fb_v1_73_s2 vs rc_v1_73_s9",
+              "random_only": 23
+            }
+          ],
+          "n_tests": 30,
+          "p_max": 0.001312255859375,
+          "p_min": 7.450580596923828e-09
+        },
+        "consensus": {
+          "fb_v1_73_s0": {
+            "llm_only": 2,
+            "p": 0.00738525390625,
+            "pairs": 73,
+            "random_only": 13
+          },
+          "fb_v1_73_s1": {
+            "llm_only": 1,
+            "p": 0.0009765625,
+            "pairs": 73,
+            "random_only": 14
+          },
+          "fb_v1_73_s2": {
+            "llm_only": 0,
+            "p": 0.0001220703125,
+            "pairs": 73,
+            "random_only": 14
+          }
+        },
+        "seed_index": {
+          "fb_v1_73_s0 vs rc_v1_73_s0": {
+            "llm_only": 1,
+            "p": 4.172325134277344e-07,
+            "pairs": 73,
+            "random_only": 26
+          },
+          "fb_v1_73_s1 vs rc_v1_73_s1": {
+            "llm_only": 0,
+            "p": 1.4901161193847656e-08,
+            "pairs": 73,
+            "random_only": 27
+          },
+          "fb_v1_73_s2 vs rc_v1_73_s2": {
+            "llm_only": 0,
+            "p": 9.5367431640625e-07,
+            "pairs": 73,
+            "random_only": 21
+          }
+        }
+      },
+      "missing": [],
+      "runs": [
+        {
+          "agent_config_sha256": "514fcdcd2f316194",
+          "cache_hits": 0,
+          "cached_tokens": 0,
+          "calls": 96,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 35202,
+          "counterfactual": {
+            "actual": 0.7671232876712328,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.34011000415110004,
+            "site_only": 0.5111751982696467
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 30,
+            "first_introduced": {
+              "D": 17,
+              "E": 37,
+              "S": 19
+            },
+            "first_positions": {
+              "0": 2,
+              "1": 1,
+              "2": 1,
+              "3": 29,
+              "4": 28,
+              "5": 2,
+              "6": 2,
+              "7": 3,
+              "8": 3,
+              "10": 2
+            },
+            "first_proposals_removing_W": 30,
+            "first_removed": {
+              "A": 4,
+              "F": 9,
+              "G": 2,
+              "I": 5,
+              "K": 2,
+              "L": 11,
+              "R": 1,
+              "T": 1,
+              "V": 4,
+              "W": 30,
+              "Y": 4
+            },
+            "introduced": {
+              "D": 27,
+              "E": 42,
+              "K": 1,
+              "Q": 1,
+              "S": 25
+            },
+            "n_proposals": 96,
+            "positions": {
+              "0": 5,
+              "1": 4,
+              "2": 1,
+              "3": 36,
+              "4": 31,
+              "5": 4,
+              "6": 3,
+              "7": 7,
+              "8": 3,
+              "10": 2
+            },
+            "removed": {
+              "A": 6,
+              "E": 1,
+              "F": 9,
+              "G": 5,
+              "I": 5,
+              "K": 5,
+              "L": 16,
+              "Q": 1,
+              "R": 3,
+              "T": 1,
+              "V": 6,
+              "W": 33,
+              "Y": 5
+            }
+          },
+          "final_feasible": 70,
+          "first_feasible": 56,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "f584a4646a",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 28735,
+          "llm_calls": 96,
+          "loop_stop_reasons": {
+            "feasible": 70,
+            "no_acceptable_progress": 2,
+            "rounds_exhausted": 1
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "gpt-6-luna",
+          "model_served_manifest": "gpt-6-luna",
+          "n_starts": 73,
+          "parse_failures": 0,
+          "predictor_calls": 507,
+          "prompt_tokens": 29729,
+          "revisits": 0,
+          "rounds_total": 96,
+          "run": "fb_v1_73_s0",
+          "seed": 0,
+          "served": {
+            "gpt-6-luna": 96
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "stop": 96
+          },
+          "sum_k_i": 96,
+          "temperature_record": {
+            "temperature": 1.0,
+            "temperature_effective": 1.0,
+            "temperature_reason": null,
+            "temperature_sent": true
+          },
+          "vendor": "openai",
+          "wall_clock_s": 356.984
+        },
+        {
+          "agent_config_sha256": "514fcdcd2f316194",
+          "cache_hits": 0,
+          "cached_tokens": 0,
+          "calls": 93,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 35275,
+          "counterfactual": {
+            "actual": 0.7671232876712328,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.34333896696910393,
+            "site_only": 0.5075702956020187
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 31,
+            "first_introduced": {
+              "D": 20,
+              "E": 38,
+              "S": 15
+            },
+            "first_positions": {
+              "0": 3,
+              "1": 1,
+              "2": 1,
+              "3": 27,
+              "4": 26,
+              "5": 1,
+              "6": 3,
+              "7": 5,
+              "8": 4,
+              "10": 2
+            },
+            "first_proposals_removing_W": 31,
+            "first_removed": {
+              "A": 4,
+              "F": 9,
+              "G": 2,
+              "I": 4,
+              "K": 2,
+              "L": 11,
+              "R": 1,
+              "S": 1,
+              "V": 4,
+              "W": 31,
+              "Y": 4
+            },
+            "introduced": {
+              "D": 33,
+              "E": 40,
+              "K": 1,
+              "S": 19
+            },
+            "n_proposals": 93,
+            "positions": {
+              "0": 4,
+              "1": 2,
+              "2": 2,
+              "3": 35,
+              "4": 30,
+              "5": 4,
+              "6": 3,
+              "7": 6,
+              "8": 5,
+              "10": 2
+            },
+            "removed": {
+              "A": 6,
+              "E": 1,
+              "F": 10,
+              "G": 3,
+              "I": 5,
+              "K": 4,
+              "L": 14,
+              "Q": 1,
+              "R": 2,
+              "S": 1,
+              "T": 1,
+              "V": 6,
+              "W": 34,
+              "Y": 5
+            }
+          },
+          "final_feasible": 72,
+          "first_feasible": 56,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "12fce4038b",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 29005,
+          "llm_calls": 93,
+          "loop_stop_reasons": {
+            "feasible": 72,
+            "no_acceptable_progress": 1
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "gpt-6-luna",
+          "model_served_manifest": "gpt-6-luna",
+          "n_starts": 73,
+          "parse_failures": 0,
+          "predictor_calls": 498,
+          "prompt_tokens": 27219,
+          "revisits": 0,
+          "rounds_total": 93,
+          "run": "fb_v1_73_s1",
+          "seed": 1,
+          "served": {
+            "gpt-6-luna": 93
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "stop": 93
+          },
+          "sum_k_i": 93,
+          "temperature_record": {
+            "temperature": 1.0,
+            "temperature_effective": 1.0,
+            "temperature_reason": null,
+            "temperature_sent": true
+          },
+          "vendor": "openai",
+          "wall_clock_s": 354.672
+        },
+        {
+          "agent_config_sha256": "514fcdcd2f316194",
+          "cache_hits": 0,
+          "cached_tokens": 0,
+          "calls": 101,
+          "checkpoint_sha256": {
+            "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+            "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+            "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+            "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+            "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+            "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+            "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+            "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+            "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+          },
+          "completion_tokens": 38615,
+          "counterfactual": {
+            "actual": 0.7534246575342466,
+            "base": 0.207992629275596,
+            "n_neighbours_pooled": 8683,
+            "n_starts_residue_only": 73,
+            "n_starts_site_only": 73,
+            "residue_only": 0.31959467473166103,
+            "site_only": 0.5082912761355443
+          },
+          "distributions": {
+            "W_containing_starts": 32,
+            "W_starts_hit": 31,
+            "first_introduced": {
+              "D": 12,
+              "E": 45,
+              "S": 16
+            },
+            "first_positions": {
+              "0": 2,
+              "1": 1,
+              "2": 3,
+              "3": 27,
+              "4": 27,
+              "5": 2,
+              "6": 2,
+              "7": 4,
+              "8": 4,
+              "10": 1
+            },
+            "first_proposals_removing_W": 31,
+            "first_removed": {
+              "A": 3,
+              "F": 10,
+              "G": 2,
+              "I": 3,
+              "K": 2,
+              "L": 10,
+              "M": 1,
+              "S": 3,
+              "V": 4,
+              "W": 31,
+              "Y": 4
+            },
+            "introduced": {
+              "D": 29,
+              "E": 52,
+              "N": 1,
+              "Q": 1,
+              "S": 18
+            },
+            "n_proposals": 101,
+            "positions": {
+              "0": 4,
+              "1": 6,
+              "2": 5,
+              "3": 35,
+              "4": 32,
+              "5": 4,
+              "6": 4,
+              "7": 6,
+              "8": 4,
+              "10": 1
+            },
+            "removed": {
+              "A": 5,
+              "E": 3,
+              "F": 10,
+              "G": 4,
+              "I": 4,
+              "K": 6,
+              "L": 13,
+              "M": 1,
+              "Q": 1,
+              "R": 1,
+              "S": 6,
+              "T": 1,
+              "V": 6,
+              "W": 35,
+              "Y": 5
+            }
+          },
+          "final_feasible": 73,
+          "first_feasible": 55,
+          "first_proposals": 73,
+          "git_dirty": true,
+          "git_sha": "12fce4038b",
+          "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+          "hidden_reasoning_tokens": 31786,
+          "llm_calls": 101,
+          "loop_stop_reasons": {
+            "feasible": 73
+          },
+          "max_tokens_hits": 0,
+          "method_source_sha256": "0d03790afbfd5600",
+          "model_requested": "gpt-6-luna",
+          "model_served_manifest": "gpt-6-luna",
+          "n_starts": 73,
+          "parse_failures": 0,
+          "predictor_calls": 522,
+          "prompt_tokens": 32879,
+          "revisits": 0,
+          "rounds_total": 101,
+          "run": "fb_v1_73_s2",
+          "seed": 2,
+          "served": {
+            "gpt-6-luna": 101
+          },
+          "starts_file_sha256": "a96fb02ede19df9b",
+          "stop_reasons": {
+            "stop": 101
+          },
+          "sum_k_i": 101,
+          "temperature_record": {
+            "temperature": 1.0,
+            "temperature_effective": 1.0,
+            "temperature_reason": null,
+            "temperature_sent": true
+          },
+          "vendor": "openai",
+          "wall_clock_s": 372.578
+        }
+      ]
+    }
+  },
+  "cross_arm_first_proposal_agreement": {
+    "seed0": {
+      "pairs": 73,
+      "same_introduced_residue": 22,
+      "same_replaced_residue": 60,
+      "same_site": 53,
+      "same_site_and_replaced": 53
+    },
+    "seed1": {
+      "pairs": 73,
+      "same_introduced_residue": 18,
+      "same_replaced_residue": 55,
+      "same_site": 49,
+      "same_site_and_replaced": 49
+    },
+    "seed2": {
+      "pairs": 73,
+      "same_introduced_residue": 19,
+      "same_replaced_residue": 60,
+      "same_site": 51,
+      "same_site_and_replaced": 51
+    }
+  },
+  "quoted_luna": {
+    "actual": 0.767,
+    "base": 0.208,
+    "first_feasible": [
+      56,
+      56,
+      55
+    ],
+    "introduced": {
+      "D": 27,
+      "E": 42,
+      "K": 1,
+      "Q": 1,
+      "S": 25
+    },
+    "random_feasible": [
+      45,
+      45,
+      52,
+      56,
+      55,
+      48,
+      47,
+      50,
+      51,
+      50
+    ],
+    "residue_only": 0.34,
+    "site_only": 0.511,
+    "w_hits": [
+      30,
+      32
+    ]
+  },
+  "random": {
+    "rc_v1_73_s0": 45,
+    "rc_v1_73_s1": 45,
+    "rc_v1_73_s2": 52,
+    "rc_v1_73_s3": 56,
+    "rc_v1_73_s4": 55,
+    "rc_v1_73_s5": 48,
+    "rc_v1_73_s6": 47,
+    "rc_v1_73_s7": 50,
+    "rc_v1_73_s8": 51,
+    "rc_v1_73_s9": 50
+  },
+  "starts": 73
+}

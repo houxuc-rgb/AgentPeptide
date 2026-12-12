@@ -1,0 +1,197 @@
+{
+  "committed_random_summary_sha256": "53d63cac60f3b194ec76042adc368354ae98bd2344c15df868286d21341d17d2",
+  "scope": "independent exact comparison; no new model calls",
+  "runs": {
+    "greedy_k1_r5_s0": {
+      "reference": "rc_v1_73_s0",
+      "n_starts": 73,
+      "trace_events": 800,
+      "feasible": 45,
+      "candidate_evaluations": 218,
+      "predictor_forwards": 870,
+      "cache_hits": 3,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s0\\manifest.json": "0b99f265b9fe17be5077526eaca84ce3c08e0c7697ea727c0240f604ab0854ae",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s0\\results.json": "86394d69dc58e7d3b0ed51fd99f80752248aeecbece4f5ea9d052d1c799c0565",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s0\\trace.jsonl": "4c827afde501edf7563acc72d6a35dc0f3cf6c9ad8cdb053c88f974f0828bcee",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s0\\manifest.json": "95ecf88203d11e7961f1fb341d8f7c0d6167e34d2dc577acef99abbadfd7b810",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s0\\results.json": "6e4c8b9619ebc43b311d22ed945ed03c4afd1d2da3486a00f4f9037ade049164",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s0\\trace.jsonl": "48cdafec619bd2ca0cabcb905b4437dfead124cfc95b1753a76d0eb3f800956d"
+      }
+    },
+    "greedy_k1_r5_s1": {
+      "reference": "rc_v1_73_s1",
+      "n_starts": 73,
+      "trace_events": 776,
+      "feasible": 45,
+      "candidate_evaluations": 210,
+      "predictor_forwards": 849,
+      "cache_hits": 0,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s1\\manifest.json": "17c3110356d6a1786557272804c3c7019fecafe732bc160527f99dfbace3a84b",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s1\\results.json": "be18c146e4600529b3e4719248a810380f192434ba67511e8fe81bbc6647f1a2",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s1\\trace.jsonl": "1b9bdcb63a61ec5f1c843fd0bc69849fdb379f8e261cdd23ef0b065e0366867f",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s1\\manifest.json": "aeb854902dac3ac8aae80e78971e5cc9a27ccefe87c19cfa151c004ed7e93b29",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s1\\results.json": "f7c58f3269f8ec14875be15de39e535c3a4804316b9835e2670a5726af5ba518",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s1\\trace.jsonl": "621a436da6f2b8f9ad0bed4cf14154300679070bdcdb6aee3990ecd1711f5e91"
+      }
+    },
+    "greedy_k1_r5_s2": {
+      "reference": "rc_v1_73_s2",
+      "n_starts": 73,
+      "trace_events": 734,
+      "feasible": 52,
+      "candidate_evaluations": 196,
+      "predictor_forwards": 804,
+      "cache_hits": 3,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s2\\manifest.json": "981ab9c1f244d9025e9278c08648793c5e7787287ab7adefb184f39297cdaf79",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s2\\results.json": "9354e534485faa5b88b2a209044f1bd8c14f1617e48277703328eb91d0b6630e",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s2\\trace.jsonl": "57ce4fdce7033c52539fe5632151bdce0f29eccd364b465a52ebb6faaee87a2c",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s2\\manifest.json": "0419e1cc83e200d8ec19124d02d015f941feaa503fa4f1d308bb9821065ce968",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s2\\results.json": "393ba181b504d7530e39db5e114c00a17696a5df3183dbc1ba4989ceb6ca082b",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s2\\trace.jsonl": "4e909f2e9113019999e151cc77ea415fd94ad37e0a46f15137c85363048c2693"
+      }
+    },
+    "greedy_k1_r5_s3": {
+      "reference": "rc_v1_73_s3",
+      "n_starts": 73,
+      "trace_events": 734,
+      "feasible": 56,
+      "candidate_evaluations": 196,
+      "predictor_forwards": 807,
+      "cache_hits": 0,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s3\\manifest.json": "31f5ca072351a265960b9bb3b57adfa0343166985d4b080c4986dc502e99a924",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s3\\results.json": "6a4d83b7ff57e3565ce5de3b8cf0c2126ea2626ed4114f6b7559893c5a549f47",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s3\\trace.jsonl": "9813ad58e71d0ec014f0fa42505228616f21b88072d11eaf92b0cf0d194a7432",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s3\\manifest.json": "ca037020d414a42aae82c98c48130ca91542e4bc83d09b788244e20fb7f01270",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s3\\results.json": "d84e0f54c28790ec4fff59de520f3dba8ac602549de45f9798178ac3c2de1168",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s3\\trace.jsonl": "13e721035eb12213ae7b501c76ed6eac60ac8994753abff7eacd78dcc41af564"
+      }
+    },
+    "greedy_k1_r5_s4": {
+      "reference": "rc_v1_73_s4",
+      "n_starts": 73,
+      "trace_events": 767,
+      "feasible": 55,
+      "candidate_evaluations": 207,
+      "predictor_forwards": 834,
+      "cache_hits": 6,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s4\\manifest.json": "9005bd8d117696dae684a7505b0712af3a4509db6fb6a17b0c17d1227e6ed152",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s4\\results.json": "c7a8395404fac8d06db44565eb5245b97344fbf3815d9154f8a32be565592d7f",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s4\\trace.jsonl": "c95433c1d243d146d15bc5016c29e9bba72d21fe81bbfe47715b9c8f87bafe6f",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s4\\manifest.json": "e01d61f79a1e037512ab2fe4e8251d3f47481fd32086efe73a3f587caf3201e5",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s4\\results.json": "0f1920089902e9d618213eeac6797d4873d8a1c7c5ed70d6b3a80b83303314e5",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s4\\trace.jsonl": "56862ea635a525d3ea7c2e45306fc44c983b7174f9ec11f489d0af3a7825c1b0"
+      }
+    },
+    "greedy_k1_r5_s5": {
+      "reference": "rc_v1_73_s5",
+      "n_starts": 73,
+      "trace_events": 788,
+      "feasible": 48,
+      "candidate_evaluations": 214,
+      "predictor_forwards": 861,
+      "cache_hits": 0,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s5\\manifest.json": "1c3079a6babc72d6fac2bb2139a40c1afd1de30af477187f056b1dd113078587",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s5\\results.json": "ac34176bec91e8de00aff2185db1845dd9351cd5538200416894d6685dc2c7dc",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s5\\trace.jsonl": "7dbe6f4deb87ed4e79ef284c3e421dcbbccb8bde5e495ade4ade6b54aa20d37b",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s5\\manifest.json": "0fac6fcc8565a7fda118bac0fb885c36321e4599aea50dd8c70f2eec64652cca",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s5\\results.json": "15d868d45c3691000a4c13f8e11fea9c8a9f9cb782c1c3e3463310111574a70e",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s5\\trace.jsonl": "4c4d1b24ccc4df60043ae7e14fbf6016ebb987a9ecbadcbdad45ca7cf4ac4a18"
+      }
+    },
+    "greedy_k1_r5_s6": {
+      "reference": "rc_v1_73_s6",
+      "n_starts": 73,
+      "trace_events": 815,
+      "feasible": 47,
+      "candidate_evaluations": 223,
+      "predictor_forwards": 888,
+      "cache_hits": 0,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s6\\manifest.json": "55f0a8ddaf5931dc2eb4ce5e17b53925098a9dbcb252c19285f41b78f056965a",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s6\\results.json": "bf850ff641792a3667a3f80f87d0d4ec1615243b10bfa4b4399ddceb550a0569",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s6\\trace.jsonl": "79dbdf3a91a18cd239398282e6c82bd42376ee49b142f46a10357f6f9bb02662",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s6\\manifest.json": "e4091c7dc04b0c90621b6da6841d2cc69946869dca08122a7086b7cb19c92cd5",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s6\\results.json": "b8f9e9b1c7829c15d51727435a8b7786818a332d0909bb669d4360358c4786de",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s6\\trace.jsonl": "722ba792cc6f3b67fa6fbca5b87e65054247c0244ebb11dfed9a088cca5d8c0b"
+      }
+    },
+    "greedy_k1_r5_s7": {
+      "reference": "rc_v1_73_s7",
+      "n_starts": 73,
+      "trace_events": 767,
+      "feasible": 50,
+      "candidate_evaluations": 207,
+      "predictor_forwards": 837,
+      "cache_hits": 3,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s7\\manifest.json": "15f6c603d2177fe8f3f7e10bd5fb9ac8cb04bed147ee897b3b9f84f292f0e2b6",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s7\\results.json": "78813315cdff13c27e9dc991c2017b841fef40363d5e8d9cf1a1a193137b6999",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s7\\trace.jsonl": "e2bfc6b35f22f216703a445f3a2e637abc7d3e2cd3f3d9f348e203db88548bb6",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s7\\manifest.json": "36469031e6eadbc8b74a4405ed6822b5578e58b91bcf1b69ccaaaae7f9d0e4b5",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s7\\results.json": "d4a668b83c9de6dd0be099d2d5865c4c8964469f29b71aadaa9ef7cc3475c591",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s7\\trace.jsonl": "70b707e3fb876c25fb50c4dd025d35bf754d7f1599654e3d32004a847e98f257"
+      }
+    },
+    "greedy_k1_r5_s8": {
+      "reference": "rc_v1_73_s8",
+      "n_starts": 73,
+      "trace_events": 770,
+      "feasible": 51,
+      "candidate_evaluations": 208,
+      "predictor_forwards": 840,
+      "cache_hits": 3,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s8\\manifest.json": "cee6555e123bc6cf77bb49decbc0a2c32600e202045a1328bfae3c7ff73d36a1",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s8\\results.json": "25376457debe0906e93f315b517cd36aa52e9893ec98738c610ea195c1721113",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s8\\trace.jsonl": "accd9db98c5f63d18639ff3cd3578eb021391fbf6eebd8a72bb1c1047d7df2b1",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s8\\manifest.json": "bd0e8544c2ba429d504f8199a0ece68e0f6456e195ef6b6e15e54a614ed32943",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s8\\results.json": "ab81b4b8a5dbc4bb656dd2eed5c21606c8475dc50e66a04309a1300d521a1f70",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s8\\trace.jsonl": "a2d693cfe30c14131b22093dc2aa466befb6dedda6377f26000d7ede1b3d50b5"
+      }
+    },
+    "greedy_k1_r5_s9": {
+      "reference": "rc_v1_73_s9",
+      "n_starts": 73,
+      "trace_events": 728,
+      "feasible": 50,
+      "candidate_evaluations": 194,
+      "predictor_forwards": 801,
+      "cache_hits": 0,
+      "llm_calls": 0,
+      "files_sha256": {
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s9\\manifest.json": "3f38ac92b39e978c33e0d0f8c02f3fd865afd0a8711672240e4a40580c2a7bef",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s9\\results.json": "7ea0e1b81f199fe6c76fa7eda40044008e606333c8d187d6a5ae16c2270fba81",
+        "experiments\\feedback_refine\\runs\\rc_v1_73_s9\\trace.jsonl": "b1a5cef4fec19f8148568e5673b64105bb0602c5803e6ad5200ec5bef5304312",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s9\\manifest.json": "bc6ae1df5baff95435d85f6cca30b633a4ba979f9981fc8b3223650b0259c249",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s9\\results.json": "0f58b5e51bd3361dfce5efcdd8df57854616adc380468b426c6243aafd86d4dd",
+        "experiments\\feedback_refine\\runs\\greedy_k1_r5_s9\\trace.jsonl": "bb93984a8a1e3c1f50cd697c696557c0a6abde3e3e03cfcc30b71b7f8fc78cc5"
+      }
+    }
+  },
+  "totals": {
+    "n_runs": 10,
+    "n_peptide_runs": 730,
+    "feasible": 499,
+    "candidate_evaluations": 2073,
+    "predictor_forwards": 8391,
+    "cache_hits": 18,
+    "llm_calls": 0,
+    "mean_recovered": 49.9,
+    "mean_evaluations_per_start": 2.83972602739726
+  }
+}

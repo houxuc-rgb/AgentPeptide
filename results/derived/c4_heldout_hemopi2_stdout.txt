@@ -1,0 +1,41 @@
+====================================================================================
+C4  HELD-OUT LEG B: HemoPI2, hemolysis only, data-independent labels
+====================================================================================
+independence check / proxy-robustness analysis; NOT an external validation metric (AUDIT 60.1)
+repo         https://github.com/raghavagps/HemoPI2
+paper_doi    10.1038/s42003-025-07615-w
+zenodo_doi   10.5281/zenodo.14676712
+licence      GPL-3.0 (LICENSE.txt); referenced, never vendored
+label_source 1,926 peptides with experimentally determined HC50 against mammalian RBCs; independent of DBAASP/Hemolytik
+commit       2b67a5c85422b25ae847100ebaa81ad586950928
+versions     hemopi2==1.3,torch==2.15.0+cpu,transformers==5.24.1,scikit-learn==1.3.1,numpy==1.26.4,scipy==1.17.1,pandas==3.0.6
+
+The label source is what makes this leg worth more than its accuracy.
+RF is PRIMARY; ESM2-t6 is SECONDARY and buys less architectural independence.
+
+rows: 1241 (starts 73, terminal 1168); distinct sequences scored: 852
+
+running HemoPI2 model 1 (RF) ...
+  scored 852 distinct sequences; 83 distinct score values (rounding in the upstream CSV creates ties)
+
+running HemoPI2 model 3 (ESM2-t6) ...
+  scored 852 distinct sequences; 212 distinct score values (rounding in the upstream CSV creates ties)
+
+------------------------------------------------------------------------------------
+SPEARMAN vs IN-LOOP HEMOLYSIS (no threshold comparison)
+------------------------------------------------------------------------------------
+group                             n               RF (PRIMARY)        ESM2-t6 (secondary)
+ALL POOLED                     1241       rho +0.4173 p 1.8e-53        rho +0.2970 p 1.1e-26 
+starts                           73       rho +0.3555 p 0.002          rho +0.4139 p 0.00027 
+terminal                       1168       rho +0.4283 p 2.7e-53        rho +0.2927 p 1.7e-24 
+terminal:claude-sonnet-5-5      219       rho +0.4826 p 3.5e-14        rho +0.1685 p 0.013   
+terminal:gpt-6-luna             219       rho +0.4987 p 3.6e-15        rho +0.2270 p 0.00071 
+terminal:random                 730       rho +0.3836 p 5.3e-27        rho +0.3174 p 1.5e-18 
+
+PRIMARY RESULT (RF, pooled): rho = +0.4173, p = 1.83e-53, n = 1241
+secondary (ESM2-t6, pooled): rho = +0.2970, p = 1.09e-26, n = 1241
+ESM2-t6 shares the protein-language-model family with PeptideBERT; its
+agreement therefore buys less architectural independence than RF's.
+
+wrote results/derived/c4_heldout_hemopi2.csv
+wrote results/derived/c4_heldout_hemopi2_results.json

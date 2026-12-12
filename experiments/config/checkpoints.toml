@@ -1,0 +1,71 @@
+# ##########################################################################################
+# V1 WORKTREE (branch t-v1-predictor).  The [released] hashes below are PeptideBERT v1.0
+# (hidden 480, 12 layers, 12 heads; one `model_state_dict`), NOT the v2.0 set that produced
+# every result in experiments/runs/ of the Agent_prop_integration worktree.  This is the only
+# intended difference between the two trees' configs, and it is a DECISION (user, 2026-11-27):
+# the in-loop predictor is switched to v1.0 because v2.0 ranks W lowest for hemolysis at 73%
+# of sites against a 1/19 = 5.3% chance expectation (readonly audit, 2026-11-26), i.e. the
+# proposer could score well by exploiting one predictor artefact.  v1.0 is at 3.3%.
+#
+# Never point this tree at the v2.0 directory and never point the integration tree here: the
+# cache key carries the checkpoint sha256, so the two cannot mix silently, but the RESULTS
+# would then be labelled with the wrong predictor.  Provenance of neither release has been
+# verified against an official source; "v1"/"v2" are directory labels (readonly audit, identity
+# section).  KEEP THIS FILE PURE ASCII: checkpoints.py reads it with Path.read_text() and no
+# encoding, so on a cp936 Windows install any non-ASCII byte here aborts every run that loads a
+# checkpoint spec.  Recorded as a latent bug, not fixed here.
+# ##########################################################################################
+# Checkpoint identity for every predictor backend.  Checked at backend start-up by
+# experiments/harness/checkpoints.py::verify(); a missing file or a different SHA256 aborts the run.
+# Weights are NOT in git, so this file is the only record of which weights a result used.
+#
+# Provenance (AUDIT 21, 22): the "released" weights were supplied by the user as the PeptideBERT authors' release
+# (2024-04); their hashes have NOT been compared with an official source.  "ours" are the self-trained checkpoints that
+# produced every manuscript number.  Changing a hash here means changing the predictor: that is a decision, not an edit.
+# The directory is taken from the environment variable if set, else the first default_dir that exists.  default_dir is an
+# ORDERED LIST of candidates because the same checkout is used on several machines (Linux workstation, Windows laptop) that do
+# not agree on where the weights live; a list, not a per-OS key, since two machines of one OS can still differ.  Adding a
+# candidate directory does NOT weaken the check: the hashes below still have to match, whichever directory is picked.
+# Paths below are relative to it.
+
+[released]
+dir_env     = "AGENTP_RELEASED_DIR"
+default_dir = [
+    'F:\google_download\checkpoints_v1',
+]
+
+# PeptideBERT v1.0.  Recomputed from the files on disk 2026-11-27 (independently of the
+# hashes in the Agent_prop_v1_trial copy, which agree).  v2.0's hashes are deliberately NOT
+# listed anywhere in this tree: a tree that can verify both is a tree that can be run on the
+# wrong one.  The v2.0 set stays recorded in the integration worktree's own checkpoints.toml.
+[released.sha256]
+"hemo/config.yaml" = "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711"
+"hemo/model.pt" = "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a"
+"hemo/network.py" = "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd"
+"nf/config.yaml" = "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d"
+"nf/model.pt" = "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d"
+"nf/network.py" = "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d"
+"sol/config.yaml" = "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548"
+"sol/model.pt" = "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169"
+"sol/network.py" = "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+
+[ours]
+dir_env     = "AGENTPMCP_CHECKPOINTS_DIR"
+# Deliberately EMPTY.  This list is only quoted back in resolve_dir's error message (it has
+# not selected a directory automatically since that change), and the two entries that used
+# to be here were one machine's home directory and one machine's drive letter -- absolute
+# paths that must not ship in a public repository (A7).  The variable above is the
+# documented interface (SI S2.2); set it, and `verify` still checks every sha256 below, so
+# removing the hint weakens nothing.
+default_dir = []
+
+[ours.sha256]
+"sol-0114_1359/config.yaml" = "7a455eacda0b276512f170066474c434b0a1d85c998cee025362125b3a69897a"
+"sol-0114_1359/model.pt" = "58c98a02d0ef04c14a07e2705288a78d72dad8327f958ef0a251b89d820bf51e"
+"sol-0114_1359/network.py" = "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+"nf-0210_0959/config.yaml" = "5cce0bf518bb6bd30913b42ce3507970ac6dee79c633fc6e0713edfde225ab6e"
+"nf-0210_0959/model.pt" = "38ff80deeb9775f19fbbe8b0970937b5a7379ac799206c38009c34c548f180eb"
+"nf-0210_0959/network.py" = "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+"hemo-0328_1451/config.yaml" = "f1bdd218cbcdbd7e60a26548541bb757c4309533c606d61d2f4825af61962eb8"
+"hemo-0328_1451/model.pt" = "af11b0a8e59309e1e442c522f3e6b65b2685d25f605ff498e56f5ea444d1f4b5"
+"hemo-0328_1451/network.py" = "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"

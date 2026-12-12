@@ -1,0 +1,205 @@
+{
+  "scope": "first-proposal counterfactuals at 0.5 thresholds; no predictor or LLM calls",
+  "uniform_position_note": "includes unchanged starting sequence when target residue already occupies the position; all 73 starts are infeasible",
+  "inputs": {
+    "data/starts_v1_73.json": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+    "results/derived/margin_v1_enumerations.csv": "a44ba86a5dec001aacb3cce4b619c4610241df3d207e55cc32e77d028e3ef9cf",
+    "experiments/feedback_refine/analysis/cross_model_v1_73.json": "53d63cac60f3b194ec76042adc368354ae98bd2344c15df868286d21341d17d2"
+  },
+  "baseline": {
+    "pooled": 0.207992629275596,
+    "per_start": 0.21942501542357346,
+    "n_slots": 8683,
+    "n_feasible": 1806
+  },
+  "constant_P": {
+    "uniform_all_positions": {
+      "pooled": 0.5382932166301969,
+      "per_start": 0.5557418608788471,
+      "n_slots": 457,
+      "n_feasible": 246
+    },
+    "valid_substitutions_only": {
+      "pooled": 0.5406593406593406,
+      "per_start": 0.5568626578900552,
+      "n_slots": 455,
+      "n_feasible": 246
+    }
+  },
+  "runs": {
+    "fb_v1_73_s0": {
+      "arm": "luna",
+      "seed": 0,
+      "trace_sha256": "44f7b7e74f22940c7e0947c5dfe2a5fd13df2c41509ed7cd5b3da4a3818b86a0",
+      "site_random_residue": {
+        "pooled": 0.5111751982696467,
+        "per_start": 0.5111751982696467,
+        "n_slots": 1387,
+        "n_feasible": 709
+      },
+      "residue_random_position": {
+        "pooled": 0.30196936542669583,
+        "per_start": 0.30810452865247384,
+        "n_slots": 457,
+        "n_feasible": 138
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.3333333333333333,
+        "per_start": 0.34011000415110004,
+        "n_slots": 414,
+        "n_feasible": 138
+      },
+      "first_introduced": {
+        "D": 17,
+        "E": 37,
+        "S": 19
+      }
+    },
+    "fb_v1_73_s1": {
+      "arm": "luna",
+      "seed": 1,
+      "trace_sha256": "4947d47061524d5777d00bb5afb96616511b795accd9a884310ef2c7b2271011",
+      "site_random_residue": {
+        "pooled": 0.5075702956020187,
+        "per_start": 0.5075702956020187,
+        "n_slots": 1387,
+        "n_feasible": 704
+      },
+      "residue_random_position": {
+        "pooled": 0.29540481400437635,
+        "per_start": 0.30015220700152206,
+        "n_slots": 457,
+        "n_feasible": 135
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.3333333333333333,
+        "per_start": 0.34333896696910393,
+        "n_slots": 405,
+        "n_feasible": 135
+      },
+      "first_introduced": {
+        "D": 20,
+        "E": 38,
+        "S": 15
+      }
+    },
+    "fb_v1_73_s2": {
+      "arm": "luna",
+      "seed": 2,
+      "trace_sha256": "817f3c170aed544709fc1b74de60e91765090fa0efaf46a1dfce951d18732a4d",
+      "site_random_residue": {
+        "pooled": 0.5082912761355444,
+        "per_start": 0.5082912761355443,
+        "n_slots": 1387,
+        "n_feasible": 705
+      },
+      "residue_random_position": {
+        "pooled": 0.28665207877461707,
+        "per_start": 0.2871874320504457,
+        "n_slots": 457,
+        "n_feasible": 131
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.3202933985330073,
+        "per_start": 0.31959467473166103,
+        "n_slots": 409,
+        "n_feasible": 131
+      },
+      "first_introduced": {
+        "D": 12,
+        "E": 45,
+        "S": 16
+      }
+    },
+    "fb_claude_v1_73_s0": {
+      "arm": "claude",
+      "seed": 0,
+      "trace_sha256": "d0e0dc257884620c8bd41ad300222357a5cabb4689bc94826c346efd7e0a5151",
+      "site_random_residue": {
+        "pooled": 0.49098774333093004,
+        "per_start": 0.49098774333093,
+        "n_slots": 1387,
+        "n_feasible": 681
+      },
+      "residue_random_position": {
+        "pooled": 0.31947483588621445,
+        "per_start": 0.3299412915851272,
+        "n_slots": 457,
+        "n_feasible": 146
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.3395348837209302,
+        "per_start": 0.35255687995414026,
+        "n_slots": 430,
+        "n_feasible": 146
+      },
+      "first_introduced": {
+        "D": 3,
+        "E": 4,
+        "K": 6,
+        "S": 56,
+        "T": 4
+      }
+    },
+    "fb_claude_v1_73_s1": {
+      "arm": "claude",
+      "seed": 1,
+      "trace_sha256": "d262af864776efaade55a2a7eb698f57f5669751d9b4ba130cac662d998afe53",
+      "site_random_residue": {
+        "pooled": 0.47512617159336695,
+        "per_start": 0.47512617159336695,
+        "n_slots": 1387,
+        "n_feasible": 659
+      },
+      "residue_random_position": {
+        "pooled": 0.31947483588621445,
+        "per_start": 0.32915851272015656,
+        "n_slots": 457,
+        "n_feasible": 146
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.3411214953271028,
+        "per_start": 0.3503063907173496,
+        "n_slots": 428,
+        "n_feasible": 146
+      },
+      "first_introduced": {
+        "D": 3,
+        "E": 5,
+        "K": 7,
+        "S": 57,
+        "T": 1
+      }
+    },
+    "fb_claude_v1_73_s2": {
+      "arm": "claude",
+      "seed": 2,
+      "trace_sha256": "fb04b7fecfcc62055aac9ff20eac8cba329a00076ebf18eded642475e792674a",
+      "site_random_residue": {
+        "pooled": 0.4859408795962509,
+        "per_start": 0.4859408795962509,
+        "n_slots": 1387,
+        "n_feasible": 674
+      },
+      "residue_random_position": {
+        "pooled": 0.32166301969365424,
+        "per_start": 0.33268101761252444,
+        "n_slots": 457,
+        "n_feasible": 147
+      },
+      "residue_valid_substitutions_only": {
+        "pooled": 0.34345794392523366,
+        "per_start": 0.3569600110696001,
+        "n_slots": 428,
+        "n_feasible": 147
+      },
+      "first_introduced": {
+        "D": 4,
+        "E": 5,
+        "K": 7,
+        "S": 55,
+        "T": 2
+      }
+    }
+  }
+}

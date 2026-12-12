@@ -1,0 +1,130 @@
+quantity_id,quantity,status,committed_path,git_blob,note
+R1-1,Pool size,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-2,Candidates per generator,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-3,Infeasible at baseline,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-4,Feasible at baseline,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-5,"Failure pattern, non-fouling alone",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-6,"Failure pattern, hemolysis alone",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-7,"Failure pattern, solubility alone",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-8,"Failure pattern, hemolysis and non-fouling",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-9,"Failure pattern, solubility and non-fouling",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-10,Failures from the non-hemolytic generator,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-11,Failures from the non-fouling generator,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-12,Failures from the soluble generator,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-13,Identity of the 73 with the pinned start set,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-14,Submitted baseline count reproduced under the submitted rule,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-15,"Verdict flips, predictor held against rule",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-16,Per-property status changes,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-17,Mean predicted shifts,traced_rounded,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-18,Pool length range,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-19,Below solubility training minimum,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-20,Below non-fouling training minimum (5),traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-21,Below hemolysis training minimum (1),traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R1-22,Solubility training length range,external,results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-1,claude-sonnet-5-5 feasible per seed,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-2,gpt-6-luna feasible per seed,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-3,Random control range and mean,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-4,"McNemar p, **per arm** over its 30 seed pairings",mismatch,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-5,Distance-1 bound,traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-6,Exhaustive distance-1 cost per start,traced_arithmetic,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-7,Controller spend per start,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-8,Cost ratio,derived,,,Inputs: R2-6 and R2-7; ratio of distance-1 cost to controller spend per start
+R2-9,Exhaustive distance-2 cost per start,derived,,,Inputs: R5-16 for start-length distribution and R2-6 for distance-1 comparison; formula L choose 2 times 19 squared
+R2-10,Random control spend per start,traced,results/derived/d4_budget_random_stdout.txt,055cd0973eb9c3db09ebffa4bbb9709dc0feff2b,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-11,Random control realized Sigma k_i per seed,traced,results/derived/d4_budget_random_stdout.txt,055cd0973eb9c3db09ebffa4bbb9709dc0feff2b,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-12,"Cache-miss forwards identity, seed 0 luna",traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-13,"Revisits, both controller arms",traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-14,"Terminal margin, feasible endpoints only",mismatch,results/derived/margin_arms_v1.csv,3ea76064259daccab70a0288d1578c8c5ed336cf,mismatch: luna 0.113713 / 0.113717; random 0.095491 / 0.095553; unresolved basis
+R2-14,"Terminal margin, feasible endpoints only",mismatch,results/derived/trivial_polar_v1_comparisons.csv,a22954fffde6b379018819e1ed228d1d0f966b62,mismatch: luna 0.113713 / 0.113717; random 0.095491 / 0.095553; unresolved basis
+R2-15,"Seed-level separation, feasible endpoints only",traced_rounded,results/derived/margin_arms_v1_stdout.txt,cff64b9900866f088d192b3e7c6496550529c62a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-16,"Per-peptide sd of the terminal margin, **per arm**, feasible endpoints only",traced,results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-17,Claude arm parse retries,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R2-18,Claude arm retry decomposition,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+P-1,"Constant proline, positions left to right, recovery",mapped,results/derived/trivial_polar_v1_summary.csv,404cee025b478b2be35ba9d571306cc73edecf93,loop policy; margin and recovery by position order
+P-2,"Constant proline, positions left to right, mean terminal margin",mapped,results/derived/trivial_polar_v1_summary.csv,404cee025b478b2be35ba9d571306cc73edecf93,loop policy; margin and recovery by position order
+P-3,"Constant proline, random position order, recovery",mapped,results/derived/trivial_polar_v1_summary.csv,404cee025b478b2be35ba9d571306cc73edecf93,loop policy; margin and recovery by position order
+P-4,"Constant proline, random position order, mean terminal margin",mapped,results/derived/trivial_polar_v1_summary.csv,404cee025b478b2be35ba9d571306cc73edecf93,loop policy; margin and recovery by position order
+P-5,Homopolymers satisfying all three constraints outright,mapped,results/derived/trivial_polar_v1_results.json,d866dc8e35dd6619f06375a1def7530d054e9e52,homopolymer sweep
+R3-1,"Base feasible rate, **start-weighted**",mapped,results/derived/position_residue_bases_v1_results.json,5e15c1f32f05e267107d3e235f9ccb640502cec1,start-weighted policy basis; R3-4 differs from retired pooled 0.5407
+R3-2,Model position with random residue,mapped,results/derived/position_residue_bases_v1_results.json,5e15c1f32f05e267107d3e235f9ccb640502cec1,start-weighted policy basis; R3-4 differs from retired pooled 0.5407
+R3-3,Model residue with random position,mapped,results/derived/position_residue_bases_v1_results.json,5e15c1f32f05e267107d3e235f9ccb640502cec1,start-weighted policy basis; R3-4 differs from retired pooled 0.5407
+R3-4,Constant proline at a random eligible position,mismatch,results/derived/position_residue_bases_v1_results.json,5e15c1f32f05e267107d3e235f9ccb640502cec1,start-weighted policy basis; R3-4 differs from retired pooled 0.5407
+R3-5,Cross-model position agreement,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-6,Cross-model removed-residue agreement,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-7,Cross-model introduced-residue agreement,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-8,Starts containing tryptophan,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-9,First proposals removing tryptophan,traced,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-10,"Feasible fraction when tryptophan is removed, **pooled**",mapped,results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,removed-residue candidate-pooled summary
+R3-10a,"Sample behind R3-10, and the next-ranked residue's",mapped,results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,removed-residue candidate-pooled summary
+R3-11,"Feasible fraction of the principally introduced residues, **start-weighted**",mapped,results/derived/residue_weighting_v1_per_start.csv,4432e58bcb92975dda959fa7b0414a5f6f6ea1c3,"start-weighted, eligible positions"
+R3-11a,The residues that falsify the old general claim,mapped,results/derived/residue_weighting_v1_per_start.csv,4432e58bcb92975dda959fa7b0414a5f6f6ea1c3,"start-weighted, eligible positions"
+R3-12,claude descriptor shifts,traced,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-13,luna descriptor shifts,traced,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-14,claude polar-fraction increases,traced,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-15,luna polar-fraction increases,traced,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-16,Feasible fraction against Kyte-Doolittle,traced_rounded,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-17,Feasible fraction against formal charge,traced_rounded,results/derived/c1_descriptors_stdout.txt,ac1cdaf31e85c161c0c4ac6f31b05e69be87c780,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-18,Hidden reasoning tokens per call,traced_arithmetic,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,mapping from committed RESULTS_MANIFEST.csv; status retained
+R3-19,Hidden reasoning ratio,retired,,,deleted from manuscript; not traced
+D-1,"gpt-6-luna, scored against blind",mapped,results/derived/d5_scoreblind_v1_stdout.txt,a8187750c3105880ef8f08be17c6fcc68004bfb9,score-blind comparison
+D-2,"claude-sonnet-5-5, scored against blind",mapped,results/derived/d5_scoreblind_v1_stdout.txt,a8187750c3105880ef8f08be17c6fcc68004bfb9,score-blind comparison
+D-3,Paired analysis over peptides,mapped,results/derived/d5_scoreblind_v1_stdout.txt,a8187750c3105880ef8f08be17c6fcc68004bfb9,score-blind comparison
+D-4,Random control at this boundary,mapped,results/derived/d3_floor_nf060_stdout.txt,d3e6319c659ddf9b36d59fe3959a6a615cb2706f,different threshold conditions
+D-4,Random control at this boundary,mapped,experiments/feedback_refine/analysis/cross_model_v1_73.json,726d3d0091d63b7e82ee6d99832781b6913e1214,different threshold conditions
+D-5,Single-difference verification,mapped,results/derived/d5_scoreblind_v1_stdout.txt,a8187750c3105880ef8f08be17c6fcc68004bfb9,gates and prompt verification
+D-5,Single-difference verification,mapped,results/derived/d2_scoreblind_v1_stdout.txt,bde3c269e8ecd529dd8b5037ed3361f239673b44,gates and prompt verification
+R4-1,Candidates improving / unchanged / worse,traced,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-2,"Start margin, mean over the 227",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-3,"Exhaustive-search margin, mean over the 227",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-4,Mean margin gain,traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-5,Median margin gain,traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-6,"Gain, non-fouling pool",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-7,"Gain, non-hemolytic pool",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-8,"Gain, soluble pool",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-9,Whole-pool exhaustive search feasible,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-10,The three it cannot reach,traced,results/derived/e1b_pool300_per_start.csv,62f0bc92d1392726effd42409469d812b2a94531,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-11,"McNemar, baseline against exhaustive",traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-12,Wilcoxon on the margin,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-13,Selectors choosing the same sequence,traced,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-14,Selectors choosing different sequences,traced,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-15,Verdict differences between the selectors,traced,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-16,"Attainment over pool candidates, non-fouling",traced_rounded,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-17,Attainment over the 227 feasible starts,traced_rounded,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R4-18,Ties in any attainment computation,traced,results/derived/e1b_pool300_stdout.txt,57f3ccf95c20c847b85b6090b0add82dc4c4ea6a,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-1,"Substitutions, feasible, rate",traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-2,"Insertions, feasible, rate",traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-3,"Deletions, feasible, rate",traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-4,"Union, feasible, rate",traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-5,Starts with a feasible neighbour in the union,traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-6,Starts with a feasible substitution neighbour,traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-7,Starts rescued by the expanded operation set,traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-8,"Exhaustive cost per start, union against substitution",traced_arithmetic,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-9,Candidates failing non-fouling,traced_rounded,results/derived/length_bias2_stdout.txt,da6747d397b5674077df22012d0950d291efdcde,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-10,Candidates failing hemolysis,traced_rounded,results/derived/length_bias2_stdout.txt,da6747d397b5674077df22012d0950d291efdcde,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-11,Pooled insertion against substitution rate,traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-12,Insertion minus substitution at parent 4,mapped,results/derived/length_tables_a2_results.json,64966b789dadaeaebe7bd357d95fc9c86d5dc2a1,full-precision parent-length differences
+R5-13,Insertion minus substitution at parent 5,mapped,results/derived/length_tables_a2_results.json,64966b789dadaeaebe7bd357d95fc9c86d5dc2a1,full-precision parent-length differences
+R5-14,Insertion minus substitution at parent 6,mapped,results/derived/length_tables_a2_results.json,64966b789dadaeaebe7bd357d95fc9c86d5dc2a1,full-precision parent-length differences
+R5-15,Insertion minus substitution at parent 7,mapped,results/derived/length_tables_a2_results.json,64966b789dadaeaebe7bd357d95fc9c86d5dc2a1,full-precision parent-length differences
+R5-16,Starts per parent length,traced,results/derived/threshold_sweep_stdout.txt,367b4eb0c6ea07d04b2abc6772a6f7df21c6cbfb,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-17,Starts carrying each long parent length,traced,results/derived/threshold_sweep_stdout.txt,367b4eb0c6ea07d04b2abc6772a6f7df21c6cbfb,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-18,Mean predicted hemolysis by length,traced_rounded,results/derived/length_tables_a2_stdout.txt,7bb626f5a95e4df58dde63dfb3890675744c0355,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-19,Spread of mean dhemolysis across inserted residues,traced,results/derived/length_bias2_stdout.txt,da6747d397b5674077df22012d0950d291efdcde,mapping from committed RESULTS_MANIFEST.csv; status retained
+R5-20,Mean dhemolysis by operation,traced,results/derived/length_bias2_stdout.txt,da6747d397b5674077df22012d0950d291efdcde,mapping from committed RESULTS_MANIFEST.csv; status retained
+A-1,"Admissible under the committed rule, of 8,683 substitutions",mapped,results/derived/acceptance_ceiling_v1_results.json,6edb5026e72aec819e874b6ce0b54cec43d5d5b4,acceptance-rule ceiling
+A-2,Rejected by the targeted-property improvement condition,mapped,results/derived/acceptance_ceiling_v1_results.json,6edb5026e72aec819e874b6ce0b54cec43d5d5b4,acceptance-rule ceiling
+A-3,Rejected by the keep-passing-properties condition,mapped,results/derived/acceptance_ceiling_v1_results.json,6edb5026e72aec819e874b6ce0b54cec43d5d5b4,acceptance-rule ceiling
+A-4,Moves still admitted on the three distance-1-unsolvable starts,mapped,results/derived/acceptance_ceiling_v1_results.json,6edb5026e72aec819e874b6ce0b54cec43d5d5b4,acceptance-rule ceiling
+S-1,"Sweep N, the whole table",traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+S-2,Maximum predicted hemolysis anywhere in the enumeration,traced_rounded,results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,mapping from committed RESULTS_MANIFEST.csv; status retained
+S-3,Solubility median and p90 over the enumeration,traced_rounded,results/derived/raw_score_tables_v1_results.json,b678bf26ff8fb8db2df3faa2cacb140ccce911a2,mapping from committed RESULTS_MANIFEST.csv; status retained
+S-4,Sweep H and Sweep S tables,traced,results/derived/sweep_c3_stdout.txt,3bf83651dfab86050f891e71a35f3d8bc67e4557,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-1,"Terminal hemolysis spread, two controller arms",traced_rounded,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-2,"Starting hemolysis spread, both arms",traced,results/derived/cleanup_1b_stdout.txt,16885ca07544bf4475a71fe508e988bb974e4ed1,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-3,Held-out non-fouling agreement across replicate runs,traced_rounded,results/derived/c3_heldout_dashboard_stdout.txt,b6e09243418c9b88750d3de838a9d4a860bd848a,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-4,Hemolysis training minimum length,traced,results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-5,Hemolysis training data at or below length 12,traced,results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-6,Non-fouling training minimum length,traced,results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-7,Solubility training **median** length,external,results/derived/c2_indistribution_stdout.txt,3f7f178a53533c2b05255db6b0998d7ea1c5066c,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-8,"Held-out hemolysis agreement, three comparisons",traced,results/derived/c3_heldout_dashboard_stdout.txt,b6e09243418c9b88750d3de838a9d4a860bd848a,mapping from committed RESULTS_MANIFEST.csv; status retained
+L-9,Prevalence-matched thresholds of the held-out models,traced_rounded,results/derived/c3_heldout_dashboard_stdout.txt,b6e09243418c9b88750d3de838a9d4a860bd848a,mapping from committed RESULTS_MANIFEST.csv; status retained

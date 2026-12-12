@@ -1,0 +1,631 @@
+{
+  "cap": 5,
+  "harness_config": "experiments/config/harness_released.toml",
+  "conditions": {
+    "nf060": {
+      "runs": [
+        "rc060_v1_73_s0",
+        "rc060_v1_73_s1",
+        "rc060_v1_73_s2",
+        "rc060_v1_73_s3",
+        "rc060_v1_73_s4",
+        "rc060_v1_73_s5",
+        "rc060_v1_73_s6",
+        "rc060_v1_73_s7",
+        "rc060_v1_73_s8",
+        "rc060_v1_73_s9"
+      ],
+      "n_runs": 10,
+      "per_run": [
+        {
+          "run": "rc060_v1_73_s0",
+          "n_peptides": 73,
+          "sum_k": 261,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.5753424657534247,
+          "median_k": 4,
+          "at_cap": 29,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 261,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 7,
+            "2": 10,
+            "3": 19,
+            "4": 8,
+            "5": 29
+          },
+          "stop_reasons": {
+            "rounds_exhausted": 24,
+            "feasible": 34,
+            "no_acceptable_progress": 15
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s1",
+          "n_peptides": 73,
+          "sum_k": 240,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.287671232876712,
+          "median_k": 3,
+          "at_cap": 17,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 240,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 10,
+            "2": 7,
+            "3": 25,
+            "4": 14,
+            "5": 17
+          },
+          "stop_reasons": {
+            "feasible": 38,
+            "no_acceptable_progress": 21,
+            "rounds_exhausted": 14
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s2",
+          "n_peptides": 73,
+          "sum_k": 238,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.26027397260274,
+          "median_k": 3,
+          "at_cap": 22,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 238,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 11,
+            "2": 10,
+            "3": 23,
+            "4": 7,
+            "5": 22
+          },
+          "stop_reasons": {
+            "feasible": 41,
+            "rounds_exhausted": 18,
+            "no_acceptable_progress": 14
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s3",
+          "n_peptides": 73,
+          "sum_k": 250,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.4246575342465753,
+          "median_k": 3,
+          "at_cap": 23,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 250,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 6,
+            "2": 15,
+            "3": 17,
+            "4": 12,
+            "5": 23
+          },
+          "stop_reasons": {
+            "feasible": 43,
+            "rounds_exhausted": 18,
+            "no_acceptable_progress": 12
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s4",
+          "n_peptides": 73,
+          "sum_k": 256,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.506849315068493,
+          "median_k": 3,
+          "at_cap": 25,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 256,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 6,
+            "2": 11,
+            "3": 21,
+            "4": 10,
+            "5": 25
+          },
+          "stop_reasons": {
+            "no_acceptable_progress": 14,
+            "feasible": 38,
+            "rounds_exhausted": 21
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s5",
+          "n_peptides": 73,
+          "sum_k": 246,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.3698630136986303,
+          "median_k": 3,
+          "at_cap": 19,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 246,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 8,
+            "2": 8,
+            "3": 25,
+            "4": 13,
+            "5": 19
+          },
+          "stop_reasons": {
+            "no_acceptable_progress": 18,
+            "feasible": 40,
+            "rounds_exhausted": 15
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s6",
+          "n_peptides": 73,
+          "sum_k": 277,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.7945205479452055,
+          "median_k": 4,
+          "at_cap": 30,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 277,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 3,
+            "2": 8,
+            "3": 20,
+            "4": 12,
+            "5": 30
+          },
+          "stop_reasons": {
+            "rounds_exhausted": 27,
+            "feasible": 24,
+            "no_acceptable_progress": 22
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s7",
+          "n_peptides": 73,
+          "sum_k": 249,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.410958904109589,
+          "median_k": 3,
+          "at_cap": 22,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 249,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 8,
+            "2": 6,
+            "3": 29,
+            "4": 8,
+            "5": 22
+          },
+          "stop_reasons": {
+            "feasible": 38,
+            "no_acceptable_progress": 19,
+            "rounds_exhausted": 16
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s8",
+          "n_peptides": 73,
+          "sum_k": 252,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.452054794520548,
+          "median_k": 3,
+          "at_cap": 25,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 252,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 9,
+            "2": 7,
+            "3": 24,
+            "4": 8,
+            "5": 25
+          },
+          "stop_reasons": {
+            "feasible": 34,
+            "no_acceptable_progress": 16,
+            "rounds_exhausted": 23
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc060_v1_73_s9",
+          "n_peptides": 73,
+          "sum_k": 241,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.3013698630136985,
+          "median_k": 3,
+          "at_cap": 25,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 241,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 12,
+            "2": 11,
+            "3": 18,
+            "4": 7,
+            "5": 25
+          },
+          "stop_reasons": {
+            "feasible": 38,
+            "no_acceptable_progress": 15,
+            "rounds_exhausted": 20
+          },
+          "llm_calls": 0
+        }
+      ],
+      "sum_k_per_run": [
+        261,
+        240,
+        238,
+        250,
+        256,
+        246,
+        277,
+        249,
+        252,
+        241
+      ],
+      "sum_k_total": 2510,
+      "sum_k_mean_per_run": 251.0,
+      "sum_k_sd_per_run": 11.652372195299023,
+      "max_k_over_all_runs": 5,
+      "peptides_over_cap": [],
+      "revisited_evaluations_total": 0,
+      "evaluate_rows_total": 2510,
+      "k_histogram_pooled": {
+        "1": 80,
+        "2": 93,
+        "3": 221,
+        "4": 99,
+        "5": 237
+      },
+      "k_mean_pooled": 3.4383561643835616,
+      "at_cap_pooled": 237,
+      "at_cap_fraction": 0.32465753424657534,
+      "llm_calls_total": 0,
+      "stop_reasons_pooled": {
+        "rounds_exhausted": 196,
+        "feasible": 368,
+        "no_acceptable_progress": 166
+      }
+    },
+    "nf050": {
+      "runs": [
+        "rc_v1_73_s0",
+        "rc_v1_73_s1",
+        "rc_v1_73_s2",
+        "rc_v1_73_s3",
+        "rc_v1_73_s4",
+        "rc_v1_73_s5",
+        "rc_v1_73_s6",
+        "rc_v1_73_s7",
+        "rc_v1_73_s8",
+        "rc_v1_73_s9"
+      ],
+      "n_runs": 10,
+      "per_run": [
+        {
+          "run": "rc_v1_73_s0",
+          "n_peptides": 73,
+          "sum_k": 218,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.9863013698630136,
+          "median_k": 3,
+          "at_cap": 16,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 218,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 11,
+            "2": 16,
+            "3": 25,
+            "4": 5,
+            "5": 16
+          },
+          "stop_reasons": {
+            "rounds_exhausted": 12,
+            "feasible": 45,
+            "no_acceptable_progress": 16
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s1",
+          "n_peptides": 73,
+          "sum_k": 210,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.8767123287671232,
+          "median_k": 3,
+          "at_cap": 13,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 210,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 18,
+            "2": 8,
+            "3": 25,
+            "4": 9,
+            "5": 13
+          },
+          "stop_reasons": {
+            "feasible": 45,
+            "no_acceptable_progress": 20,
+            "rounds_exhausted": 8
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s2",
+          "n_peptides": 73,
+          "sum_k": 196,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.684931506849315,
+          "median_k": 2,
+          "at_cap": 14,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 196,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 19,
+            "2": 18,
+            "3": 17,
+            "4": 5,
+            "5": 14
+          },
+          "stop_reasons": {
+            "feasible": 52,
+            "rounds_exhausted": 11,
+            "no_acceptable_progress": 10
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s3",
+          "n_peptides": 73,
+          "sum_k": 196,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.684931506849315,
+          "median_k": 2,
+          "at_cap": 13,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 196,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 20,
+            "2": 18,
+            "3": 13,
+            "4": 9,
+            "5": 13
+          },
+          "stop_reasons": {
+            "feasible": 56,
+            "no_acceptable_progress": 9,
+            "rounds_exhausted": 8
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s4",
+          "n_peptides": 73,
+          "sum_k": 207,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.835616438356164,
+          "median_k": 3,
+          "at_cap": 10,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 207,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 11,
+            "2": 19,
+            "3": 24,
+            "4": 9,
+            "5": 10
+          },
+          "stop_reasons": {
+            "no_acceptable_progress": 11,
+            "feasible": 55,
+            "rounds_exhausted": 7
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s5",
+          "n_peptides": 73,
+          "sum_k": 214,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.9315068493150687,
+          "median_k": 3,
+          "at_cap": 13,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 214,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 14,
+            "2": 14,
+            "3": 21,
+            "4": 11,
+            "5": 13
+          },
+          "stop_reasons": {
+            "no_acceptable_progress": 16,
+            "feasible": 48,
+            "rounds_exhausted": 9
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s6",
+          "n_peptides": 73,
+          "sum_k": 223,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 3.0547945205479454,
+          "median_k": 3,
+          "at_cap": 15,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 223,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 12,
+            "2": 12,
+            "3": 24,
+            "4": 10,
+            "5": 15
+          },
+          "stop_reasons": {
+            "feasible": 47,
+            "rounds_exhausted": 9,
+            "no_acceptable_progress": 17
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s7",
+          "n_peptides": 73,
+          "sum_k": 207,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.835616438356164,
+          "median_k": 3,
+          "at_cap": 14,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 207,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 16,
+            "2": 14,
+            "3": 23,
+            "4": 6,
+            "5": 14
+          },
+          "stop_reasons": {
+            "feasible": 50,
+            "no_acceptable_progress": 14,
+            "rounds_exhausted": 9
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s8",
+          "n_peptides": 73,
+          "sum_k": 208,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.8493150684931505,
+          "median_k": 3,
+          "at_cap": 14,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 208,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 17,
+            "2": 11,
+            "3": 25,
+            "4": 6,
+            "5": 14
+          },
+          "stop_reasons": {
+            "feasible": 51,
+            "no_acceptable_progress": 13,
+            "rounds_exhausted": 9
+          },
+          "llm_calls": 0
+        },
+        {
+          "run": "rc_v1_73_s9",
+          "n_peptides": 73,
+          "sum_k": 194,
+          "max_k": 5,
+          "min_k": 1,
+          "mean_k": 2.6575342465753424,
+          "median_k": 3,
+          "at_cap": 10,
+          "over_cap": [],
+          "evaluate_rows_excl_start": 194,
+          "revisited_evaluations": 0,
+          "k_histogram": {
+            "1": 18,
+            "2": 17,
+            "3": 20,
+            "4": 8,
+            "5": 10
+          },
+          "stop_reasons": {
+            "feasible": 50,
+            "no_acceptable_progress": 14,
+            "rounds_exhausted": 9
+          },
+          "llm_calls": 0
+        }
+      ],
+      "sum_k_per_run": [
+        218,
+        210,
+        196,
+        196,
+        207,
+        214,
+        223,
+        207,
+        208,
+        194
+      ],
+      "sum_k_total": 2073,
+      "sum_k_mean_per_run": 207.3,
+      "sum_k_sd_per_run": 9.695932709704163,
+      "max_k_over_all_runs": 5,
+      "peptides_over_cap": [],
+      "revisited_evaluations_total": 0,
+      "evaluate_rows_total": 2073,
+      "k_histogram_pooled": {
+        "1": 156,
+        "2": 147,
+        "3": 217,
+        "4": 78,
+        "5": 132
+      },
+      "k_mean_pooled": 2.83972602739726,
+      "at_cap_pooled": 132,
+      "at_cap_fraction": 0.18082191780821918,
+      "llm_calls_total": 0,
+      "stop_reasons_pooled": {
+        "rounds_exhausted": 91,
+        "feasible": 499,
+        "no_acceptable_progress": 140
+      }
+    }
+  },
+  "cap_respected": true
+}

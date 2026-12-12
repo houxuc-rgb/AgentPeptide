@@ -1,0 +1,8 @@
+{
+  "initial_neighbour_evaluations_checked": 30468,
+  "max_abs_score_difference": 2.980232238769531e-07,
+  "feasibility_or_acceptance_disagreements": 0,
+  "scope": "initial-neighbour trials; moved-parent trials have no committed enumeration",
+  "llm_calls": 0,
+  "predictor_calls": 0
+}

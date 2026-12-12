@@ -1,0 +1,186 @@
+{
+  "terminology": "independence check / proxy-robustness analysis; NOT an external validation metric (AUDIT 60.1)",
+  "per_sequence_check_done": false,
+  "per_sequence_check_note": "training sets not obtainable: absent from this repository and not shipped with the released checkpoints; ranges taken from the papers, no estimate substituted",
+  "length_by_group": {
+    "starts": {
+      "n": 73,
+      "min": 4,
+      "max": 11,
+      "mean": 6.260273972602739,
+      "median": 5
+    },
+    "terminal:claude-sonnet-5-5": {
+      "n": 219,
+      "min": 4,
+      "max": 11,
+      "mean": 6.260273972602739,
+      "median": 5
+    },
+    "terminal:gpt-6-luna": {
+      "n": 219,
+      "min": 4,
+      "max": 11,
+      "mean": 6.260273972602739,
+      "median": 5
+    },
+    "terminal:random": {
+      "n": 730,
+      "min": 4,
+      "max": 11,
+      "mean": 6.260273972602739,
+      "median": 5.0
+    },
+    "enumeration_all": {
+      "n": 19236,
+      "min": 3,
+      "max": 12,
+      "mean": 7.203368683718029,
+      "median": 7.0
+    },
+    "enumeration_feasible": {
+      "n": 4737,
+      "min": 4,
+      "max": 12,
+      "mean": 6.5657589191471395,
+      "median": 6
+    }
+  },
+  "pooled_length_histogram": {
+    "3": 4,
+    "4": 272,
+    "5": 4602,
+    "6": 5306,
+    "7": 1941,
+    "8": 2962,
+    "9": 2848,
+    "10": 1177,
+    "11": 678,
+    "12": 687
+  },
+  "tasks": {
+    "sol": {
+      "corpus": "PROSO II",
+      "note": "length range reported as 18-198 residues; being verified against the primary source separately (not re-derived here)",
+      "training_min": 18,
+      "per_group": {
+        "starts": {
+          "n": 73,
+          "below": 73,
+          "fraction": 1.0
+        },
+        "terminal:claude-sonnet-5-5": {
+          "n": 219,
+          "below": 219,
+          "fraction": 1.0
+        },
+        "terminal:gpt-6-luna": {
+          "n": 219,
+          "below": 219,
+          "fraction": 1.0
+        },
+        "terminal:random": {
+          "n": 730,
+          "below": 730,
+          "fraction": 1.0
+        },
+        "enumeration_all": {
+          "n": 19236,
+          "below": 19236,
+          "fraction": 1.0
+        },
+        "enumeration_feasible": {
+          "n": 4737,
+          "below": 4737,
+          "fraction": 1.0
+        }
+      },
+      "fraction_below_pooled": 1.0,
+      "n_below_pooled": 20477,
+      "n_pooled": 20477,
+      "status": "computed from a supplied training minimum"
+    },
+    "nf": {
+      "corpus": "nonfouling training set",
+      "note": "the '2-20 residues' figure is the model card's RECOMMENDED-USE range, not the training range; the packaged training data has minimum length 5 (positives 5-11)",
+      "training_min": 5,
+      "per_group": {
+        "starts": {
+          "n": 73,
+          "below": 1,
+          "fraction": 0.0136986301369863
+        },
+        "terminal:claude-sonnet-5-5": {
+          "n": 219,
+          "below": 3,
+          "fraction": 0.0136986301369863
+        },
+        "terminal:gpt-6-luna": {
+          "n": 219,
+          "below": 3,
+          "fraction": 0.0136986301369863
+        },
+        "terminal:random": {
+          "n": 730,
+          "below": 10,
+          "fraction": 0.0136986301369863
+        },
+        "enumeration_all": {
+          "n": 19236,
+          "below": 259,
+          "fraction": 0.013464337700145561
+        },
+        "enumeration_feasible": {
+          "n": 4737,
+          "below": 45,
+          "fraction": 0.009499683343888538
+        }
+      },
+      "fraction_below_pooled": 0.013478536895052986,
+      "n_below_pooled": 276,
+      "n_pooled": 20477,
+      "status": "computed from a supplied training minimum"
+    },
+    "hem": {
+      "corpus": "DBAASPv3",
+      "note": "9,316 sequences, 19.6% hemolytic. The earlier description 'typical lengths well above those scored here' is CONTRADICTED by the packaged data: minimum length 1, median 17, and 23.7% of it at or below length 12, so it covers this length regime best of the three",
+      "training_min": 1,
+      "per_group": {
+        "starts": {
+          "n": 73,
+          "below": 0,
+          "fraction": 0.0
+        },
+        "terminal:claude-sonnet-5-5": {
+          "n": 219,
+          "below": 0,
+          "fraction": 0.0
+        },
+        "terminal:gpt-6-luna": {
+          "n": 219,
+          "below": 0,
+          "fraction": 0.0
+        },
+        "terminal:random": {
+          "n": 730,
+          "below": 0,
+          "fraction": 0.0
+        },
+        "enumeration_all": {
+          "n": 19236,
+          "below": 0,
+          "fraction": 0.0
+        },
+        "enumeration_feasible": {
+          "n": 4737,
+          "below": 0,
+          "fraction": 0.0
+        }
+      },
+      "fraction_below_pooled": 0.0,
+      "n_below_pooled": 0,
+      "n_pooled": 20477,
+      "status": "computed from a supplied training minimum"
+    }
+  }
+}

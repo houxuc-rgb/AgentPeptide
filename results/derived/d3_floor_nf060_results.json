@@ -1,0 +1,79 @@
+{
+  "t_nf": 0.6,
+  "k": 5,
+  "runs": [
+    "rc060_v1_73_s0",
+    "rc060_v1_73_s1",
+    "rc060_v1_73_s2",
+    "rc060_v1_73_s3",
+    "rc060_v1_73_s4",
+    "rc060_v1_73_s5",
+    "rc060_v1_73_s6",
+    "rc060_v1_73_s7",
+    "rc060_v1_73_s8",
+    "rc060_v1_73_s9"
+  ],
+  "observed_per_seed": [
+    34,
+    38,
+    41,
+    43,
+    38,
+    40,
+    24,
+    38,
+    34,
+    38
+  ],
+  "observed_mean": 36.8,
+  "observed_median": 38.0,
+  "observed_sd": 5.28730134903956,
+  "closed_forms": {
+    "n_starts": 73,
+    "k": 5,
+    "sub_pooled_rate": 0.1066451687204883,
+    "sub_per_start_mean": 0.11979791217354303,
+    "per_start_closed_form": 29.419527368398544,
+    "pooled_p_closed_form": 31.46226491291841,
+    "ceiling_d1_sub": 61,
+    "N_sub_empty": 12,
+    "N_both_empty": 8,
+    "sub_feasible": 926
+  },
+  "delta_vs_per_start": 7.380472631601453,
+  "delta_vs_pooled_p": 5.337735087081587,
+  "feasible_endpoints_by_hamming_distance": {
+    "1": 183,
+    "2": 143,
+    "3": 35,
+    "4": 7
+  },
+  "distance_ge_2_share": 0.5027173913043478,
+  "distance1_empty_starts": [
+    "hem_17",
+    "hem_22",
+    "hem_36",
+    "hem_38",
+    "hem_39",
+    "hem_43",
+    "hem_52",
+    "hem_57",
+    "hem_62",
+    "nf_22",
+    "nf_34",
+    "nf_64"
+  ],
+  "distance1_empty_starts_reaching_feasible": {
+    "hem_17": 3,
+    "hem_22": 4,
+    "hem_36": 4,
+    "hem_38": 3,
+    "hem_39": 6,
+    "hem_52": 5,
+    "hem_57": 1,
+    "hem_62": 1,
+    "nf_22": 1,
+    "nf_34": 2,
+    "nf_64": 3
+  }
+}

@@ -1,0 +1,35 @@
+==============================================================================
+D3  RANDOM-PROPOSAL FLOOR AT t_nf = 0.60
+==============================================================================
+runs: rc060_v1_73_s0..9   seeds: 10   cap k = 5
+
+observed feasible per seed: [34, 38, 41, 43, 38, 40, 24, 38, 34, 38]
+  mean 36.80   median 38.0   min 24   max 43   sd 5.29
+
+predicted (per-start closed form)  29.4195
+predicted (pooled-p closed form)   31.4623
+
+observed - predicted (per-start) = +7.38 starts  (+25.1% of predicted)
+observed - predicted (pooled-p ) = +5.34 starts  (+17.0% of predicted)
+
+context: ceiling_d1_sub 61 of 73, N_sub_empty 12, N_both_empty 8, sub_feasible 926, poolSUB 0.106645, meanSUB 0.119798
+
+feasible endpoints by hamming distance from their start (all seeds):
+   distance 1 :   183   49.7%
+   distance 2 :   143   38.9%
+   distance 3 :    35   9.5%
+   distance 4 :     7   1.9%
+   distance >= 2 : 185 of 368 = 50.3% of all feasible endpoints
+
+Both closed forms model k draws from the START's distance-1 neighbourhood.
+Any endpoint at distance >= 2 is outside what they model.
+
+starts with NO feasible distance-1 substitution at t_nf=0.60: 12
+  feasible endpoints from those starts: 33, by distance: {2: 22, 3: 9, 4: 2}
+  distinct such starts reached feasibility anyway: 11 of 12
+  -> ['hem_17', 'hem_22', 'hem_36', 'hem_38', 'hem_39', 'hem_52', 'hem_57', 'hem_62', 'nf_22', 'nf_34', 'nf_64']
+
+A start in that set CANNOT be solved by any distance-1 substitution, so every
+one of these is proof the arm left the neighbourhood the closed form models.
+
+wrote results/derived/d3_floor_nf060_results.json

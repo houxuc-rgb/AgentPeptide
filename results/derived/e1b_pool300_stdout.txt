@@ -1,0 +1,200 @@
+==============================================================================
+#1b: ES ON THE FULL 300-PEPTIDE POOL, v1.0 RELEASE
+==============================================================================
+A recomputation under v1.0, NOT a reproduction of the submitted pooled analysis:
+that analysis ran on the self-trained checkpoints and is retired, so differences
+are expected.  The submitted per-sequence scores are used for the E6 audit only.
+Every rate below concerns SINGLE-SHOT EXHAUSTIVE distance-1 search; a
+parent-moving loop is not bounded by it (Phase 4).
+
+run dir: experiments\runs\e1b_pool300_es_v1__20261128T204333Z
+
+==============================================================================
+GATES
+==============================================================================
+[PASS] boundary is the pre-registered 0.50 on all three properties
+        {'sol': 0.5, 'nf': 0.5, 'hem': 0.5}
+[PASS] thresholds taken from scoring.py under AGENTP_HARNESS_CONFIG
+        experiments/config/harness_released.toml
+[PASS] harness_released.toml unchanged (1c31621c...54ac)
+        1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac
+[PASS] run used the v1.0 released weights, not the v2.0 set
+        {'solubility': 'released-sol:f46c83954fdcdf45', 'nonfouling': 'released-nf:e0c4bcd6d754a11d', 'hemolysis': 'released-hemo:07121944381aa40f'}
+[PASS] llm_calls == 0
+        0
+[PASS] predictor == released, hemolysis_scale == prob
+        ('released', 'prob')
+[PASS] pool files match data/benchmark_V1/SHA256SUMS
+        {'sampled_sol.json': '45812f74a43cf22fa60826d41b725a495b43652eb00cd132f9087fb7f15cb005', 'sampled_nf.json': '9e6a458c2a307b1d6d12a3b9b8e18943bfc18a362bc3b8775ccf07bdaf91d7cf', 'sampled_hem.json': '8bdf6042173d709c60d6973c3f6b0ebc1af8905a166bb87bda85a2bb8537ee8a'}
+[PASS] the run recorded those same pool hashes
+        {'sampled_sol.json': '45812f74a43cf22fa60826d41b725a495b43652eb00cd132f9087fb7f15cb005', 'sampled_nf.json': '9e6a458c2a307b1d6d12a3b9b8e18943bfc18a362bc3b8775ccf07bdaf91d7cf', 'sampled_hem.json': '8bdf6042173d709c60d6973c3f6b0ebc1af8905a166bb87bda85a2bb8537ee8a'}
+[PASS] 300 sequences
+        300
+[PASS] 100 per source pool
+        {'sol': 100, 'nf': 100, 'hem': 100}
+[PASS] candidates == sum of 19*L over the 300 starts
+        {'rows': 34846, '19L_sum': 34846}
+[PASS] every neighbour differs from its start in exactly one position
+        all 34846 rows
+[PASS] scoring.is_feasible reproduces the stored feasible flag on every candidate
+        0/34846 rows disagree
+[PASS] m recomputes exactly and (m >= 0) == feasible on every candidate
+        0/34846 rows disagree
+[PASS] starts_v1_73.json unchanged (a96fb02e...4039)
+        a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039
+[PASS] the baseline-infeasible members of the pool ARE the 73 selected starts
+        {'n_selected': 73, 'n_infeasible': 73, 'symmetric_difference': 0}
+[PASS] training-length bounds supplied as parameters, not literals
+        {'min': {'sol': 19, 'nf': 5, 'hem': 1}, 'max': {'sol': 198, 'nf': 198, 'hem': 190}, 'source': "measured from the training corpora packaged with peptide-dashboard, which C3 states are the same datasets the in-loop predictor trained on (AUDIT 62.3); the document's own values are reported beside them"}
+
+17/17 checks pass.
+
+==============================================================================
+E1  BASELINE FEASIBILITY OF THE 300
+==============================================================================
+rule: sol >= 0.50 AND nf >= 0.50 AND hem <= 0.50
+solubility and nonfouling are higher-is-better, hemolysis is lower-is-better.
+
+infeasible at baseline: 73 of 300   (the submitted text says 2 of 300)
+feasible at baseline:   227 of 300
+
+which constraint fails, among the 73 infeasible:
+  nonfouling                   57
+  hemolysis                    6
+  solubility                   4
+  hemolysis+nonfouling         3
+  nonfouling+solubility        3
+any-mention count per property: {'nonfouling': 63, 'hemolysis': 9, 'solubility': 7}
+
+by source pool: {'sol': '8/100 infeasible', 'nf': '16/100 infeasible', 'hem': '49/100 infeasible'}
+
+==============================================================================
+E2  LENGTH DISTRIBUTION OF THE POOL, AND TRAINING-RANGE COVERAGE
+==============================================================================
+measured (the pool is generated sequence; lengths were not assumed):
+  histogram: {4: 6, 5: 169, 6: 18, 7: 56, 8: 18, 9: 16, 10: 10, 11: 7}
+  n=300  min=4  max=11  mean=6.113  median=5.0
+
+training-range source: measured from the training corpora packaged with peptide-dashboard, which C3 states are the same datasets the in-loop predictor trained on (AUDIT 62.3); the document's own values are reported beside them
+
+task   train_min  train_max      below_min      above_max
+---------------------------------------------------------
+sol           19        198      300 1.0000        0 0.0000
+nf             5        198        6 0.0200        0 0.0000
+hem            1        190        0 0.0000        0 0.0000
+  sol: at the document's training minimum 18 instead, below = 300 of 300
+  nf: at the document's training minimum 2 instead, below = 0 of 300
+  hem: the document records no citable training minimum; the measured value 1 is used and reported as measured
+
+The pool's lengths are 4 to 11, the enumerated space's are 3 to 12: the same
+regime.  So the pooled section and the matched-start section are not operating
+under different length mechanisms, and solubility is inactive in both for the
+same reason (every sequence is below its training minimum).
+
+==============================================================================
+E3 / E4  EXHAUSTIVE SINGLE-SUBSTITUTION SEARCH: BOTH CRITERIA
+==============================================================================
+selection: original included, strict '>', first maximum wins (the published ES
+procedure).  Two selectors are reported: argmax m (adopted) and argmax S (retired).
+
+group      n  start_ok    ES_m_ok    ES_S_ok any_feas_1sub ES_m_changed
+-----------------------------------------------------------------------
+all      300       227    297 0.9900    295 0.9833          297          300
+sol      100        92    100 1.0000    100 1.0000          100          100
+nf       100        84     99 0.9900     99 0.9900           99          100
+hem      100        51     98 0.9800     96 0.9600           98          100
+
+margin distribution (m), by group
+group  stage           min       q25    median       q75       max
+------------------------------------------------------------------
+all    start     -0.401310  0.005575  0.116602  0.223991  0.420149
+all    ES by m   -0.081223  0.252826  0.315583  0.366988  0.447555
+all    ES by S   -0.086302  0.236765  0.305079  0.360530  0.447555
+sol    start     -0.121340  0.055492  0.133853  0.227429  0.387161
+sol    ES by m    0.098335  0.260844  0.316314  0.364004  0.432764
+sol    ES by S    0.069460  0.245909  0.302611  0.361798  0.432764
+nf     start     -0.355766  0.045496  0.159592  0.260935  0.420149
+nf     ES by m   -0.004339  0.278388  0.324574  0.379321  0.447555
+nf     ES by S   -0.004339  0.265867  0.312861  0.365353  0.447555
+hem    start     -0.401310 -0.126253  0.011213  0.152907  0.419416
+hem    ES by m   -0.081223  0.221664  0.306456  0.360758  0.441490
+hem    ES by S   -0.086302  0.202831  0.295589  0.354884  0.438918
+
+the two selectors pick the same sequence for 137 of 300 starts
+
+==============================================================================
+E4  WHICH TERM ATTAINS THE MINIMUM (ties in their own bucket, never assigned)
+==============================================================================
+subset                      n         nf        hem        sol   ties
+---------------------------------------------------------------------
+candidates_all          34846   0.720743   0.228032   0.051225      0
+candidates_feasible     22432   0.633292   0.314640   0.052068      0
+starts_all                300   0.536667   0.420000   0.043333      0
+starts_feasible           227   0.444934   0.524229   0.030837      0
+es_m_all                  300   0.496667   0.433333   0.070000      0
+es_m_feasible             297   0.491582   0.437710   0.070707      0
+
+Enumerated-space reference (AUDIT 56.3), not assumed to hold here:
+  nf attains the minimum in 86-87% of all rows but only 72-73% of feasible rows,
+  where hem rises to 21-22%.  The measured pool values are above.
+
+==============================================================================
+E4  RETIRED COMPOSITE S AGAINST THE MARGIN, SAME ROWS
+==============================================================================
+group     S_start     S_ES_S    m_start     m_ES_m      mean_dS      mean_dm
+----------------------------------------------------------------------------
+all      2.331775   2.637338   0.103401   0.300152     0.305563     0.196751
+sol      2.369824   2.627978   0.153100   0.308763     0.258153     0.155663
+nf       2.447833   2.674281   0.148186   0.314279     0.226448     0.166093
+hem      2.177666   2.609754   0.008916   0.277413     0.432088     0.268497
+
+==============================================================================
+E5  PAIRING AND STATISTICS
+==============================================================================
+pairing unit: the peptide.  ES is exhaustive and deterministic, so there is one
+replicate per peptide and no seed axis to average over; a seed would be a
+replicate, never a unit.
+
+all (n=300)
+  McNemar start vs ES-by-margin feasibility: n01=70 n10=0 p=1.694e-21
+  McNemar ES-by-S vs ES-by-margin:           n01=2 n10=0 p=0.5
+  Wilcoxon margin start -> ES-by-margin:     W=0.0 p=6.084e-51
+
+sol (n=100)
+  McNemar start vs ES-by-margin feasibility: n01=8 n10=0 p=7.812e-03
+  McNemar ES-by-S vs ES-by-margin:           n01=0 n10=0 p=1
+  Wilcoxon margin start -> ES-by-margin:     W=0.0 p=3.897e-18
+
+nf (n=100)
+  McNemar start vs ES-by-margin feasibility: n01=15 n10=0 p=6.104e-05
+  McNemar ES-by-S vs ES-by-margin:           n01=0 n10=0 p=1
+  Wilcoxon margin start -> ES-by-margin:     W=0.0 p=3.897e-18
+
+hem (n=100)
+  McNemar start vs ES-by-margin feasibility: n01=47 n10=0 p=1.421e-14
+  McNemar ES-by-S vs ES-by-margin:           n01=2 n10=0 p=0.5
+  Wilcoxon margin start -> ES-by-margin:     W=0.0 p=3.897e-18
+
+==============================================================================
+E6  PREDICTOR-CHANGE AUDIT: COUNTS ONLY
+==============================================================================
+The submitted scores came from the self-trained checkpoints on a different
+hemolysis scale (calibrated).  Nothing below is adjusted on the strength of these
+counts, and the submitted numbers are not presented as results.
+
+submitted rule on submitted scores:   298 feasible, 2 infeasible
+pre-registered rule on v1.0 scores:   227 feasible, 73 infeasible
+
+same nominal 0.5/0.5/0.5 rule on both score sets (scales differ; counts only):
+  submitted scores feasible 298, v1.0 feasible 227
+  verdict changed for 71 of 300  (71 feasible->infeasible, 0 infeasible->feasible)
+
+property      stored_pass    v1_pass     status_changed   mean_shift
+--------------------------------------------------------------------
+solubility            300        293                  7    +0.177154
+nonfouling            300        237                 63    +0.025356
+hemolysis             298        291                 11    -0.152708
+
+wrote results/derived/e1b_pool300_per_start.csv
+wrote results/derived/e1b_pool300_candidates.csv
+wrote results/derived/e1b_pool300_results.json

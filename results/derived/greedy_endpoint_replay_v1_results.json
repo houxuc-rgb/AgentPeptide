@@ -1,0 +1,100 @@
+{
+  "purpose": "offline trajectory replay; zero predictor and LLM calls",
+  "committed_inputs_sha256": {
+    "experiments/feedback_refine/analysis/cross_model_v1_73.json": "53d63cac60f3b194ec76042adc368354ae98bd2344c15df868286d21341d17d2",
+    "results/derived/d4_budget_random_results.json": "febc6fa8df61e9677bce64d85167f0513ac2a1c1cf624f04e6124e455c31f394"
+  },
+  "runs": {
+    "rc_v1_73_s0": {
+      "seed": 0,
+      "n_starts": 73,
+      "feasible": 45,
+      "evaluated_candidates": 218,
+      "trace_sha256": "4c827afde501edf7563acc72d6a35dc0f3cf6c9ad8cdb053c88f974f0828bcee",
+      "results_sha256": "86394d69dc58e7d3b0ed51fd99f80752248aeecbece4f5ea9d052d1c799c0565",
+      "manifest_sha256": "0b99f265b9fe17be5077526eaca84ce3c08e0c7697ea727c0240f604ab0854ae"
+    },
+    "rc_v1_73_s1": {
+      "seed": 1,
+      "n_starts": 73,
+      "feasible": 45,
+      "evaluated_candidates": 210,
+      "trace_sha256": "1b9bdcb63a61ec5f1c843fd0bc69849fdb379f8e261cdd23ef0b065e0366867f",
+      "results_sha256": "be18c146e4600529b3e4719248a810380f192434ba67511e8fe81bbc6647f1a2",
+      "manifest_sha256": "17c3110356d6a1786557272804c3c7019fecafe732bc160527f99dfbace3a84b"
+    },
+    "rc_v1_73_s2": {
+      "seed": 2,
+      "n_starts": 73,
+      "feasible": 52,
+      "evaluated_candidates": 196,
+      "trace_sha256": "57ce4fdce7033c52539fe5632151bdce0f29eccd364b465a52ebb6faaee87a2c",
+      "results_sha256": "9354e534485faa5b88b2a209044f1bd8c14f1617e48277703328eb91d0b6630e",
+      "manifest_sha256": "981ab9c1f244d9025e9278c08648793c5e7787287ab7adefb184f39297cdaf79"
+    },
+    "rc_v1_73_s3": {
+      "seed": 3,
+      "n_starts": 73,
+      "feasible": 56,
+      "evaluated_candidates": 196,
+      "trace_sha256": "9813ad58e71d0ec014f0fa42505228616f21b88072d11eaf92b0cf0d194a7432",
+      "results_sha256": "6a4d83b7ff57e3565ce5de3b8cf0c2126ea2626ed4114f6b7559893c5a549f47",
+      "manifest_sha256": "31f5ca072351a265960b9bb3b57adfa0343166985d4b080c4986dc502e99a924"
+    },
+    "rc_v1_73_s4": {
+      "seed": 4,
+      "n_starts": 73,
+      "feasible": 55,
+      "evaluated_candidates": 207,
+      "trace_sha256": "c95433c1d243d146d15bc5016c29e9bba72d21fe81bbfe47715b9c8f87bafe6f",
+      "results_sha256": "c7a8395404fac8d06db44565eb5245b97344fbf3815d9154f8a32be565592d7f",
+      "manifest_sha256": "9005bd8d117696dae684a7505b0712af3a4509db6fb6a17b0c17d1227e6ed152"
+    },
+    "rc_v1_73_s5": {
+      "seed": 5,
+      "n_starts": 73,
+      "feasible": 48,
+      "evaluated_candidates": 214,
+      "trace_sha256": "7dbe6f4deb87ed4e79ef284c3e421dcbbccb8bde5e495ade4ade6b54aa20d37b",
+      "results_sha256": "ac34176bec91e8de00aff2185db1845dd9351cd5538200416894d6685dc2c7dc",
+      "manifest_sha256": "1c3079a6babc72d6fac2bb2139a40c1afd1de30af477187f056b1dd113078587"
+    },
+    "rc_v1_73_s6": {
+      "seed": 6,
+      "n_starts": 73,
+      "feasible": 47,
+      "evaluated_candidates": 223,
+      "trace_sha256": "79dbdf3a91a18cd239398282e6c82bd42376ee49b142f46a10357f6f9bb02662",
+      "results_sha256": "bf850ff641792a3667a3f80f87d0d4ec1615243b10bfa4b4399ddceb550a0569",
+      "manifest_sha256": "55f0a8ddaf5931dc2eb4ce5e17b53925098a9dbcb252c19285f41b78f056965a"
+    },
+    "rc_v1_73_s7": {
+      "seed": 7,
+      "n_starts": 73,
+      "feasible": 50,
+      "evaluated_candidates": 207,
+      "trace_sha256": "e2bfc6b35f22f216703a445f3a2e637abc7d3e2cd3f3d9f348e203db88548bb6",
+      "results_sha256": "78813315cdff13c27e9dc991c2017b841fef40363d5e8d9cf1a1a193137b6999",
+      "manifest_sha256": "15f6c603d2177fe8f3f7e10bd5fb9ac8cb04bed147ee897b3b9f84f292f0e2b6"
+    },
+    "rc_v1_73_s8": {
+      "seed": 8,
+      "n_starts": 73,
+      "feasible": 51,
+      "evaluated_candidates": 208,
+      "trace_sha256": "accd9db98c5f63d18639ff3cd3578eb021391fbf6eebd8a72bb1c1047d7df2b1",
+      "results_sha256": "25376457debe0906e93f315b517cd36aa52e9893ec98738c610ea195c1721113",
+      "manifest_sha256": "cee6555e123bc6cf77bb49decbc0a2c32600e202045a1328bfae3c7ff73d36a1"
+    },
+    "rc_v1_73_s9": {
+      "seed": 9,
+      "n_starts": 73,
+      "feasible": 50,
+      "evaluated_candidates": 194,
+      "trace_sha256": "b1a5cef4fec19f8148568e5673b64105bb0602c5803e6ad5200ec5bef5304312",
+      "results_sha256": "7ea0e1b81f199fe6c76fa7eda40044008e606333c8d187d6a5ae16c2270fba81",
+      "manifest_sha256": "3f38ac92b39e978c33e0d0f8c02f3fd865afd0a8711672240e4a40580c2a7bef"
+    }
+  },
+  "verdict": "PASS: 730 exact trajectory replays"
+}

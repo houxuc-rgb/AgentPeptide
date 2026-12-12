@@ -1,0 +1,12 @@
+{
+  "description": "SHA-256 of committed figure PDFs and their plotting scripts",
+  "files": {
+    "experiments/analysis/figure_revision_core_v1.py": "ec97a0c6fb4eef21df086e5b8d3c7adaa1e262d50c09b5896ac15d7891c5e4c8",
+    "results/derived/figure_pool_partition.pdf": "3c9e2f7fd47a0b2da8088061e84a701912b0449f22df0f85a19badbf5b39937b",
+    "results/derived/figure_nonfouling_threshold.pdf": "fca011824572a48558e2842979a6b6df95cdd4fb5f42d6e5b10792e2661a03a0",
+    "results/derived/figure_edit_space_by_length.pdf": "439bd9335af2881c02938dda8ad3c74cb8cfbf33edd5a1833729cdcd26e6c134",
+    "experiments/analysis/figure_mechanism_v1.py": "3c5c9dcb6acbb5a16ecfaa25accd45a1232b86d3b89968a8a027093452c256c7",
+    "results/derived/figure_mechanism.pdf": "8795704b1636f71d47365f4a11df0044e4589cb2784394d4ed85402faa6efb03",
+    "results/derived/figure_mechanism_si_pooled.pdf": "89c8d9e56c85eece44bab42fa4d0678efb8711f04460d0a57e76a91c1f28b463"
+  }
+}

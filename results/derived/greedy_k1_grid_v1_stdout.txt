@@ -1,0 +1,6 @@
+k=1 r=1: x=1.000000 y=15.600 sd=3.373; forwards=4371 cache_hits=9 llm=0
+k=1 r=2: x=1.786301 y=30.300 sd=4.785; forwards=6090 cache_hits=12 llm=0
+k=1 r=3: x=2.371233 y=41.200 sd=4.780; forwards=7365 cache_hits=18 llm=0
+k=1 r=4: x=2.658904 y=45.800 sd=4.341; forwards=7995 cache_hits=18 llm=0
+k=1 r=5: x=2.839726 y=49.900 sd=3.784; forwards=8391 cache_hits=18 llm=0
+PASS: all 50 runs match original trajectory prefixes; no LLM calls

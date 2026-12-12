@@ -1,0 +1,882 @@
+{
+  "run_dir": "experiments\\runs\\e1b_pool300_es_v1__20261128T204333Z",
+  "gate_checks": [
+    {
+      "check": "boundary is the pre-registered 0.50 on all three properties",
+      "pass": true,
+      "detail": {
+        "sol": 0.5,
+        "nf": 0.5,
+        "hem": 0.5
+      }
+    },
+    {
+      "check": "thresholds taken from scoring.py under AGENTP_HARNESS_CONFIG",
+      "pass": true,
+      "detail": "experiments/config/harness_released.toml"
+    },
+    {
+      "check": "harness_released.toml unchanged (1c31621c...54ac)",
+      "pass": true,
+      "detail": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac"
+    },
+    {
+      "check": "run used the v1.0 released weights, not the v2.0 set",
+      "pass": true,
+      "detail": {
+        "solubility": "released-sol:f46c83954fdcdf45",
+        "nonfouling": "released-nf:e0c4bcd6d754a11d",
+        "hemolysis": "released-hemo:07121944381aa40f"
+      }
+    },
+    {
+      "check": "llm_calls == 0",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "predictor == released, hemolysis_scale == prob",
+      "pass": true,
+      "detail": [
+        "released",
+        "prob"
+      ]
+    },
+    {
+      "check": "pool files match data/benchmark_V1/SHA256SUMS",
+      "pass": true,
+      "detail": {
+        "sampled_sol.json": "45812f74a43cf22fa60826d41b725a495b43652eb00cd132f9087fb7f15cb005",
+        "sampled_nf.json": "9e6a458c2a307b1d6d12a3b9b8e18943bfc18a362bc3b8775ccf07bdaf91d7cf",
+        "sampled_hem.json": "8bdf6042173d709c60d6973c3f6b0ebc1af8905a166bb87bda85a2bb8537ee8a"
+      }
+    },
+    {
+      "check": "the run recorded those same pool hashes",
+      "pass": true,
+      "detail": {
+        "sampled_sol.json": "45812f74a43cf22fa60826d41b725a495b43652eb00cd132f9087fb7f15cb005",
+        "sampled_nf.json": "9e6a458c2a307b1d6d12a3b9b8e18943bfc18a362bc3b8775ccf07bdaf91d7cf",
+        "sampled_hem.json": "8bdf6042173d709c60d6973c3f6b0ebc1af8905a166bb87bda85a2bb8537ee8a"
+      }
+    },
+    {
+      "check": "300 sequences",
+      "pass": true,
+      "detail": 300
+    },
+    {
+      "check": "100 per source pool",
+      "pass": true,
+      "detail": {
+        "sol": 100,
+        "nf": 100,
+        "hem": 100
+      }
+    },
+    {
+      "check": "candidates == sum of 19*L over the 300 starts",
+      "pass": true,
+      "detail": {
+        "rows": 34846,
+        "19L_sum": 34846
+      }
+    },
+    {
+      "check": "every neighbour differs from its start in exactly one position",
+      "pass": true,
+      "detail": "all 34846 rows"
+    },
+    {
+      "check": "scoring.is_feasible reproduces the stored feasible flag on every candidate",
+      "pass": true,
+      "detail": "0/34846 rows disagree"
+    },
+    {
+      "check": "m recomputes exactly and (m >= 0) == feasible on every candidate",
+      "pass": true,
+      "detail": "0/34846 rows disagree"
+    },
+    {
+      "check": "starts_v1_73.json unchanged (a96fb02e...4039)",
+      "pass": true,
+      "detail": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039"
+    },
+    {
+      "check": "the baseline-infeasible members of the pool ARE the 73 selected starts",
+      "pass": true,
+      "detail": {
+        "n_selected": 73,
+        "n_infeasible": 73,
+        "symmetric_difference": 0
+      }
+    },
+    {
+      "check": "training-length bounds supplied as parameters, not literals",
+      "pass": true,
+      "detail": {
+        "min": {
+          "sol": 19,
+          "nf": 5,
+          "hem": 1
+        },
+        "max": {
+          "sol": 198,
+          "nf": 198,
+          "hem": 190
+        },
+        "source": "measured from the training corpora packaged with peptide-dashboard, which C3 states are the same datasets the in-loop predictor trained on (AUDIT 62.3); the document's own values are reported beside them"
+      }
+    }
+  ],
+  "thresholds": {
+    "t_sol": 0.5,
+    "t_nf": 0.5,
+    "t_hem": 0.5
+  },
+  "harness_config": "experiments/config/harness_released.toml",
+  "model_versions": {
+    "solubility": "released-sol:f46c83954fdcdf45",
+    "nonfouling": "released-nf:e0c4bcd6d754a11d",
+    "hemolysis": "released-hemo:07121944381aa40f"
+  },
+  "recomputation_not_reproduction": true,
+  "E1_baseline": {
+    "n": 300,
+    "feasible": 227,
+    "infeasible": 73,
+    "infeasible_by_failing_set": {
+      "nonfouling": 57,
+      "hemolysis": 6,
+      "hemolysis+nonfouling": 3,
+      "nonfouling+solubility": 3,
+      "solubility": 4
+    },
+    "infeasible_by_property_any": {
+      "nonfouling": 63,
+      "hemolysis": 9,
+      "solubility": 7
+    },
+    "per_pool": {
+      "sol": {
+        "n": 100,
+        "infeasible": 8
+      },
+      "nf": {
+        "n": 100,
+        "infeasible": 16
+      },
+      "hem": {
+        "n": 100,
+        "infeasible": 49
+      }
+    },
+    "document_value": 2
+  },
+  "E2_lengths": {
+    "length_histogram": {
+      "4": 6,
+      "5": 169,
+      "6": 18,
+      "7": 56,
+      "8": 18,
+      "9": 16,
+      "10": 10,
+      "11": 7
+    },
+    "length_summary": {
+      "n": 300,
+      "min": 4,
+      "q25": 5.0,
+      "median": 5.0,
+      "q75": 7.0,
+      "max": 11,
+      "mean": 6.113333333333333,
+      "sd": 1.631777522160517,
+      "iqr": 2.0
+    },
+    "training_source": "measured from the training corpora packaged with peptide-dashboard, which C3 states are the same datasets the in-loop predictor trained on (AUDIT 62.3); the document's own values are reported beside them",
+    "tasks": {
+      "sol": {
+        "train_min": 19,
+        "train_max": 198,
+        "below_min": 300,
+        "below_min_fraction": 1.0,
+        "above_max": 0,
+        "document_train_min": 18,
+        "below_min_at_document_value": 300
+      },
+      "nf": {
+        "train_min": 5,
+        "train_max": 198,
+        "below_min": 6,
+        "below_min_fraction": 0.02,
+        "above_max": 0,
+        "document_train_min": 2,
+        "below_min_at_document_value": 0
+      },
+      "hem": {
+        "train_min": 1,
+        "train_max": 190,
+        "below_min": 0,
+        "below_min_fraction": 0.0,
+        "above_max": 0,
+        "document_train_min": null
+      }
+    }
+  },
+  "E3_E4_by_pool": {
+    "all": {
+      "n": 300,
+      "start_feasible": 227,
+      "es_m_feasible": 297,
+      "es_S_feasible": 295,
+      "es_m_feasible_rate": 0.99,
+      "es_S_feasible_rate": 0.9833333333333333,
+      "exhaustive_any_feasible": 297,
+      "exhaustive_any_feasible_rate": 0.99,
+      "es_m_changed": 300,
+      "selectors_agree": 137,
+      "margin_start": {
+        "n": 300,
+        "min": -0.4013097882270813,
+        "q25": 0.005575075745582581,
+        "median": 0.11660225689411163,
+        "q75": 0.22399087250232697,
+        "max": 0.42014914751052856,
+        "mean": 0.10340057817598183,
+        "sd": 0.17306969579229267,
+        "iqr": 0.21841579675674438
+      },
+      "margin_es_m": {
+        "n": 300,
+        "min": -0.08122268319129944,
+        "q25": 0.252826202660799,
+        "median": 0.31558336317539215,
+        "q75": 0.3669883981347084,
+        "max": 0.4475551247596741,
+        "mean": 0.30015175708880026,
+        "sd": 0.09574020312478225,
+        "iqr": 0.11416219547390938
+      },
+      "margin_es_S": {
+        "n": 300,
+        "min": -0.08630213141441345,
+        "q25": 0.23676501214504242,
+        "median": 0.3050788342952728,
+        "q75": 0.36053013801574707,
+        "max": 0.4475551247596741,
+        "mean": 0.2875053094451626,
+        "sd": 0.10318644680331648,
+        "iqr": 0.12376512587070465
+      },
+      "delta_margin_es_m": {
+        "n": 300,
+        "min": 0.01829933375120163,
+        "q25": 0.12238110601902008,
+        "median": 0.1840350180864334,
+        "q75": 0.24402490258216858,
+        "max": 0.6325612366199493,
+        "mean": 0.19675117891281843,
+        "sd": 0.10730689863469539,
+        "iqr": 0.1216437965631485
+      },
+      "S_start": {
+        "n": 300,
+        "min": 1.30455681681633,
+        "q25": 2.169881384819746,
+        "median": 2.361040696501732,
+        "q75": 2.5297756008803844,
+        "max": 2.827466458082199,
+        "mean": 2.3317745294142513,
+        "sd": 0.27714123185574596,
+        "iqr": 0.3598942160606384
+      },
+      "S_es_m": {
+        "n": 300,
+        "min": 1.9459762275218964,
+        "q25": 2.529745440930128,
+        "median": 2.64124758541584,
+        "q75": 2.719593232497573,
+        "max": 2.8642728589475155,
+        "mean": 2.614200020021138,
+        "sd": 0.15084789436437596,
+        "iqr": 0.1898477915674448
+      },
+      "S_es_S": {
+        "n": 300,
+        "min": 2.1249225437641144,
+        "q25": 2.5550123527646065,
+        "median": 2.653677560389042,
+        "q75": 2.7285804133862257,
+        "max": 2.8872366920113564,
+        "mean": 2.6373376781710736,
+        "sd": 0.13355090889759147,
+        "iqr": 0.17356806062161922
+      },
+      "delta_S_es_S": {
+        "n": 300,
+        "min": 0.03710854984819889,
+        "q25": 0.18213468417525291,
+        "median": 0.26719278655946255,
+        "q75": 0.3977417142596096,
+        "max": 0.946279376745224,
+        "mean": 0.30556314875682195,
+        "sd": 0.17516049736167671,
+        "iqr": 0.21560703008435667
+      },
+      "neighbourhood_feasible_fraction": {
+        "n": 300,
+        "min": 0.0,
+        "q25": 0.42105263157894735,
+        "median": 0.6917293233082706,
+        "q75": 0.9271929824561403,
+        "max": 1.0,
+        "mean": 0.6435920419736209,
+        "sd": 0.2975670367921848,
+        "iqr": 0.506140350877193
+      }
+    },
+    "sol": {
+      "n": 100,
+      "start_feasible": 92,
+      "es_m_feasible": 100,
+      "es_S_feasible": 100,
+      "es_m_feasible_rate": 1.0,
+      "es_S_feasible_rate": 1.0,
+      "exhaustive_any_feasible": 100,
+      "exhaustive_any_feasible_rate": 1.0,
+      "es_m_changed": 100,
+      "selectors_agree": 41,
+      "margin_start": {
+        "n": 100,
+        "min": -0.12133973836898804,
+        "q25": 0.05549235641956329,
+        "median": 0.1338527351617813,
+        "q75": 0.22742920368909836,
+        "max": 0.38716088235378265,
+        "mean": 0.1530997237563133,
+        "sd": 0.12123218102784106,
+        "iqr": 0.17193684726953506
+      },
+      "margin_es_m": {
+        "n": 100,
+        "min": 0.09833529591560364,
+        "q25": 0.26084432005882263,
+        "median": 0.316313736140728,
+        "q75": 0.3640041649341583,
+        "max": 0.43276380002498627,
+        "mean": 0.3087631726264954,
+        "sd": 0.07457101163951291,
+        "iqr": 0.1031598448753357
+      },
+      "margin_es_S": {
+        "n": 100,
+        "min": 0.0694599449634552,
+        "q25": 0.24590949714183807,
+        "median": 0.3026113286614418,
+        "q75": 0.3617977648973465,
+        "max": 0.43276380002498627,
+        "mean": 0.2959394746273756,
+        "sd": 0.08266266332371607,
+        "iqr": 0.11588826775550842
+      },
+      "delta_margin_es_m": {
+        "n": 100,
+        "min": 0.030748561024665833,
+        "q25": 0.10512741282582283,
+        "median": 0.15558558702468872,
+        "q75": 0.20637619867920876,
+        "max": 0.32361117005348206,
+        "mean": 0.15566344887018205,
+        "sd": 0.06418223890745282,
+        "iqr": 0.10124878585338593
+      },
+      "S_start": {
+        "n": 100,
+        "min": 1.6992862522602081,
+        "q25": 2.2266529873013496,
+        "median": 2.377334341406822,
+        "q75": 2.5314205400645733,
+        "max": 2.7937973588705063,
+        "mean": 2.369824446775019,
+        "sd": 0.23010759933657896,
+        "iqr": 0.30476755276322365
+      },
+      "S_es_m": {
+        "n": 100,
+        "min": 2.2454091608524323,
+        "q25": 2.515368513762951,
+        "median": 2.609897904098034,
+        "q75": 2.693113401532173,
+        "max": 2.84820637665689,
+        "mean": 2.599365888312459,
+        "sd": 0.14375762473268017,
+        "iqr": 0.17774488776922226
+      },
+      "S_es_S": {
+        "n": 100,
+        "min": 2.3146492540836334,
+        "q25": 2.5366328172385693,
+        "median": 2.636870212852955,
+        "q75": 2.7220145016908646,
+        "max": 2.8566183149814606,
+        "mean": 2.6279778251610697,
+        "sd": 0.12292468206167387,
+        "iqr": 0.1853816844522953
+      },
+      "delta_S_es_S": {
+        "n": 100,
+        "min": 0.05440901778638363,
+        "q25": 0.17487292736768723,
+        "median": 0.24582747370004654,
+        "q75": 0.30803292244672775,
+        "max": 0.6252435445785522,
+        "mean": 0.25815337838605046,
+        "sd": 0.1262752407031359,
+        "iqr": 0.13315999507904053
+      },
+      "neighbourhood_feasible_fraction": {
+        "n": 100,
+        "min": 0.10526315789473684,
+        "q25": 0.5473684210526316,
+        "median": 0.8210526315789474,
+        "q75": 0.9473684210526315,
+        "max": 1.0,
+        "mean": 0.7491852358168147,
+        "sd": 0.2324254768619444,
+        "iqr": 0.3999999999999999
+      }
+    },
+    "nf": {
+      "n": 100,
+      "start_feasible": 84,
+      "es_m_feasible": 99,
+      "es_S_feasible": 99,
+      "es_m_feasible_rate": 0.99,
+      "es_S_feasible_rate": 0.99,
+      "exhaustive_any_feasible": 99,
+      "exhaustive_any_feasible_rate": 0.99,
+      "es_m_changed": 100,
+      "selectors_agree": 44,
+      "margin_start": {
+        "n": 100,
+        "min": -0.3557661473751068,
+        "q25": 0.045496292412281036,
+        "median": 0.15959201753139496,
+        "q75": 0.2609350457787514,
+        "max": 0.42014914751052856,
+        "mean": 0.14818598859012128,
+        "sd": 0.1579395853916025,
+        "iqr": 0.21543875336647034
+      },
+      "margin_es_m": {
+        "n": 100,
+        "min": -0.004338741302490234,
+        "q25": 0.27838774025440216,
+        "median": 0.32457392662763596,
+        "q75": 0.37932114489376545,
+        "max": 0.4475551247596741,
+        "mean": 0.31427903067320584,
+        "sd": 0.09203851313554057,
+        "iqr": 0.10093340463936329
+      },
+      "margin_es_S": {
+        "n": 100,
+        "min": -0.004338741302490234,
+        "q25": 0.26586662232875824,
+        "median": 0.31286095827817917,
+        "q75": 0.365352600812912,
+        "max": 0.4475551247596741,
+        "mean": 0.3012739431485534,
+        "sd": 0.09757243883876988,
+        "iqr": 0.09948597848415375
+      },
+      "delta_margin_es_m": {
+        "n": 100,
+        "min": 0.01829933375120163,
+        "q25": 0.10165059566497803,
+        "median": 0.15677079558372498,
+        "q75": 0.21686282753944397,
+        "max": 0.6325612366199493,
+        "mean": 0.1660930420830846,
+        "sd": 0.09058631542889428,
+        "iqr": 0.11521223187446594
+      },
+      "S_start": {
+        "n": 100,
+        "min": 1.7229511141777039,
+        "q25": 2.323074959218502,
+        "median": 2.470252487808466,
+        "q75": 2.5953014492988586,
+        "max": 2.827466458082199,
+        "mean": 2.447833235664293,
+        "sd": 0.2113904603481542,
+        "iqr": 0.2722264900803566
+      },
+      "S_es_m": {
+        "n": 100,
+        "min": 2.274224817752838,
+        "q25": 2.5695653362199664,
+        "median": 2.675182070583105,
+        "q75": 2.750353789422661,
+        "max": 2.8642728589475155,
+        "mean": 2.652739682001993,
+        "sd": 0.13502254036336359,
+        "iqr": 0.18078845320269465
+      },
+      "S_es_S": {
+        "n": 100,
+        "min": 2.349941238760948,
+        "q25": 2.6031851284205914,
+        "median": 2.686250500380993,
+        "q75": 2.76361664198339,
+        "max": 2.8872366920113564,
+        "mean": 2.6742808150313793,
+        "sd": 0.12126474492814669,
+        "iqr": 0.1604315135627985
+      },
+      "delta_S_es_S": {
+        "n": 100,
+        "min": 0.04605691693723202,
+        "q25": 0.14487509429454803,
+        "median": 0.20241159945726395,
+        "q75": 0.27820229809731245,
+        "max": 0.788828156888485,
+        "mean": 0.2264475793670863,
+        "sd": 0.11525214895446965,
+        "iqr": 0.13332720380276442
+      },
+      "neighbourhood_feasible_fraction": {
+        "n": 100,
+        "min": 0.0,
+        "q25": 0.5473684210526316,
+        "median": 0.7842105263157895,
+        "q75": 0.968421052631579,
+        "max": 1.0,
+        "mean": 0.7203912432596643,
+        "sd": 0.2734266041560914,
+        "iqr": 0.42105263157894735
+      }
+    },
+    "hem": {
+      "n": 100,
+      "start_feasible": 51,
+      "es_m_feasible": 98,
+      "es_S_feasible": 96,
+      "es_m_feasible_rate": 0.98,
+      "es_S_feasible_rate": 0.96,
+      "exhaustive_any_feasible": 98,
+      "exhaustive_any_feasible_rate": 0.98,
+      "es_m_changed": 100,
+      "selectors_agree": 52,
+      "margin_start": {
+        "n": 100,
+        "min": -0.4013097882270813,
+        "q25": -0.12625333666801453,
+        "median": 0.011213093996047974,
+        "q75": 0.15290705859661102,
+        "max": 0.4194163680076599,
+        "mean": 0.008916022181510925,
+        "sd": 0.1930903002839525,
+        "iqr": 0.27916039526462555
+      },
+      "margin_es_m": {
+        "n": 100,
+        "min": -0.08122268319129944,
+        "q25": 0.2216643989086151,
+        "median": 0.306455560028553,
+        "q75": 0.360757689923048,
+        "max": 0.4414902925491333,
+        "mean": 0.2774130679666996,
+        "sd": 0.11337124525573153,
+        "iqr": 0.1390932910144329
+      },
+      "margin_es_S": {
+        "n": 100,
+        "min": -0.08630213141441345,
+        "q25": 0.20283082127571106,
+        "median": 0.2955886423587799,
+        "q75": 0.3548843339085579,
+        "max": 0.4389178156852722,
+        "mean": 0.2653025105595589,
+        "sd": 0.12264845684782028,
+        "iqr": 0.15205351263284683
+      },
+      "delta_margin_es_m": {
+        "n": 100,
+        "min": 0.02207392454147339,
+        "q25": 0.18383711576461792,
+        "median": 0.2555292546749115,
+        "q75": 0.3572608008980751,
+        "max": 0.6089378893375397,
+        "mean": 0.2684970457851887,
+        "sd": 0.12082035884714921,
+        "iqr": 0.17342368513345718
+      },
+      "S_start": {
+        "n": 100,
+        "min": 1.30455681681633,
+        "q25": 2.005496115423739,
+        "median": 2.1849377006292343,
+        "q75": 2.3813535273075104,
+        "max": 2.817035261541605,
+        "mean": 2.177665905803442,
+        "sd": 0.3086754817808956,
+        "iqr": 0.3758574118837714
+      },
+      "S_es_m": {
+        "n": 100,
+        "min": 1.9459762275218964,
+        "q25": 2.510666409973055,
+        "median": 2.6368705658242106,
+        "q75": 2.6975953998044133,
+        "max": 2.844452440738678,
+        "mean": 2.5904944897489623,
+        "sd": 0.16594399076807134,
+        "iqr": 0.1869289898313582
+      },
+      "S_es_S": {
+        "n": 100,
+        "min": 2.1249225437641144,
+        "q25": 2.5268008233979344,
+        "median": 2.642919633537531,
+        "q75": 2.7034962996840477,
+        "max": 2.8555646128952503,
+        "mean": 2.6097543943207713,
+        "sd": 0.14770458480195423,
+        "iqr": 0.17669547628611326
+      },
+      "delta_S_es_S": {
+        "n": 100,
+        "min": 0.03710854984819889,
+        "q25": 0.2913936423137784,
+        "median": 0.4124584272503853,
+        "q75": 0.5529619087465107,
+        "max": 0.946279376745224,
+        "mean": 0.4320884885173291,
+        "sd": 0.19665114718144677,
+        "iqr": 0.26156826643273234
+      },
+      "neighbourhood_feasible_fraction": {
+        "n": 100,
+        "min": 0.0,
+        "q25": 0.20833333333333331,
+        "median": 0.45789473684210524,
+        "q75": 0.6672932330827067,
+        "max": 1.0,
+        "mean": 0.46119964684438364,
+        "sd": 0.2963448441428431,
+        "iqr": 0.4589598997493734
+      }
+    }
+  },
+  "E4_attainment": {
+    "candidates_all": {
+      "n": 34846,
+      "counts": {
+        "nf": 25115,
+        "hem": 7946,
+        "sol": 1785
+      },
+      "ties": 0,
+      "fractions": {
+        "nf": 0.7207426964357458,
+        "hem": 0.22803191184067037,
+        "sol": 0.05122539172358377
+      }
+    },
+    "candidates_feasible": {
+      "n": 22432,
+      "counts": {
+        "nf": 14206,
+        "hem": 7058,
+        "sol": 1168
+      },
+      "ties": 0,
+      "fractions": {
+        "nf": 0.6332917261055635,
+        "hem": 0.3146398002853067,
+        "sol": 0.05206847360912981
+      }
+    },
+    "starts_all": {
+      "n": 300,
+      "counts": {
+        "hem": 126,
+        "nf": 161,
+        "sol": 13
+      },
+      "ties": 0,
+      "fractions": {
+        "hem": 0.42,
+        "nf": 0.5366666666666666,
+        "sol": 0.043333333333333335
+      }
+    },
+    "starts_feasible": {
+      "n": 227,
+      "counts": {
+        "hem": 119,
+        "nf": 101,
+        "sol": 7
+      },
+      "ties": 0,
+      "fractions": {
+        "hem": 0.5242290748898678,
+        "nf": 0.44493392070484583,
+        "sol": 0.030837004405286344
+      }
+    },
+    "es_m_all": {
+      "n": 300,
+      "counts": {
+        "hem": 130,
+        "nf": 149,
+        "sol": 21
+      },
+      "ties": 0,
+      "fractions": {
+        "hem": 0.43333333333333335,
+        "nf": 0.49666666666666665,
+        "sol": 0.07
+      }
+    },
+    "es_m_feasible": {
+      "n": 297,
+      "counts": {
+        "hem": 130,
+        "nf": 146,
+        "sol": 21
+      },
+      "ties": 0,
+      "fractions": {
+        "hem": 0.4377104377104377,
+        "nf": 0.49158249158249157,
+        "sol": 0.0707070707070707
+      }
+    }
+  },
+  "E5_statistics": {
+    "all": {
+      "mcnemar_start_vs_es_m": {
+        "n01": 70,
+        "n10": 0,
+        "p": 1.6940658945086007e-21,
+        "n_pairs": 300
+      },
+      "mcnemar_es_S_vs_es_m": {
+        "n01": 2,
+        "n10": 0,
+        "p": 0.5,
+        "n_pairs": 300
+      },
+      "wilcoxon_margin_start_vs_es_m": {
+        "statistic": 0.0,
+        "p": 6.083559849691437e-51,
+        "n_pairs": 300
+      }
+    },
+    "sol": {
+      "mcnemar_start_vs_es_m": {
+        "n01": 8,
+        "n10": 0,
+        "p": 0.0078125,
+        "n_pairs": 100
+      },
+      "mcnemar_es_S_vs_es_m": {
+        "n01": 0,
+        "n10": 0,
+        "p": 1.0,
+        "n_pairs": 100
+      },
+      "wilcoxon_margin_start_vs_es_m": {
+        "statistic": 0.0,
+        "p": 3.896559845095909e-18,
+        "n_pairs": 100
+      }
+    },
+    "nf": {
+      "mcnemar_start_vs_es_m": {
+        "n01": 15,
+        "n10": 0,
+        "p": 6.103515625e-05,
+        "n_pairs": 100
+      },
+      "mcnemar_es_S_vs_es_m": {
+        "n01": 0,
+        "n10": 0,
+        "p": 1.0,
+        "n_pairs": 100
+      },
+      "wilcoxon_margin_start_vs_es_m": {
+        "statistic": 0.0,
+        "p": 3.896559845095909e-18,
+        "n_pairs": 100
+      }
+    },
+    "hem": {
+      "mcnemar_start_vs_es_m": {
+        "n01": 47,
+        "n10": 0,
+        "p": 1.4210854715202004e-14,
+        "n_pairs": 100
+      },
+      "mcnemar_es_S_vs_es_m": {
+        "n01": 2,
+        "n10": 0,
+        "p": 0.5,
+        "n_pairs": 100
+      },
+      "wilcoxon_margin_start_vs_es_m": {
+        "statistic": 0.0,
+        "p": 3.896559845095909e-18,
+        "n_pairs": 100
+      }
+    }
+  },
+  "E6_predictor_change": {
+    "note": "counts only; the old scores are never used to calibrate anything",
+    "submitted_rule_on_submitted_scores": {
+      "rule": "self-trained predictor, calibrated hemolysis <= 0.5; sol/nf bounds vacuous on that scale (harness value is always >= 0.5)",
+      "feasible": 298,
+      "infeasible": 2
+    },
+    "preregistered_rule_on_v1_scores": {
+      "rule": "sol >= 0.5 AND nf >= 0.5 AND hem <= 0.5 on the v1.0 released outputs",
+      "feasible": 227,
+      "infeasible": 73
+    },
+    "same_nominal_rule_both_sets": {
+      "caveat": "the two score sets are not on the same scale; this is a count of verdict changes under one nominal rule, not a calibration comparison",
+      "stored_feasible": 298,
+      "v1_feasible": 227,
+      "verdict_changed": 71,
+      "feasible_to_infeasible": 71,
+      "infeasible_to_feasible": 0
+    },
+    "per_property": {
+      "solubility": {
+        "stored_pass": 300,
+        "v1_pass": 293,
+        "pass_status_changed": 7,
+        "mean_shift": 0.177153981924057,
+        "median_shift": 0.20972824096679688
+      },
+      "nonfouling": {
+        "stored_pass": 300,
+        "v1_pass": 237,
+        "pass_status_changed": 63,
+        "mean_shift": 0.025356181959311167,
+        "median_shift": 0.06846818327903748
+      },
+      "hemolysis": {
+        "stored_pass": 298,
+        "v1_pass": 291,
+        "pass_status_changed": 11,
+        "mean_shift": -0.15270822563788117,
+        "median_shift": -0.15703260898590074
+      }
+    }
+  }
+}

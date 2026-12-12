@@ -1,0 +1,121 @@
+==============================================================================
+#3(a)  THE LOOP'S OWN ACCEPTANCE RULE, APPLIED TO THE EXHAUSTIVE NEIGHBOURHOOD
+==============================================================================
+read-only: no model loaded, no predictor call, no LLM call, no runs/ write
+harness config: experiments/config/harness_released.toml
+
+the rule is imported from experiments/feedback_refine/optimizer.py, not restated:
+  1 feasible candidate                      -> accept
+  2 newly fails a property the parent passed -> reject
+  3 target property strictly improved        -> accept, else reject
+ONE round from each start.  The loop moves the parent on every accept, so this
+does not bound a multi-round trajectory and is not a ceiling (AUDIT 64.3, 66.4).
+
+==============================================================================
+GATES
+==============================================================================
+[PASS] input unchanged: results/derived/margin_v1_enumerations.csv
+        a44ba86a5dec001aacb3cce4b619c4610241df3d207e55cc32e77d028e3ef9cf
+[PASS] input unchanged: data/starts_v1_73.json
+        a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039
+[PASS] thresholds from scoring.py are the pre-registered 0.50 on all three
+        {'sol_min': 0.5, 'nf_min': 0.5, 'hem_max': 0.5}
+[PASS] predictor/scale as released
+        ('released', 'prob')
+[PASS] 73 starts
+        73
+[PASS] substitution neighbourhood == 8,683 candidates
+        8683
+[PASS] the enumeration's starts are exactly the 73
+        73 ids, symmetric difference 0
+[PASS] all 73 starts infeasible, and their stored failing lists agree with scoring.py
+        0 problems
+[PASS] every enumerated candidate is a valid single substitution under the committed mutate_sequence + diff_edit
+        0 invalid
+[PASS] per-start neighbourhood sizes are 19*L and start_seq matches
+        0 problems
+[PASS] strict and non-regression admissibility differ only by exact target ties
+        ties 0, difference 0
+[PASS] feasible candidates in the substitution space == 1,806
+        1806
+[PASS] starts with a feasible distance-1 substitution == 70
+        70
+[PASS] clause 1 makes every feasible candidate admissible
+        1806 of 1806
+
+14/14 checks pass.
+
+==============================================================================
+THE SYNTACTIC HALF
+==============================================================================
+8683 of 8683 enumerated candidates are valid single substitutions: 1.0000
+This half of the filter is VACUOUS over an exhaustive substitution enumeration,
+and that is the point: the enumeration is built as 19 alternatives at each of L
+positions, so it contains no malformed edit, no identity and no off-alphabet
+residue for the validator to catch.  Whatever #3(a) reports is therefore set by
+the acceptance rule alone.  The controller's own parse failures (33 of 347 calls,
+AUDIT 43.3) are a property of the model's output format, not of this space.
+
+==============================================================================
+WHAT THE ACCEPTANCE RULE ADMITS, ONE ROUND FROM THE START
+==============================================================================
+target chosen by the committed choose_target, per start: {'nonfouling': 60, 'hemolysis': 7, 'solubility': 6}
+
+candidate level, pooled over the 8,683:
+  feasible                                   1806  0.2080
+  admissible, committed rule (strict)        4172  0.4805
+    of which feasible                        1806  0.2080
+    of which admissible but NOT feasible     2366  0.2725
+  admissible, non-regression variant         4172  0.4805
+
+  so the rule admits 2.3x as many candidates as are feasible (4172 against 1806).
+
+the two readings of clause 3 give the SAME count, and here is why rather than
+asserting it: a strict '>' and a non-regressing '>=' can only differ on an exact
+tie with the parent on the target property, and there are 0 such candidates in
+the 8,683.  The predictor outputs are continuous, so this is expected; it means
+the Discussion sentence does not turn on that wording, and the committed strict
+rule is the one to cite.
+
+reason breakdown, committed rule:
+  target_not_improved                     3619  0.4168
+  target_improved                         2366  0.2725
+  feasible                                1806  0.2080
+  previously_passing_property_failed       892  0.1027
+reason breakdown, non-regression variant:
+  target_regressed                        3619  0.4168
+  target_not_worse                        2366  0.2725
+  feasible                                1806  0.2080
+  previously_passing_property_failed       892  0.1027
+
+start level, over the 73:
+  starts with >= 1 feasible neighbour        70
+  starts with >= 1 admissible neighbour      73
+  starts with NO admissible neighbour         0  
+
+==============================================================================
+THE THREE STARTS WITH NO FEASIBLE DISTANCE-1 SUBSTITUTION
+==============================================================================
+These are the starts the single-shot exhaustive search cannot solve (70 of 73).
+Whether the RULE still admits a move on them is the thing the Discussion needs:
+an admissible move is a move the loop is permitted to take and then continue from.
+
+start      pool  seq          target         n   feasible  admissible  admissible(non-reg)
+----------------------------------------------------------------------------------------------
+hem_43     hem   GGEVW        nonfouling      95         0          57                  57
+hem_57     hem   SGKWRIGWL    nonfouling     171         0          97                  97
+nf_22      nf    GKEDWKLYY    nonfouling     171         0          89                  89
+
+Together these 3 starts have 243 admissible moves and 0 feasible ones.
+Each of these three starts has admissible moves in its initial neighbourhood.
+This does not establish whether acceptance limits multi-round optimization,
+nor does it bound multi-round performance or imply that these moves are taken.
+
+==============================================================================
+PER-START ADMISSIBLE FRACTION
+==============================================================================
+across the 73 starts: min 0.2526  median 0.4632  max 0.7895
+feasible fraction,   min 0.0000  median 0.2105  max 0.5579
+
+wrote results/derived/acceptance_ceiling_v1_results.json
+wrote results/derived/acceptance_ceiling_v1.csv

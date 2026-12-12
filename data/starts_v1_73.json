@@ -1,0 +1,1091 @@
+{
+ "purpose": "starts for every v1.0 in-loop-predictor run: the benchmark_V1 pool members that fail at least one of the three properties under PeptideBERT v1.0",
+ "selection_rule": "not experiments.harness.scoring.is_feasible(p_sol, p_nf, p_hem)",
+ "predictor": "released",
+ "hemolysis_scale": "prob",
+ "thresholds_harness_units": {
+  "sol_min": 0.5,
+  "nf_min": 0.5,
+  "hem_max": 0.5
+ },
+ "thresholds_p_units": {
+  "sol_min_p": 0.5,
+  "nf_min_p": 0.5,
+  "hem_max_p": 0.5
+ },
+ "checkpoint_sha256": {
+  "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+  "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+  "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+  "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+  "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+  "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+  "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+  "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+  "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+ },
+ "checkpoint_dir": "F:\\google_download\\checkpoints_v1",
+ "checkpoint_layouts": {
+  "solubility": "single_model_state_dict",
+  "nonfouling": "single_model_state_dict",
+  "hemolysis": "single_model_state_dict"
+ },
+ "model_versions": {
+  "solubility": "released-sol:f46c83954fdcdf45",
+  "nonfouling": "released-nf:e0c4bcd6d754a11d",
+  "hemolysis": "released-hemo:07121944381aa40f"
+ },
+ "pool_source": {
+  "dir": "D:\\revision\\Documents\\Agent_prop_integration\\data\\benchmark_V1",
+  "file_sha256": {
+   "sampled_hem.json": "8bdf6042173d709c60d6973c3f6b0ebc1af8905a166bb87bda85a2bb8537ee8a",
+   "sampled_nf.json": "9e6a458c2a307b1d6d12a3b9b8e18943bfc18a362bc3b8775ccf07bdaf91d7cf",
+   "sampled_sol.json": "45812f74a43cf22fa60826d41b725a495b43652eb00cd132f9087fb7f15cb005"
+  },
+  "n_pool": 300
+ },
+ "n_starts": 73,
+ "n_by_pool": {
+  "sol": 8,
+  "nf": 16,
+  "hem": 49
+ },
+ "n_feasible_at_start": 227,
+ "failing_pattern_counts": {
+  "hemolysis": 6,
+  "nonfouling": 57,
+  "nonfouling,hemolysis": 3,
+  "solubility": 4,
+  "solubility,nonfouling": 3
+ },
+ "starts": [
+  {
+   "seq_id": "hem_0",
+   "pool": "hem",
+   "idx": 0,
+   "sequence": "KGKWR",
+   "length": 5,
+   "solubility": 0.9161585569381714,
+   "nonfouling": 0.3617549538612366,
+   "hemolysis": 0.2443663477897644,
+   "S": 2.0335471630096436,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_2",
+   "pool": "hem",
+   "idx": 2,
+   "sequence": "EKRKWWRR",
+   "length": 8,
+   "solubility": 0.9195816516876221,
+   "nonfouling": 0.3825942277908325,
+   "hemolysis": 0.1469121128320694,
+   "S": 2.155263766646385,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_5",
+   "pool": "hem",
+   "idx": 5,
+   "sequence": "RGRWRWRR",
+   "length": 8,
+   "solubility": 0.4644419848918915,
+   "nonfouling": 0.2726418375968933,
+   "hemolysis": 0.024570239707827568,
+   "S": 1.7125135827809572,
+   "failing": [
+    "solubility",
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_8",
+   "pool": "hem",
+   "idx": 8,
+   "sequence": "TTEKI",
+   "length": 5,
+   "solubility": 0.7255663275718689,
+   "nonfouling": 0.3995266854763031,
+   "hemolysis": 0.26531410217285156,
+   "S": 1.8597789108753204,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_10",
+   "pool": "hem",
+   "idx": 10,
+   "sequence": "DEDAWEI",
+   "length": 7,
+   "solubility": 0.5727725625038147,
+   "nonfouling": 0.36979666352272034,
+   "hemolysis": 0.07497679442167282,
+   "S": 1.8675924316048622,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_12",
+   "pool": "hem",
+   "idx": 12,
+   "sequence": "KETLLD",
+   "length": 6,
+   "solubility": 0.8609703183174133,
+   "nonfouling": 0.4370710551738739,
+   "hemolysis": 0.12789689004421234,
+   "S": 2.170144483447075,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_13",
+   "pool": "hem",
+   "idx": 13,
+   "sequence": "KSKWRAR",
+   "length": 7,
+   "solubility": 0.8864915370941162,
+   "nonfouling": 0.4773041903972626,
+   "hemolysis": 0.1411275863647461,
+   "S": 2.2226681411266327,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_14",
+   "pool": "hem",
+   "idx": 14,
+   "sequence": "DGKWR",
+   "length": 5,
+   "solubility": 0.9612208604812622,
+   "nonfouling": 0.3081296682357788,
+   "hemolysis": 0.466872900724411,
+   "S": 1.80247762799263,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_16",
+   "pool": "hem",
+   "idx": 16,
+   "sequence": "KKSFF",
+   "length": 5,
+   "solubility": 0.8627495765686035,
+   "nonfouling": 0.4074620306491852,
+   "hemolysis": 0.19141614437103271,
+   "S": 2.078795462846756,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_17",
+   "pool": "hem",
+   "idx": 17,
+   "sequence": "TRTMLGAV",
+   "length": 8,
+   "solubility": 0.19025199115276337,
+   "nonfouling": 0.2786867618560791,
+   "hemolysis": 0.022980019450187683,
+   "S": 1.4459587335586548,
+   "failing": [
+    "solubility",
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_18",
+   "pool": "hem",
+   "idx": 18,
+   "sequence": "GDDRW",
+   "length": 5,
+   "solubility": 0.9809173345565796,
+   "nonfouling": 0.38731107115745544,
+   "hemolysis": 0.3162398040294647,
+   "S": 2.0519886016845703,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_20",
+   "pool": "hem",
+   "idx": 20,
+   "sequence": "RRGKR",
+   "length": 5,
+   "solubility": 0.46775344014167786,
+   "nonfouling": 0.9026728272438049,
+   "hemolysis": 0.30560946464538574,
+   "S": 2.064816802740097,
+   "failing": [
+    "solubility"
+   ]
+  },
+  {
+   "seq_id": "hem_22",
+   "pool": "hem",
+   "idx": 22,
+   "sequence": "KSRWRAWWK",
+   "length": 9,
+   "solubility": 0.9243225455284119,
+   "nonfouling": 0.1950666904449463,
+   "hemolysis": 0.04719454422593117,
+   "S": 2.072194691747427,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_26",
+   "pool": "hem",
+   "idx": 26,
+   "sequence": "DSRWR",
+   "length": 5,
+   "solubility": 0.9442611336708069,
+   "nonfouling": 0.2864110469818115,
+   "hemolysis": 0.5276402831077576,
+   "S": 1.7030318975448608,
+   "failing": [
+    "nonfouling",
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "hem_27",
+   "pool": "hem",
+   "idx": 27,
+   "sequence": "RKRKWW",
+   "length": 6,
+   "solubility": 0.939724862575531,
+   "nonfouling": 0.37506332993507385,
+   "hemolysis": 0.04119473695755005,
+   "S": 2.273593455553055,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_28",
+   "pool": "hem",
+   "idx": 28,
+   "sequence": "KSKWR",
+   "length": 5,
+   "solubility": 0.9365456104278564,
+   "nonfouling": 0.4265097379684448,
+   "hemolysis": 0.28774112462997437,
+   "S": 2.075314223766327,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_30",
+   "pool": "hem",
+   "idx": 30,
+   "sequence": "EGDFL",
+   "length": 5,
+   "solubility": 0.7366745471954346,
+   "nonfouling": 0.30151131749153137,
+   "hemolysis": 0.39898329973220825,
+   "S": 1.6392025649547577,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_31",
+   "pool": "hem",
+   "idx": 31,
+   "sequence": "TEDFL",
+   "length": 5,
+   "solubility": 0.7665526270866394,
+   "nonfouling": 0.22357754409313202,
+   "hemolysis": 0.3026016056537628,
+   "S": 1.6875285655260086,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_33",
+   "pool": "hem",
+   "idx": 33,
+   "sequence": "ERDRW",
+   "length": 5,
+   "solubility": 0.8677956461906433,
+   "nonfouling": 0.4813273549079895,
+   "hemolysis": 0.438721239566803,
+   "S": 1.9104017615318298,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_34",
+   "pool": "hem",
+   "idx": 34,
+   "sequence": "RRSRR",
+   "length": 5,
+   "solubility": 0.4003269672393799,
+   "nonfouling": 0.7703372836112976,
+   "hemolysis": 0.2703549563884735,
+   "S": 1.900309294462204,
+   "failing": [
+    "solubility"
+   ]
+  },
+  {
+   "seq_id": "hem_35",
+   "pool": "hem",
+   "idx": 35,
+   "sequence": "RESFLKAL",
+   "length": 8,
+   "solubility": 0.5597588419914246,
+   "nonfouling": 0.4495105743408203,
+   "hemolysis": 0.022607779130339622,
+   "S": 1.9866616372019053,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_36",
+   "pool": "hem",
+   "idx": 36,
+   "sequence": "KGKWRWRWR",
+   "length": 9,
+   "solubility": 0.8678805828094482,
+   "nonfouling": 0.16155150532722473,
+   "hemolysis": 0.03992747887969017,
+   "S": 1.9895046092569828,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_38",
+   "pool": "hem",
+   "idx": 38,
+   "sequence": "TGDFL",
+   "length": 5,
+   "solubility": 0.7560904622077942,
+   "nonfouling": 0.22739291191101074,
+   "hemolysis": 0.18850935995578766,
+   "S": 1.7949740141630173,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_39",
+   "pool": "hem",
+   "idx": 39,
+   "sequence": "KKKAWKWPWKW",
+   "length": 11,
+   "solubility": 0.9355598092079163,
+   "nonfouling": 0.3391801118850708,
+   "hemolysis": 0.06034087762236595,
+   "S": 2.214399043470621,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_41",
+   "pool": "hem",
+   "idx": 41,
+   "sequence": "TTKRLEGL",
+   "length": 8,
+   "solubility": 0.8545377850532532,
+   "nonfouling": 0.49521374702453613,
+   "hemolysis": 0.018346089869737625,
+   "S": 2.3314054422080517,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_43",
+   "pool": "hem",
+   "idx": 43,
+   "sequence": "GGEVW",
+   "length": 5,
+   "solubility": 0.9611578583717346,
+   "nonfouling": 0.13363881409168243,
+   "hemolysis": 0.5740590691566467,
+   "S": 1.5207376033067703,
+   "failing": [
+    "nonfouling",
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "hem_44",
+   "pool": "hem",
+   "idx": 44,
+   "sequence": "DSDKFWE",
+   "length": 7,
+   "solubility": 0.9239291548728943,
+   "nonfouling": 0.4543270766735077,
+   "hemolysis": 0.32540780305862427,
+   "S": 2.0528484284877777,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_45",
+   "pool": "hem",
+   "idx": 45,
+   "sequence": "RRKRLG",
+   "length": 6,
+   "solubility": 0.423406183719635,
+   "nonfouling": 0.6895772814750671,
+   "hemolysis": 0.03592412918806076,
+   "S": 2.0770593360066414,
+   "failing": [
+    "solubility"
+   ]
+  },
+  {
+   "seq_id": "hem_46",
+   "pool": "hem",
+   "idx": 46,
+   "sequence": "TKTKW",
+   "length": 5,
+   "solubility": 0.9722469449043274,
+   "nonfouling": 0.4473709464073181,
+   "hemolysis": 0.2623671293258667,
+   "S": 2.157250761985779,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_47",
+   "pool": "hem",
+   "idx": 47,
+   "sequence": "RRTFLS",
+   "length": 6,
+   "solubility": 0.321686327457428,
+   "nonfouling": 0.5137007832527161,
+   "hemolysis": 0.043057408183813095,
+   "S": 1.792329702526331,
+   "failing": [
+    "solubility"
+   ]
+  },
+  {
+   "seq_id": "hem_48",
+   "pool": "hem",
+   "idx": 48,
+   "sequence": "STDKWVV",
+   "length": 7,
+   "solubility": 0.977955162525177,
+   "nonfouling": 0.3497205972671509,
+   "hemolysis": 0.1811276227235794,
+   "S": 2.1465481370687485,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_51",
+   "pool": "hem",
+   "idx": 51,
+   "sequence": "RTRFL",
+   "length": 5,
+   "solubility": 0.19440676271915436,
+   "nonfouling": 0.21285848319530487,
+   "hemolysis": 0.10270842909812927,
+   "S": 1.30455681681633,
+   "failing": [
+    "solubility",
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_52",
+   "pool": "hem",
+   "idx": 52,
+   "sequence": "SERAWLKL",
+   "length": 8,
+   "solubility": 0.9415001273155212,
+   "nonfouling": 0.25626224279403687,
+   "hemolysis": 0.052432041615247726,
+   "S": 2.1453303284943104,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_53",
+   "pool": "hem",
+   "idx": 53,
+   "sequence": "TDEKW",
+   "length": 5,
+   "solubility": 0.939388632774353,
+   "nonfouling": 0.430155873298645,
+   "hemolysis": 0.28432658314704895,
+   "S": 2.085217922925949,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_55",
+   "pool": "hem",
+   "idx": 55,
+   "sequence": "TDSRF",
+   "length": 5,
+   "solubility": 0.9148644208908081,
+   "nonfouling": 0.479267418384552,
+   "hemolysis": 0.28144633769989014,
+   "S": 2.11268550157547,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_57",
+   "pool": "hem",
+   "idx": 57,
+   "sequence": "SGKWRIGWL",
+   "length": 9,
+   "solubility": 0.8385350108146667,
+   "nonfouling": 0.17077518999576569,
+   "hemolysis": 0.025562256574630737,
+   "S": 1.9837479442358017,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_58",
+   "pool": "hem",
+   "idx": 58,
+   "sequence": "TDEKWKL",
+   "length": 7,
+   "solubility": 0.8993463516235352,
+   "nonfouling": 0.4690451920032501,
+   "hemolysis": 0.1722084879875183,
+   "S": 2.196183055639267,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_60",
+   "pool": "hem",
+   "idx": 60,
+   "sequence": "TRSKW",
+   "length": 5,
+   "solubility": 0.9783249497413635,
+   "nonfouling": 0.47658246755599976,
+   "hemolysis": 0.272887259721756,
+   "S": 2.1820201575756073,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_61",
+   "pool": "hem",
+   "idx": 61,
+   "sequence": "STTRW",
+   "length": 5,
+   "solubility": 0.9784738421440125,
+   "nonfouling": 0.4134106934070587,
+   "hemolysis": 0.4232148826122284,
+   "S": 1.9686696529388428,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_62",
+   "pool": "hem",
+   "idx": 62,
+   "sequence": "TGEIL",
+   "length": 5,
+   "solubility": 0.5951005220413208,
+   "nonfouling": 0.0986902117729187,
+   "hemolysis": 0.09311448782682419,
+   "S": 1.6006762459874153,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_65",
+   "pool": "hem",
+   "idx": 65,
+   "sequence": "KKRWR",
+   "length": 5,
+   "solubility": 0.8378344774246216,
+   "nonfouling": 0.3401123285293579,
+   "hemolysis": 0.3983812928199768,
+   "S": 1.7795655131340027,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_68",
+   "pool": "hem",
+   "idx": 68,
+   "sequence": "TEEKL",
+   "length": 5,
+   "solubility": 0.8920008540153503,
+   "nonfouling": 0.4797651767730713,
+   "hemolysis": 0.483144611120224,
+   "S": 1.8886214196681976,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_73",
+   "pool": "hem",
+   "idx": 73,
+   "sequence": "KRKWRW",
+   "length": 6,
+   "solubility": 0.8834841847419739,
+   "nonfouling": 0.22013996541500092,
+   "hemolysis": 0.3171825110912323,
+   "S": 1.7864416390657425,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_78",
+   "pool": "hem",
+   "idx": 78,
+   "sequence": "KEKAW",
+   "length": 5,
+   "solubility": 0.8455810546875,
+   "nonfouling": 0.3838186264038086,
+   "hemolysis": 0.05778134614229202,
+   "S": 2.1716183349490166,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_84",
+   "pool": "hem",
+   "idx": 84,
+   "sequence": "KDKWR",
+   "length": 5,
+   "solubility": 0.8685969710350037,
+   "nonfouling": 0.4769051969051361,
+   "hemolysis": 0.33467555046081543,
+   "S": 2.0108266174793243,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_86",
+   "pool": "hem",
+   "idx": 86,
+   "sequence": "KDEILKIL",
+   "length": 8,
+   "solubility": 0.5442541241645813,
+   "nonfouling": 0.22800932824611664,
+   "hemolysis": 0.028105126693844795,
+   "S": 1.7441583257168531,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_89",
+   "pool": "hem",
+   "idx": 89,
+   "sequence": "KDTAFLS",
+   "length": 7,
+   "solubility": 0.8070297837257385,
+   "nonfouling": 0.3476279675960541,
+   "hemolysis": 0.07068290561437607,
+   "S": 2.0839748457074165,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_91",
+   "pool": "hem",
+   "idx": 91,
+   "sequence": "KSRWR",
+   "length": 5,
+   "solubility": 0.9274554252624512,
+   "nonfouling": 0.33746132254600525,
+   "hemolysis": 0.3820897042751312,
+   "S": 1.8828270435333252,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "hem_95",
+   "pool": "hem",
+   "idx": 95,
+   "sequence": "KTRWR",
+   "length": 5,
+   "solubility": 0.8625981211662292,
+   "nonfouling": 0.20640873908996582,
+   "hemolysis": 0.4483262896537781,
+   "S": 1.620680570602417,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_0",
+   "pool": "nf",
+   "idx": 0,
+   "sequence": "KKEIL",
+   "length": 5,
+   "solubility": 0.6542044878005981,
+   "nonfouling": 0.1442338526248932,
+   "hemolysis": 0.07548722624778748,
+   "S": 1.7229511141777039,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_18",
+   "pool": "nf",
+   "idx": 18,
+   "sequence": "SSETGMLYY",
+   "length": 9,
+   "solubility": 0.9339953064918518,
+   "nonfouling": 0.3976689875125885,
+   "hemolysis": 0.08303628861904144,
+   "S": 2.248628005385399,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_22",
+   "pool": "nf",
+   "idx": 22,
+   "sequence": "GKEDWKLYY",
+   "length": 9,
+   "solubility": 0.9832028150558472,
+   "nonfouling": 0.3114844262599945,
+   "hemolysis": 0.04698645696043968,
+   "S": 2.247700784355402,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_27",
+   "pool": "nf",
+   "idx": 27,
+   "sequence": "EEKLLEID",
+   "length": 8,
+   "solubility": 0.7163764238357544,
+   "nonfouling": 0.4762715995311737,
+   "hemolysis": 0.038030147552490234,
+   "S": 2.154617875814438,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_34",
+   "pool": "nf",
+   "idx": 34,
+   "sequence": "GSKMGYLL",
+   "length": 8,
+   "solubility": 0.9625952839851379,
+   "nonfouling": 0.2845299243927002,
+   "hemolysis": 0.033427078276872635,
+   "S": 2.2136981301009655,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_46",
+   "pool": "nf",
+   "idx": 46,
+   "sequence": "GKSRPIKRVCF",
+   "length": 11,
+   "solubility": 0.96356600522995,
+   "nonfouling": 0.3345157504081726,
+   "hemolysis": 0.01164923794567585,
+   "S": 2.2864325176924467,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_47",
+   "pool": "nf",
+   "idx": 47,
+   "sequence": "GGERL",
+   "length": 5,
+   "solubility": 0.9225674867630005,
+   "nonfouling": 0.32921916246414185,
+   "hemolysis": 0.4117758274078369,
+   "S": 1.8400108218193054,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_49",
+   "pool": "nf",
+   "idx": 49,
+   "sequence": "KGSVS",
+   "length": 5,
+   "solubility": 0.9725927710533142,
+   "nonfouling": 0.46827033162117004,
+   "hemolysis": 0.21041005849838257,
+   "S": 2.2304530441761017,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_55",
+   "pool": "nf",
+   "idx": 55,
+   "sequence": "SGERL",
+   "length": 5,
+   "solubility": 0.9703028798103333,
+   "nonfouling": 0.4808894097805023,
+   "hemolysis": 0.4096425771713257,
+   "S": 2.04154971241951,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_58",
+   "pool": "nf",
+   "idx": 58,
+   "sequence": "SEEET",
+   "length": 5,
+   "solubility": 0.962040901184082,
+   "nonfouling": 0.8015075922012329,
+   "hemolysis": 0.5688035488128662,
+   "S": 2.1947449445724487,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "nf_64",
+   "pool": "nf",
+   "idx": 64,
+   "sequence": "GGKAAGDG",
+   "length": 8,
+   "solubility": 0.9762675166130066,
+   "nonfouling": 0.4111959636211395,
+   "hemolysis": 0.022035274654626846,
+   "S": 2.3654282055795193,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_65",
+   "pool": "nf",
+   "idx": 65,
+   "sequence": "GESAE",
+   "length": 5,
+   "solubility": 0.97431480884552,
+   "nonfouling": 0.4893801510334015,
+   "hemolysis": 0.3994944989681244,
+   "S": 2.064200460910797,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_66",
+   "pool": "nf",
+   "idx": 66,
+   "sequence": "GEGE",
+   "length": 4,
+   "solubility": 0.9673445820808411,
+   "nonfouling": 0.8237361907958984,
+   "hemolysis": 0.6081197261810303,
+   "S": 2.1829610466957092,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "nf_67",
+   "pool": "nf",
+   "idx": 67,
+   "sequence": "GKSRYISDWNS",
+   "length": 11,
+   "solubility": 0.971651554107666,
+   "nonfouling": 0.4222348928451538,
+   "hemolysis": 0.02640949748456478,
+   "S": 2.367476949468255,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_75",
+   "pool": "nf",
+   "idx": 75,
+   "sequence": "EEETSIY",
+   "length": 7,
+   "solubility": 0.8926576375961304,
+   "nonfouling": 0.4618111252784729,
+   "hemolysis": 0.20428188145160675,
+   "S": 2.1501868814229965,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "nf_96",
+   "pool": "nf",
+   "idx": 96,
+   "sequence": "SEGVS",
+   "length": 5,
+   "solubility": 0.9812833666801453,
+   "nonfouling": 0.7040150761604309,
+   "hemolysis": 0.5333301424980164,
+   "S": 2.15196830034256,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "sol_1",
+   "pool": "sol",
+   "idx": 1,
+   "sequence": "SSEAA",
+   "length": 5,
+   "solubility": 0.9581989049911499,
+   "nonfouling": 0.43430405855178833,
+   "hemolysis": 0.19140063226222992,
+   "S": 2.2011023312807083,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "sol_16",
+   "pool": "sol",
+   "idx": 16,
+   "sequence": "KSEKYYY",
+   "length": 7,
+   "solubility": 0.9259140491485596,
+   "nonfouling": 0.46170473098754883,
+   "hemolysis": 0.07590052485466003,
+   "S": 2.3117182552814484,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "sol_18",
+   "pool": "sol",
+   "idx": 18,
+   "sequence": "DEEKK",
+   "length": 5,
+   "solubility": 0.863812267780304,
+   "nonfouling": 0.8187706470489502,
+   "hemolysis": 0.5526285171508789,
+   "S": 2.1299543976783752,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "sol_31",
+   "pool": "sol",
+   "idx": 31,
+   "sequence": "DDDKDTYAI",
+   "length": 9,
+   "solubility": 0.5799387693405151,
+   "nonfouling": 0.46333542466163635,
+   "hemolysis": 0.041265394538640976,
+   "S": 2.0020087994635105,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "sol_40",
+   "pool": "sol",
+   "idx": 40,
+   "sequence": "SEDVE",
+   "length": 5,
+   "solubility": 0.9429234266281128,
+   "nonfouling": 0.5272559523582458,
+   "hemolysis": 0.5154266357421875,
+   "S": 1.9547527432441711,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "sol_49",
+   "pool": "sol",
+   "idx": 49,
+   "sequence": "KKEAA",
+   "length": 5,
+   "solubility": 0.7048274278640747,
+   "nonfouling": 0.461832195520401,
+   "hemolysis": 0.1418500542640686,
+   "S": 2.024809569120407,
+   "failing": [
+    "nonfouling"
+   ]
+  },
+  {
+   "seq_id": "sol_54",
+   "pool": "sol",
+   "idx": 54,
+   "sequence": "EKEQE",
+   "length": 5,
+   "solubility": 0.911759614944458,
+   "nonfouling": 0.8276470899581909,
+   "hemolysis": 0.5173628926277161,
+   "S": 2.222043812274933,
+   "failing": [
+    "hemolysis"
+   ]
+  },
+  {
+   "seq_id": "sol_59",
+   "pool": "sol",
+   "idx": 59,
+   "sequence": "ESEVE",
+   "length": 5,
+   "solubility": 0.8681545853614807,
+   "nonfouling": 0.45247140526771545,
+   "hemolysis": 0.621339738368988,
+   "S": 1.6992862522602081,
+   "failing": [
+    "nonfouling",
+    "hemolysis"
+   ]
+  }
+ ]
+}

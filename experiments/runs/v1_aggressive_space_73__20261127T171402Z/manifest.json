@@ -1,0 +1,165 @@
+{
+  "exp_id": "v1_aggressive_space_73__20261127T171402Z",
+  "created_utc": "2026-11-27T17:14:31.105398+00:00",
+  "config": {
+    "task": "full aggressive edit space (substitution + insertion + deletion) of the 73 v1 starts",
+    "edit_types_source": "experiments\\config\\agent_aggressive.toml",
+    "agent_config_sha256": "3461b3abbf926ac9048cca62ea88a617502780f421f4a4bb213c76914454ff9b",
+    "edit_types": [
+      "substitution",
+      "insertion",
+      "deletion"
+    ],
+    "round_budget": 8,
+    "harness_config_sha256": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+    "starts_file_sha256": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+    "checkpoint_sha256": {
+      "hemo/config.yaml": "4116f297401d2b33c1e347e74e7cf88a591ed33a57120a11c3b32bdaec1f4711",
+      "hemo/model.pt": "07121944381aa40f2707b94bd42f0d6b11f0d53004c2aedcbc221ef203a6429a",
+      "hemo/network.py": "02567734d53dfdf7e8a8bd85ade709c95ece8ca2ea1ba416642d453db0ec92bd",
+      "nf/config.yaml": "186b94258ce11842823d94608e308baf2353540c0782d2001262e0dd7999da9d",
+      "nf/model.pt": "e0c4bcd6d754a11d89fef26ac7f1c0addb54937e6fce898e6456f558e8a8467d",
+      "nf/network.py": "931a0a52ba888aec2dfcc255446a64f617ac2ca374ebf8f784372a2337b5116d",
+      "sol/config.yaml": "c4a27ae194a7edaf9ada650c692f2945c38b9dc7cc3eef005b096ea7fcd47548",
+      "sol/model.pt": "f46c83954fdcdf45036a62a4c5ef8a925cdc5d6f39657d16547a5bb8007fd169",
+      "sol/network.py": "d83dd33e4943dabea745a62b21ab95159bc82b17c79150ea8d6c1fdc1f1bfd9a"
+    },
+    "substitutions_reused_run": "v1_neighbourhoods_73__20261127T041737Z",
+    "substitutions_reused_sha256": "2dd5052b2e6bb9a7f457099eb7ebb8f23b4d663b3addc6b0f5777446046646aa",
+    "mutation_surface": "tools/mutation.py",
+    "mutation_py_sha256": "547d307f3eb88078164a190c19bbc24d2949a78e894765f202426204f049164c"
+  },
+  "config_hash": "b16582f93b93e3716417d4a281e3c39c22649ca3e8760ab9f1e8be257649c03c",
+  "seed": 0,
+  "budget": {
+    "predictor_limit": null,
+    "predictor_calls": 30600,
+    "cache_hits": 1059,
+    "cache_hit_rate": 0.03345020373353549,
+    "llm_calls": 0,
+    "llm_prompt_tokens": 0,
+    "llm_completion_tokens": 0,
+    "llm_cached_tokens": 0,
+    "wall_clock_s": 28.375
+  },
+  "predictor_calls": 30600,
+  "cache_hits": 1059,
+  "llm_calls": 0,
+  "llm_prompt_tokens": 0,
+  "llm_completion_tokens": 0,
+  "llm_cached_tokens": 0,
+  "wall_clock_s": 28.375,
+  "model_versions": {
+    "solubility": "released-sol:f46c83954fdcdf45",
+    "nonfouling": "released-nf:e0c4bcd6d754a11d",
+    "hemolysis": "released-hemo:07121944381aa40f"
+  },
+  "git_sha": "25f4eaea80e6399331aff6aa5e6b2e704a16bfdd",
+  "git_branch": "t14-v1-predictor",
+  "git_dirty": true,
+  "git_dirty_hash": "22d9412679b7a924d5238d93eb9e7ea4cfe3a1bafc329eb4ecd8a3c9de375a86",
+  "git_dirty_hash_algo": "sha256(diff_bytes.strip() + b'\\n' + status_bytes.strip())/v2",
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "transformers": "5.24.1",
+    "numpy": "2.5.5"
+  },
+  "extra": {
+    "summary": {
+      "n_starts": 73,
+      "edit_types": [
+        "substitution",
+        "insertion",
+        "deletion"
+      ],
+      "round_budget_aggressive": 8,
+      "aggressive_proposer": "rule",
+      "aggressive_acceptance": "target_non_regression",
+      "aggressive_target_selection": "fixed_priority",
+      "n_candidates_total": 19236,
+      "n_feasible_total": 4737,
+      "pooled_base_rate_aggressive_space": 0.24625701809107922,
+      "per_start_base_rate_aggressive_space": 0.26864984475085074,
+      "per_start_base_rate_median": 0.26976744186046514,
+      "by_edit_type": {
+        "deletion": {
+          "n": 410,
+          "feasible": 65,
+          "rate": 0.15853658536585366
+        },
+        "insertion": {
+          "n": 10143,
+          "feasible": 2866,
+          "rate": 0.28255940057182294
+        },
+        "substitution": {
+          "n": 8683,
+          "feasible": 1806,
+          "rate": 0.207992629275596
+        }
+      },
+      "by_length_delta": {
+        "-1": {
+          "n": 410,
+          "feasible": 65,
+          "rate": 0.15853658536585366
+        },
+        "0": {
+          "n": 8683,
+          "feasible": 1806,
+          "rate": 0.207992629275596
+        },
+        "1": {
+          "n": 10143,
+          "feasible": 2866,
+          "rate": 0.28255940057182294
+        }
+      },
+      "starts_with_at_least_one_feasible": 73,
+      "per_start_rate_by_length": {
+        "4": {
+          "n_starts": 1,
+          "mean_rate": 0.48295454545454547
+        },
+        "5": {
+          "n_starts": 40,
+          "mean_rate": 0.3283681058312492
+        },
+        "6": {
+          "n_starts": 5,
+          "mean_rate": 0.30813233326071393
+        },
+        "7": {
+          "n_starts": 8,
+          "mean_rate": 0.27459291850244505
+        },
+        "8": {
+          "n_starts": 10,
+          "mean_rate": 0.13453588592215607
+        },
+        "9": {
+          "n_starts": 6,
+          "mean_rate": 0.10425324410598226
+        },
+        "11": {
+          "n_starts": 3,
+          "mean_rate": 0.09515884997566885
+        }
+      },
+      "note_length_delta_equals_type": "For a SINGLE edit, length_delta partitions the space exactly as edit_type does (-1 deletion, 0 substitution, +1 insertion), so the two groupings below are the same partition under two names, not independent evidence.",
+      "note_denominator": "pooled_base_rate_aggressive_space is the aggressive arm's denominator. The 0.208 figure is the substitution-only rate and applies to the conservative arm.",
+      "predictor_calls_this_run": 30600,
+      "cache_hits_this_run": 1059,
+      "substitutions_reused_from": "v1_neighbourhoods_73__20261127T041737Z"
+    },
+    "predictor": "released",
+    "hemolysis_scale": "prob",
+    "predictor_calls_this_run": 30600,
+    "cache_hits_this_run": 1059,
+    "notice": "Exhaustive enumeration, read-only with respect to every earlier run; substitutions are reused, not re-scored."
+  }
+}

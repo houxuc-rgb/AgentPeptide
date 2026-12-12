@@ -1,0 +1,68 @@
+{
+  "study": "Trivial polar and single-residue control, preregistered before any study predictor evaluation",
+  "readout_1": "No homopolymer construct and no fixed single-residue strategy reaches the existing random control mean of 49.9 recovered starts out of 73 under the same evaluation cap: within this control sweep, the endpoints are not trivially satisfiable; retain the C3 sentence as originally proposed, subject to the scope of the tested controls.",
+  "readout_2": "At least one homopolymer construct or fixed single-residue strategy reaches or exceeds the existing random control mean of 49.9 recovered starts out of 73 under the same evaluation cap: endpoints are partly trivially satisfiable; report that finding and qualify the C3 sentence accordingly.",
+  "benchmark": {
+    "mean_recovered_out_of_73": 49.9,
+    "source": "committed random control, 10 seeds",
+    "random_order_comparison": "compare each residue-policy mean over all 10 fixed seeds with 49.9, not the maximum seed",
+    "multiple_control_note": "Report all 20 residues and both position orders, not only the best; readouts concern this finite sweep."
+  },
+  "starts": 73,
+  "lengths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "residues": "ACDEFGHIKLMNPQRSTVWY",
+  "homopolymers": {
+    "count": 140,
+    "definition": "For every listed length and all 20 residues, score the homopolymer of that length; map its feasibility and margin back to each start of that length."
+  },
+  "fixed_policy": {
+    "residues": "all 20, no polarity or charge screening",
+    "order": [
+      "left_to_right",
+      "uniform_random_permutation"
+    ],
+    "random_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "left_to_right_replicates": 1,
+    "random_seed_derivation": "blake2b of domain|seed|seq_id|residue, digest_size=8, little endian integer; Python Random shuffle of initially valid positions",
+    "positions": "Each position is tried at most once; omit positions already carrying the target residue. Rejected moves advance to the next position.",
+    "acceptance": "import accept_candidate and choose_target from the feedback loop; feasible first, otherwise no newly failing property, strictly improve target",
+    "cap": "at most 5 distinct candidate evaluations per start, stop immediately on feasibility, and stop after three consecutive rejected candidates as in the random loop",
+    "weighting": "each of the 73 starts has equal weight; no-op proposals excluded"
+  },
+  "comparators": {
+    "luna": "compare separately with each of the 3 committed Luna runs and their per-start outcomes",
+    "claude": "compare separately with each of the 3 committed Claude runs and their per-start outcomes",
+    "outcomes": [
+      "feasibility",
+      "signed margin min(nf-threshold,sol-threshold,hem_threshold-hem)"
+    ],
+    "no_common_floor": "Do not combine the controllers into one comparator."
+  },
+  "compute": "Zero LLM calls; released predictor through PredictorProxy; fresh per-run caches; actual predictor forwards and cache hits reported. Batch scoring may be used; verify initial feasibility and disclose precision differences.",
+  "inputs_sha256": {
+    "data/starts_v1_73.json": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+    "experiments/config/harness_released.toml": "1c31621c024e20b0394388d12ba99518d367cc8da0f16bf262c555376bff54ac",
+    "experiments/config/checkpoints.toml": "4b191fb23051eec286d4f1d2bbc43d3007f9874131668d795a89d34c5ddc14a5",
+    "results/derived/margin_arms_v1.csv": "14dc3a9cf5a95b7dcad40e27d0c94e72911cf3a07a96f4640011783ae6858464",
+    "experiments/feedback_refine/analysis/cross_model_v1_73.json": "53d63cac60f3b194ec76042adc368354ae98bd2344c15df868286d21341d17d2"
+  }
+}

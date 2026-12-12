@@ -1,0 +1,430 @@
+{
+  "terminology": "independence check / proxy-robustness analysis; NOT an external validation metric (AUDIT 60.1)",
+  "what_this_leg_buys": "model-family independence, NOT data independence; these models share training data with the in-loop predictor and are among PeptideBERT's own baselines",
+  "provenance": {
+    "repo": "https://github.com/ur-whitelab/peptide-dashboard",
+    "commit": "b02d011a1ee64887e663730b66fdc2c1e92a0c43",
+    "doi": "10.1021/acs.jcim.2c01317",
+    "licence": "GPL-3.0 upstream; referenced, not vendored"
+  },
+  "mahlool_note": "the solubility model is reported to outperform the state of the art on short peptides, but its labels still come from PROSO II: it generalizes better to short sequences, it is not trained on short-sequence labels",
+  "model_mapping": {
+    "hemolysis": "hemo-rnn",
+    "nonfouling": "human-rnn",
+    "solubility": "sol-rnn"
+  },
+  "n_scored": 5978,
+  "spearman": {
+    "ALL POOLED": {
+      "nonfouling": {
+        "rho": 0.7058846237189705,
+        "p": 0.0,
+        "n": 5978
+      },
+      "hemolysis": {
+        "rho": 0.335890281441336,
+        "p": 1.388994732667779e-157,
+        "n": 5978
+      },
+      "solubility": {
+        "rho": 0.6251945999646357,
+        "p": 0.0,
+        "n": 5978
+      }
+    },
+    "starts": {
+      "nonfouling": {
+        "rho": 0.688633839318771,
+        "p": 1.6560330006145046e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.40808959644576087,
+        "p": 0.0003384878757589671,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.7295446131062571,
+        "p": 2.469554311695887e-13,
+        "n": 73
+      }
+    },
+    "terminal": {
+      "nonfouling": {
+        "rho": 0.7719548919995441,
+        "p": 1.1341203714046598e-231,
+        "n": 1168
+      },
+      "hemolysis": {
+        "rho": 0.36519623234683785,
+        "p": 3.6403750261269854e-38,
+        "n": 1168
+      },
+      "solubility": {
+        "rho": 0.635046304241973,
+        "p": 6.883102225761783e-133,
+        "n": 1168
+      }
+    },
+    "enumeration_feasible": {
+      "nonfouling": {
+        "rho": 0.6862114573682212,
+        "p": 0.0,
+        "n": 4737
+      },
+      "hemolysis": {
+        "rho": 0.32504628756170595,
+        "p": 5.4918883742941994e-117,
+        "n": 4737
+      },
+      "solubility": {
+        "rho": 0.6208060779968356,
+        "p": 0.0,
+        "n": 4737
+      }
+    },
+    "terminal:claude-sonnet-5-5": {
+      "nonfouling": {
+        "rho": 0.6786871318732346,
+        "p": 6.459040035108365e-31,
+        "n": 219
+      },
+      "hemolysis": {
+        "rho": 0.22591233057016685,
+        "p": 0.0007579581241114878,
+        "n": 219
+      },
+      "solubility": {
+        "rho": 0.6059498732568113,
+        "p": 2.435984526292587e-23,
+        "n": 219
+      }
+    },
+    "terminal:gpt-6-luna": {
+      "nonfouling": {
+        "rho": 0.7544596108505722,
+        "p": 1.4858698719784474e-41,
+        "n": 219
+      },
+      "hemolysis": {
+        "rho": 0.4112605973388155,
+        "p": 2.392654792201527e-10,
+        "n": 219
+      },
+      "solubility": {
+        "rho": 0.5894341571485455,
+        "p": 7.014181078974798e-22,
+        "n": 219
+      }
+    },
+    "terminal:random": {
+      "nonfouling": {
+        "rho": 0.7166936573744168,
+        "p": 4.6163913797743265e-116,
+        "n": 730
+      },
+      "hemolysis": {
+        "rho": 0.3917976424031965,
+        "p": 3.385708719954836e-28,
+        "n": 730
+      },
+      "solubility": {
+        "rho": 0.6453551231150587,
+        "p": 3.187953973768029e-87,
+        "n": 730
+      }
+    },
+    "  seed:fb_claude_v1_73_s0": {
+      "nonfouling": {
+        "rho": 0.6693457569072707,
+        "p": 9.555510299785344e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.17319469941224566,
+        "p": 0.14282965951717794,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.5999568054548541,
+        "p": 2.029004463511149e-08,
+        "n": 73
+      }
+    },
+    "  seed:fb_claude_v1_73_s1": {
+      "nonfouling": {
+        "rho": 0.6848389485375788,
+        "p": 2.362773447864515e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.23963346908552394,
+        "p": 0.04115683454880089,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6067814389732199,
+        "p": 1.2677681592674001e-08,
+        "n": 73
+      }
+    },
+    "  seed:fb_claude_v1_73_s2": {
+      "nonfouling": {
+        "rho": 0.6816302603973838,
+        "p": 3.177850759431621e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.2589781562384303,
+        "p": 0.02693815850061471,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6044057756386524,
+        "p": 1.4951422077906638e-08,
+        "n": 73
+      }
+    },
+    "  seed:fb_v1_73_s0": {
+      "nonfouling": {
+        "rho": 0.7768727631741332,
+        "p": 6.561785176794994e-16,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.3622115265950883,
+        "p": 0.001638365690684938,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.567814389732198,
+        "p": 1.6147320094489785e-07,
+        "n": 73
+      }
+    },
+    "  seed:fb_v1_73_s1": {
+      "nonfouling": {
+        "rho": 0.7226644452671851,
+        "p": 5.276917234189119e-13,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.455572010366531,
+        "p": 5.121978313311425e-05,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6316179192891522,
+        "p": 2.076470917986714e-09,
+        "n": 73
+      }
+    },
+    "  seed:fb_v1_73_s2": {
+      "nonfouling": {
+        "rho": 0.7610452918672099,
+        "p": 5.548882948918159e-15,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.41783907194866104,
+        "p": 0.00023490261224916477,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.5716709860545479,
+        "p": 1.273689229567077e-07,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s0": {
+      "nonfouling": {
+        "rho": 0.70893496235962,
+        "p": 2.2483935526952387e-12,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.40821300752807615,
+        "p": 0.0003369494904203109,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6645378254967297,
+        "p": 1.4497849014940634e-10,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s1": {
+      "nonfouling": {
+        "rho": 0.6642292977909418,
+        "p": 1.4887054949179444e-10,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.4494323090213502,
+        "p": 6.643824667872132e-05,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6993706034801926,
+        "p": 5.880393354410936e-12,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s2": {
+      "nonfouling": {
+        "rho": 0.7378440083919537,
+        "p": 9.57691066950364e-14,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.40287547821794406,
+        "p": 0.000409670356881159,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6023694927804517,
+        "p": 1.720383083853165e-08,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s3": {
+      "nonfouling": {
+        "rho": 0.8026348266074294,
+        "p": 1.3610222013408315e-17,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.4141675922497841,
+        "p": 0.0002698988550439162,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6210971245217822,
+        "p": 4.55581554287173e-09,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s4": {
+      "nonfouling": {
+        "rho": 0.6355979266938172,
+        "p": 1.5305693530872496e-09,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.3608231519190424,
+        "p": 0.0017124993926875291,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6699679131185982,
+        "p": 9.048602257220691e-11,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s5": {
+      "nonfouling": {
+        "rho": 0.6882019005306678,
+        "p": 1.7248663966810654e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.35733678884363823,
+        "p": 0.001912142159548143,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.6962236208811552,
+        "p": 8.00267604010534e-12,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s6": {
+      "nonfouling": {
+        "rho": 0.6801184746390226,
+        "p": 3.6493462441537705e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.45140688633839327,
+        "p": 6.113891386921261e-05,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.5476366777736642,
+        "p": 5.32592763898803e-07,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s7": {
+      "nonfouling": {
+        "rho": 0.7485190670122178,
+        "p": 2.6838209642294392e-14,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.32278168579538447,
+        "p": 0.005349164765431054,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.5697272615080835,
+        "p": 1.4360136852961998e-07,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s8": {
+      "nonfouling": {
+        "rho": 0.6793471553745527,
+        "p": 3.9150016930134625e-11,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.3331482167098606,
+        "p": 0.0039760851037483474,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.7228804146612366,
+        "p": 5.154410338765739e-13,
+        "n": 73
+      }
+    },
+    "  seed:rc_v1_73_s9": {
+      "nonfouling": {
+        "rho": 0.7779217573738123,
+        "p": 5.661183171460613e-16,
+        "n": 73
+      },
+      "hemolysis": {
+        "rho": 0.37424410712081946,
+        "p": 0.001107252693165683,
+        "n": 73
+      },
+      "solubility": {
+        "rho": 0.691071208194496,
+        "p": 1.3142926678872888e-11,
+        "n": 73
+      }
+    }
+  },
+  "prevalence_matched_thresholds": {
+    "nonfouling": {
+      "inloop_prevalence": 0.9529943124790899,
+      "matched_heldout_threshold": 0.7534722685813904,
+      "inloop_threshold": 0.5,
+      "higher_is_better": true
+    },
+    "solubility": {
+      "inloop_prevalence": 0.9974907995985279,
+      "matched_heldout_threshold": 0.20066054165363312,
+      "inloop_threshold": 0.5,
+      "higher_is_better": true
+    },
+    "hemolysis": {
+      "inloop_prevalence": 0.9958179993308799,
+      "matched_heldout_threshold": 0.9480161070823669,
+      "inloop_threshold": 0.5,
+      "higher_is_better": false
+    }
+  }
+}

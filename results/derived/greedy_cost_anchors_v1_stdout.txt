@@ -1,0 +1,4 @@
+random                   2.839726 evaluated candidates/start -> 49.900000 recovered starts
+single_shot_exhaustive   118.945205 evaluated candidates/start -> 70.000000 recovered starts
+luna                     1.324201 evaluated candidates/start -> 71.666667 recovered starts
+claude                   1.433790 evaluated candidates/start -> 73.000000 recovered starts

@@ -1,0 +1,168 @@
+==============================================================================
+FOUR DESCRIPTIVE TABLES OVER THE STORED RAW SCORES
+==============================================================================
+read-only: no model loaded, no predictor call, no LLM call, no runs/ write
+harness config: experiments/config/harness_released.toml
+
+==============================================================================
+GATES
+==============================================================================
+[PASS] input unchanged: results/derived/margin_v1_enumerations.csv
+        a44ba86a5dec001aacb3cce4b619c4610241df3d207e55cc32e77d028e3ef9cf
+[PASS] input unchanged: results/derived/margin_arms_v1.csv
+        14dc3a9cf5a95b7dcad40e27d0c94e72911cf3a07a96f4640011783ae6858464
+[PASS] input unchanged: results/derived/length_tables_a2.csv
+        e564051b108a5368924752bfd8c092194e2d28a4797a93f2433dd3a379ab23b1
+[PASS] input unchanged: data/starts_v1_73.json
+        a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039
+[PASS] thresholds from scoring.py are the pre-registered 0.50 on all three
+        {'sol_min': 0.5, 'nf_min': 0.5, 'hem_max': 0.5}
+[PASS] predictor/scale as released
+        ('released', 'prob')
+[PASS] enumeration is the 19,236-row union
+        19236
+[PASS] substitution rows == 8,683
+        8683
+[PASS] indel rows == 10,143 insertions + 410 deletions
+        (10143, 410)
+[PASS] union feasible == 4,737
+        4737
+[PASS] 73 starts
+        73
+[PASS] scoring.is_feasible reproduces stored_feasible on every row
+        0/19236 rows disagree
+[PASS] T1 rows sum to the 8,683 substitution candidates
+        8683
+[PASS] T3 reads the 1,168 committed arm rows
+        1168
+[PASS] T4 per-parent-length counts equal the committed length_tables_a2 T3 block
+        0 disagreements over 21 cells
+
+15/15 checks pass.
+
+==============================================================================
+T1  feasible rate of the SUBSTITUTION space by the residue REMOVED
+==============================================================================
+margin_v1.py:334 keys its per-residue table on the residue INTRODUCED (r['to']).
+This table keys on r['from'].  The two answer different questions and the
+manuscript's 'removing W' sentence needs this one.
+
+pooled substitution-space feasible rate (the baseline to compare against): 0.207993
+
+removed      n  feasible      rate
+----------------------------------------
+  W     836       413    0.4940
+  Q      19         9    0.4737
+  F     228       104    0.4561
+  V     171        76    0.4444
+  A     323       133    0.4118
+  I     228        87    0.3816
+  Y     209        79    0.3780
+  L     589       213    0.3616
+  E     988       193    0.1953
+  T     532        82    0.1541
+  R    1159       171    0.1475
+  G     646        85    0.1316
+  S     703        55    0.0782
+  D     570        41    0.0719
+  M      57         4    0.0702
+  C      19         1    0.0526
+  K    1349        60    0.0445
+  H       0         -         -   (never removed in this space)
+  N      19         0    0.0000
+  P      38         0    0.0000
+
+W specifically: 413 of 836 = 0.494019  (rounds to 0.49)
+highest from-residue rate: W at 0.494019
+is W the highest? yes
+
+two things to carry with this table, so the ranking is not over-read:
+  * 5 of the 19 residues that do occur are removed fewer than 100 times (C n=19, M n=57, N n=19, P n=38, Q n=19),
+    so their rates are noisy.  W is not one of them: n = 836.
+  * H never appears as a removed residue, because no start contains it;
+    that cell is absent, not zero.
+
+==============================================================================
+T2  raw predictor values over the 19,236-candidate enumeration
+==============================================================================
+quantiles are reported under BOTH conventions; the manuscript does not specify one.
+Agreement at four decimal places depends on the property and quantile:
+  _linear       = interpolate between order statistics (numpy default, R type 7)
+  _nearest_rank = the ceil(q*n)-th smallest value, no interpolation
+
+prop        n       min       max      mean    median   p90(lin)  med(near)  p90(near)
+----------------------------------------------------------------------------------------
+sol     19236  0.087725  0.986666  0.822935  0.910811  0.976760  0.910804  0.976761
+nf      19236  0.003598  0.970780  0.400072  0.384853  0.657328  0.384825  0.657361
+hem     19236  0.003452  0.751290  0.158420  0.093245  0.414015  0.093224  0.414015
+
+rounded to 4dp (linear / nearest-rank):
+  sol median 0.9108 / 0.9108; p90 0.9768 / 0.9768
+  nf  median 0.3849 / 0.3848; p90 0.6573 / 0.6574
+  hem median 0.0932 / 0.0932; p90 0.4140 / 0.4140
+
+the three the manuscript reports:
+  maximum hemolysis anywhere in the enumeration : 0.751290
+  solubility median                             : 0.910811 (linear) / 0.910804 (nearest-rank)
+  solubility p90                                : 0.976760 (linear) / 0.976761 (nearest-rank)
+
+==============================================================================
+T3  sd of the terminal margin per arm, feasible endpoints only
+==============================================================================
+margin_arms_v1.py emits no sd; this fills that gap and nothing else.
+Both divisors are given: a single reported 'sd' is ambiguous at this precision.
+
+--- claude-sonnet-5-5  (219 rows, 219 ended feasible, 0 did not)
+    run                        n      mean    median   sd(n-1)     sd(n)
+    fb_claude_v1_73_s0        73  0.124367  0.120986  0.077973  0.077437
+    fb_claude_v1_73_s1        73  0.115674  0.118934  0.075258  0.074741
+    fb_claude_v1_73_s2        73  0.113736  0.116288  0.076767  0.076240
+    POOLED                   219  0.117926  0.118934  0.076462  0.076287
+    per-seed sd(n-1) range: 0.075258 .. 0.077973
+
+--- gpt-6-luna  (219 rows, 215 ended feasible, 4 did not)
+    run                        n      mean    median   sd(n-1)     sd(n)
+    fb_v1_73_s0               70  0.113937  0.109856  0.081643  0.081058
+    fb_v1_73_s1               72  0.112042  0.107444  0.082799  0.082222
+    fb_v1_73_s2               73  0.115159  0.113584  0.084359  0.083779
+    POOLED                   215  0.113717  0.112724  0.082582  0.082390
+    per-seed sd(n-1) range: 0.081643 .. 0.084359
+
+--- random  (730 rows, 499 ended feasible, 231 did not)
+    run                        n      mean    median   sd(n-1)     sd(n)
+    rc_v1_73_s0               45  0.105749  0.095634  0.077681  0.076814
+    rc_v1_73_s1               45  0.103613  0.088528  0.068176  0.067414
+    rc_v1_73_s2               52  0.093778  0.076620  0.067897  0.067241
+    rc_v1_73_s3               56  0.100072  0.088602  0.076160  0.075477
+    rc_v1_73_s4               55  0.104843  0.085409  0.086727  0.085935
+    rc_v1_73_s5               48  0.104528  0.103505  0.070569  0.069830
+    rc_v1_73_s6               47  0.072415  0.050608  0.065399  0.064699
+    rc_v1_73_s7               50  0.095103  0.074185  0.073418  0.072680
+    rc_v1_73_s8               51  0.096467  0.091908  0.081813  0.081007
+    rc_v1_73_s9               50  0.078338  0.056155  0.063390  0.062753
+    POOLED                   499  0.095553  0.080669  0.073828  0.073753
+    per-seed sd(n-1) range: 0.063390 .. 0.086727
+
+==============================================================================
+T4  ins - sub feasible-rate difference by parent length, full precision
+==============================================================================
+parent   sub n/feas  sub rate      ins n/feas  ins rate      ins-sub       3dp   pre-round 3dp
+----------------------------------------------------------------------------------------------------
+     4     76/22     0.2894736842     96/63     0.6562500000  +0.3667763158  +0.367  +0.367
+     5   3800/921    0.2423684211   4600/1872   0.4069565217  +0.1645881007  +0.165  +0.165
+     6    570/145    0.2543859649    670/237    0.3537313433  +0.0993453784  +0.099  +0.100
+     7   1064/293    0.2753759398   1224/339    0.2769607843  +0.0015848445  +0.002  +0.002
+
+pre-rounding the two rates changes the answer at parent length:
+  parent 6: full precision -> +0.099, pre-rounded rates -> +0.100
+
+where the manuscript's +0.366 at parent 4 comes from, for the record:
+  full precision        : 0.6562500000 - 0.2894736842 = +0.3667763158 -> +0.367
+  the planning document records the parent-4 substitution rate as 0.290, which
+  AUDIT 61.3 already flags as a SECOND rounding of the 4dp value 0.2895; the 3dp
+  rounding of the full-precision rate is 0.289, not 0.290.
+  document path          : 0.656 - 0.290 = +0.366
+  so +0.366 is three roundings deep, and the full-precision answer is +0.367.
+
+wrote results/derived/raw_score_tables_v1_results.json
+wrote results/derived/raw_score_tables_v1.csv

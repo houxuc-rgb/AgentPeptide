@@ -1,0 +1,73 @@
+=== sanity gate vs AUDIT 44 pins ===
+starts                73   expect     73
+candidates         19236   expect  19236
+feasible @0.50      4737   expect   4737
+by type           {'substitution': 8683, 'insertion': 10143, 'deletion': 410}
+  expect          {'substitution': 8683, 'insertion': 10143, 'deletion': 410}
+GATE: PASS
+
+=== paired per-start sweep (73 starts) ===
+    t  N_sub_empty  N_rescued  N_full_empty  N_both_empty  pooled_sub  pooled_full
+ 0.30            4          4             0             0      0.4471       0.5137
+ 0.35            1          1             0             0      0.3969       0.4488
+ 0.40            0          0             0             0      0.3407       0.3800
+ 0.45            1          1             0             0      0.2786       0.3157
+ 0.50            3          3             0             0      0.2080       0.2463
+ 0.55            7          4             3             3      0.1554       0.1807
+ 0.60           12          4             8             8      0.1197       0.1285
+
+=== rescued start ids (substitution empty, sub+ins+del non-empty) ===
+t=0.30  n= 4  nf_58, nf_66, sol_18, sol_59
+t=0.35  n= 1  sol_59
+t=0.40  n= 0  (none)
+t=0.45  n= 1  hem_43
+t=0.50  n= 3  hem_43, hem_57, nf_22
+t=0.55  n= 4  hem_38, hem_43, hem_57, hem_62
+t=0.60  n= 4  hem_36, hem_38, hem_62, nf_64
+
+=== binding property, starts with NO feasible neighbour in the full space ===
+(counts the start's OWN failing properties at that t; a start may fail several)
+    t  n_starts   hem    nf   sol   hem_only  nf_only  sol_only  multi
+ 0.30         0     0     0     0          0        0         0      0
+ 0.35         0     0     0     0          0        0         0      0
+ 0.40         0     0     0     0          0        0         0      0
+ 0.45         0     0     0     0          0        0         0      0
+ 0.50         0     0     0     0          0        0         0      0
+ 0.55         3     0     3     1          0        2         0      1
+ 0.60         8     0     8     1          0        7         0      1
+
+=== length bias: feasible rate @0.50 by resulting length x operation ===
+ len   sub_n  sub_rate   ins_n  ins_rate   del_n  del_rate   all_n  all_rate
+   3       0         -       0         -       4    0.0000       4    0.0000
+   4      76    0.2895       0         -     179    0.1285     255    0.1765
+   5    3800    0.2424      96    0.6562      26    0.3077    3922    0.2529
+   6     570    0.2544    4600    0.4070      51    0.1961    5221    0.3882
+   7    1064    0.2754     670    0.3537      71    0.1408    1805    0.2992
+   8    1520    0.1618    1224    0.2770      48    0.0625    2792    0.2106
+   9    1026    0.0770    1720    0.1099       0         -    2746    0.0976
+  10       0         -    1146    0.1300      31    0.3548    1177    0.1359
+  11     627    0.1595       0         -       0         -     627    0.1595
+  12       0         -     687    0.0247       0         -     687    0.0247
+
+=== length bias controlled: parent length fixed, rate @0.50 by operation ===
+parent_len  n_starts   sub_n  sub_rate   ins_n  ins_rate   del_n  del_rate
+         4         1      76    0.2895      96    0.6562       4    0.0000
+         5        40    3800    0.2424    4600    0.4070     179    0.1285
+         6         5     570    0.2544     670    0.3537      26    0.3077
+         7         8    1064    0.2754    1224    0.2770      51    0.1961
+         8        10    1520    0.1618    1720    0.1099      71    0.1408
+         9         6    1026    0.0770    1146    0.1300      48    0.0625
+        11         3     627    0.1595     687    0.0247      31    0.3548
+
+=== mean score by resulting length (which property tracks length) ===
+ len       n  mean_sol   mean_nf  mean_hem
+   3       4    0.9480    0.5646    0.5930
+   4     255    0.9090    0.4886    0.4536
+   5    3922    0.8150    0.4138    0.3130
+   6    5221    0.8389    0.4651    0.2107
+   7    1805    0.7902    0.4247    0.1165
+   8    2792    0.7801    0.3807    0.0684
+   9    2746    0.7723    0.3193    0.0381
+  10    1177    0.8866    0.3306    0.0420
+  11     627    0.9462    0.3537    0.0394
+  12     687    0.9548    0.2915    0.0317

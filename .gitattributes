@@ -1,0 +1,9 @@
+# Preserve the exact bytes used by the published SHA-256 and Git blob records.
+/data/** -text
+/experiments/** -text
+/results/** -text
+/provenance/** -text
+/README.md -text
+/PREREGISTRATION.md -text
+/*.csv -text
+/.gitattributes -text

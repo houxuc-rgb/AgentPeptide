@@ -1,0 +1,11 @@
+PASS rc_v1_73_s0: 73 exact trajectories; feasible=45, evaluations=218
+PASS rc_v1_73_s1: 73 exact trajectories; feasible=45, evaluations=210
+PASS rc_v1_73_s2: 73 exact trajectories; feasible=52, evaluations=196
+PASS rc_v1_73_s3: 73 exact trajectories; feasible=56, evaluations=196
+PASS rc_v1_73_s4: 73 exact trajectories; feasible=55, evaluations=207
+PASS rc_v1_73_s5: 73 exact trajectories; feasible=48, evaluations=214
+PASS rc_v1_73_s6: 73 exact trajectories; feasible=47, evaluations=223
+PASS rc_v1_73_s7: 73 exact trajectories; feasible=50, evaluations=207
+PASS rc_v1_73_s8: 73 exact trajectories; feasible=51, evaluations=208
+PASS rc_v1_73_s9: 73 exact trajectories; feasible=50, evaluations=194
+PASS: 730 exact trajectory replays

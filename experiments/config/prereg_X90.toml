@@ -1,0 +1,67 @@
+# PRE-REGISTERED PRIMARY THRESHOLDS (X = 90) -- DRAFT, NOT ACTIVE until signed off (see PREREGISTRATION_X90.md).
+# Identical to harness.toml except sol_min_p / nf_min_p / hem_max_p.  Select with AGENTP_HARNESS_CONFIG; the
+# manifest records the path and sha256.  Do NOT edit after sign-off: any change makes later runs exploratory.
+# Rule (fixed on VAL of the released checkpoints, independent of any ES/agent result):
+#   hem: largest p-threshold t whose val sensitivity >= 90% (hemo-0328_1451);  pass: p <= hem_max_p
+#   nf : smallest t whose val specificity >= 90% (nf-0210_0959);                pass: p >= nf_min_p
+#   sol: left at 0 (vacuous, raw>=0.5) -- disclosed; sol X=90 (p>=0.7375) is a sensitivity analysis only.
+# Single source of truth for the hemolysis scale, pass thresholds and loop termination.
+# Read by experiments/harness/config.py; scoring.py and termination.py take EVERYTHING
+# from here.  Do not hard-code any of these values elsewhere.
+#
+# Changing a threshold or the canonical scale is an EXPERIMENTS.md section 6 decision
+# (needs PI sign-off) and must be recorded in AUDIT.md.
+
+[scoring]
+# Canonical hemolysis scale for the revision (AUDIT.md section 9.1, option A):
+#   "calibrated": piecewise-linear map of the raw sigmoid (raw 0.40->0, 0.55->0.5, 0.80->1.0).
+#                 All manuscript numbers are on this scale.  298/300 starts feasible (AUDIT 12.2).
+#   "raw":        the raw sigmoid.  Sensitivity analysis only.  0/300 starts feasible at 0.5.
+# Both stay selectable; a run's manifest records which one was used.  A run whose manifest has
+# no `hemolysis_scale` does not count.
+hemolysis_scale = "calibrated"
+
+# Pass thresholds, written in p units: p is the model's own output probability and the harness "raw" value is
+# sigmoid(p) (AUDIT 13.1).  Inclusive, as in the manuscript.  The harness-unit thresholds are DERIVED from these.
+#   sol:  pass if p >= sol_min_p        nf:  pass if p >= nf_min_p        hem: pass if p <= hem_max_p
+# Current values are the manuscript-era decisions re-expressed, NOT new thresholds:
+#   sol_min_p = nf_min_p = 0  <=> raw >= 0.5 (vacuous: raw is always >= 0.5, AUDIT 13.1)
+#   hem_max_p = ln(0.55/0.45) <=> raw <= 0.55 <=> calibrated hem <= 0.5 (also ~ the training positive rate 0.195, AUDIT 16)
+sol_min_p = 0.0
+nf_min_p = 0.49
+hem_max_p = 0.095
+# Hemolysis threshold on the RAW scale, used only when hemolysis_scale = "raw" (sensitivity analysis, AUDIT 12:
+# raw 0.5 is not a valid boundary, 0/300 starts feasible).  Kept so that analysis stays reproducible.
+hem_max_raw_scale = 0.5
+
+# Stricter gate used only by post-hoc analysis scripts; no agent ever used it (AUDIT 5).
+design_sol_min = 0.7
+design_nf_min = 0.6
+design_hem_max = 0.4
+
+[calibration]
+# Piecewise-linear map from the RAW hemolysis sigmoid to the calibrated scale (AUDIT 9, 16.1):
+#   raw_lo -> 0,  raw_mid -> 0.5,  raw_hi -> 1.0, clamped to [0, 1].
+# Hand-set constants from the pre-release code (tools/predict_hemolysis.py, uncommitted until 216a093);
+# the manuscript never disclosed them and no record of how they were chosen survives (AUDIT 9.2).
+# raw_mid = 0.55 is where hem_max = 0.5 falls on the raw scale (p ~ 0.20).  Changing any of these changes
+# S and feasibility for every manuscript number: EXPERIMENTS.md section 6 decision, needs PI sign-off.
+hem_raw_lo = 0.40
+hem_raw_mid = 0.55
+hem_raw_hi = 0.80
+
+[termination]
+# Round = one evaluated MUTATION proposal (llm_mutate_sequence / esm2_mutate_sequence followed by
+# the three predictions).  Generation proposals do not consume this budget.
+# conservative: manuscript Methods / REFINE-EXISTING prompt, "up to 5 mutation rounds".
+max_rounds_conservative = 5
+# aggressive: refine_pipeline.py MAX_ROUNDS (AUDIT section 1).  Configured separately.
+max_rounds_aggressive = 8
+
+# NEW in the revision (never stated in the manuscript; must be disclosed as added behaviour).
+# Parameters were fixed a priori from the definitions, not tuned on the pilot outcome.
+# Stop when this many proposals re-visit an already-evaluated sequence (cycle).
+revisit_limit = 1
+# Stop when this many consecutive evaluated candidates fail to strictly improve the best S.
+# 3 mirrors the existing `max_stalls = 3` nudge limit in server.py.
+no_progress_patience = 3

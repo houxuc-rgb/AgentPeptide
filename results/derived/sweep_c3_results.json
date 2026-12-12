@@ -1,0 +1,690 @@
+{
+  "gate_checks": [
+    {
+      "check": "starts_file sha256 == a96fb02e...4039",
+      "pass": true,
+      "detail": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039"
+    },
+    {
+      "check": "both manifests pin the same starts_file_sha256",
+      "pass": true,
+      "detail": {
+        "neigh": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039",
+        "agg": "a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039"
+      }
+    },
+    {
+      "check": "identical predictor checkpoints across both runs",
+      "pass": true,
+      "detail": "9/9 sha256 equal"
+    },
+    {
+      "check": "identical model_versions",
+      "pass": true,
+      "detail": {
+        "solubility": "released-sol:f46c83954fdcdf45",
+        "nonfouling": "released-nf:e0c4bcd6d754a11d",
+        "hemolysis": "released-hemo:07121944381aa40f"
+      }
+    },
+    {
+      "check": "hemolysis on the same scale in both runs",
+      "pass": true,
+      "detail": {
+        "neigh": "prob",
+        "agg": "prob"
+      }
+    },
+    {
+      "check": "llm_calls == 0 in both runs",
+      "pass": true,
+      "detail": {
+        "neigh": 0,
+        "agg": 0
+      }
+    },
+    {
+      "check": "enumeration ran at the pre-registered 0.5/0.5/0.5",
+      "pass": true,
+      "detail": {
+        "sol_min": 0.5,
+        "nf_min": 0.5,
+        "hem_max": 0.5
+      }
+    },
+    {
+      "check": "aggressive run declares reuse of this substitution enumeration",
+      "pass": true,
+      "detail": "v1_neighbourhoods_73__20261127T041737Z"
+    },
+    {
+      "check": "substitution candidates == 8,683",
+      "pass": true,
+      "detail": 8683
+    },
+    {
+      "check": "substitution + insertion/deletion == 19,236",
+      "pass": true,
+      "detail": {
+        "sub": 8683,
+        "indel": 10553,
+        "union": 19236
+      }
+    },
+    {
+      "check": "edits.jsonl holds only insertion/deletion rows",
+      "pass": true,
+      "detail": {
+        "insertion": 10143,
+        "deletion": 410
+      }
+    },
+    {
+      "check": "73 starts in the substitution space",
+      "pass": true,
+      "detail": 73
+    },
+    {
+      "check": "identical start set in both spaces",
+      "pass": true,
+      "detail": "73 shared"
+    },
+    {
+      "check": "recomputed gate reproduces stored feasible flag (re-thresholding valid)",
+      "pass": true,
+      "detail": "0/19236 rows disagree"
+    },
+    {
+      "check": "substitution feasible at 0.5 == 1,806",
+      "pass": true,
+      "detail": 1806
+    },
+    {
+      "check": "variable-length feasible at 0.5 == 4,737",
+      "pass": true,
+      "detail": 4737
+    }
+  ],
+  "base": {
+    "sol": 0.5,
+    "nf": 0.5,
+    "hem": 0.5
+  },
+  "grid": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "cap": 5,
+  "n_starts": 73,
+  "sweeps": {
+    "H": {
+      "property": "hem",
+      "direction": "tightening hemolysis = LOWERING t_hem",
+      "points": [
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.8
+          },
+          "sub_pooled_rate": 0.23471150524012438,
+          "sub_per_start_mean": 0.2540681300594783,
+          "var_pooled_rate": 0.2643480973175296,
+          "var_per_start_mean": 0.29161605511089095,
+          "sub_feasible": 2038,
+          "var_feasible": 5085,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 47.51334102413001,
+          "rand5_var": 49.27951744967298,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.8,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.7
+          },
+          "sub_pooled_rate": 0.23471150524012438,
+          "sub_per_start_mean": 0.2540681300594783,
+          "var_pooled_rate": 0.2643480973175296,
+          "var_per_start_mean": 0.29161605511089095,
+          "sub_feasible": 2038,
+          "var_feasible": 5085,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 47.51334102413001,
+          "rand5_var": 49.27951744967298,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.7,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.6
+          },
+          "sub_pooled_rate": 0.23229298629505932,
+          "sub_per_start_mean": 0.25075161960526055,
+          "var_pooled_rate": 0.262372634643377,
+          "var_per_start_mean": 0.28903421610705,
+          "sub_feasible": 2017,
+          "var_feasible": 5047,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 47.44404764417125,
+          "rand5_var": 49.253698174787715,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.6,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.207992629275596,
+          "sub_per_start_mean": 0.21942501542357346,
+          "var_pooled_rate": 0.24625701809107922,
+          "var_per_start_mean": 0.26864984475085074,
+          "sub_feasible": 1806,
+          "var_feasible": 4737,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 46.1931281866194,
+          "rand5_var": 48.84770866043323,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.5,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.4
+          },
+          "sub_pooled_rate": 0.17321202349418405,
+          "sub_per_start_mean": 0.1754383363972405,
+          "var_pooled_rate": 0.2112185485547931,
+          "var_per_start_mean": 0.22505676200009722,
+          "sub_feasible": 1504,
+          "var_feasible": 4063,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 40.17357414327304,
+          "rand5_var": 45.6714288144206,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.4,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.3
+          },
+          "sub_pooled_rate": 0.1441897961534032,
+          "sub_per_start_mean": 0.14008539925987654,
+          "var_pooled_rate": 0.17711582449573715,
+          "var_per_start_mean": 0.18336638284695622,
+          "sub_feasible": 1252,
+          "var_feasible": 3407,
+          "N_sub_empty": 8,
+          "N_rescued": 8,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 65,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 33.00212372921999,
+          "rand5_var": 39.32607161095895,
+          "binds": {
+            "hem": 4,
+            "hem+nf": 1,
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.3,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.2
+          },
+          "sub_pooled_rate": 0.11044569849130485,
+          "sub_per_start_mean": 0.10110524339075168,
+          "var_pooled_rate": 0.1433770014556041,
+          "var_per_start_mean": 0.14389258281519526,
+          "sub_feasible": 959,
+          "var_feasible": 2758,
+          "N_sub_empty": 13,
+          "N_rescued": 11,
+          "N_both_empty": 2,
+          "ceiling_d1_sub": 60,
+          "ceiling_d1_var": 71,
+          "rand5_sub": 25.075349993539756,
+          "rand5_var": 32.77566875866506,
+          "binds": {
+            "hem": 8,
+            "hem+nf": 2,
+            "nf": 3
+          },
+          "moved": "hem",
+          "value": 0.2,
+          "informative": true
+        }
+      ]
+    },
+    "N": {
+      "property": "nf",
+      "direction": "tightening nonfouling = RAISING t_nf",
+      "points": [
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.2,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.6942301048024876,
+          "sub_per_start_mean": 0.6791934953614839,
+          "var_pooled_rate": 0.7543148263672281,
+          "var_per_start_mean": 0.7503892876340529,
+          "sub_feasible": 6028,
+          "var_feasible": 14510,
+          "N_sub_empty": 0,
+          "N_rescued": 0,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 73,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 70.44103146493025,
+          "rand5_var": 71.31118282719541,
+          "binds": {},
+          "moved": "nf",
+          "value": 0.2,
+          "informative": false
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.3,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.5399055625935737,
+          "sub_per_start_mean": 0.5323505942107241,
+          "var_pooled_rate": 0.599396964025785,
+          "var_per_start_mean": 0.6046410344384603,
+          "sub_feasible": 4688,
+          "var_feasible": 11530,
+          "N_sub_empty": 0,
+          "N_rescued": 0,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 73,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 67.45506365019061,
+          "rand5_var": 69.03467384525244,
+          "binds": {},
+          "moved": "nf",
+          "value": 0.3,
+          "informative": false
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.4,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.376943452723713,
+          "sub_per_start_mean": 0.38005318401857696,
+          "var_pooled_rate": 0.41437928883343733,
+          "var_per_start_mean": 0.4306296046486823,
+          "sub_feasible": 3273,
+          "var_feasible": 7971,
+          "N_sub_empty": 0,
+          "N_rescued": 0,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 73,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 60.87297448033233,
+          "rand5_var": 61.955784881162344,
+          "binds": {},
+          "moved": "nf",
+          "value": 0.4,
+          "informative": false
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.207992629275596,
+          "sub_per_start_mean": 0.21942501542357346,
+          "var_pooled_rate": 0.24625701809107922,
+          "var_per_start_mean": 0.26864984475085074,
+          "sub_feasible": 1806,
+          "var_feasible": 4737,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 46.1931281866194,
+          "rand5_var": 48.84770866043323,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "nf",
+          "value": 0.5,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.6,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.1066451687204883,
+          "sub_per_start_mean": 0.11979791217354303,
+          "var_pooled_rate": 0.12253067165730921,
+          "var_per_start_mean": 0.1420887540452926,
+          "sub_feasible": 926,
+          "var_feasible": 2357,
+          "N_sub_empty": 12,
+          "N_rescued": 4,
+          "N_both_empty": 8,
+          "ceiling_d1_sub": 61,
+          "ceiling_d1_var": 65,
+          "rand5_sub": 29.419527368398544,
+          "rand5_var": 30.47504339350096,
+          "binds": {
+            "nf": 12
+          },
+          "moved": "nf",
+          "value": 0.6,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.7,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.05401358977311989,
+          "sub_per_start_mean": 0.06494403817763587,
+          "var_pooled_rate": 0.05874402162611769,
+          "var_per_start_mean": 0.0707608421576934,
+          "sub_feasible": 469,
+          "var_feasible": 1130,
+          "N_sub_empty": 27,
+          "N_rescued": 5,
+          "N_both_empty": 22,
+          "ceiling_d1_sub": 46,
+          "ceiling_d1_var": 51,
+          "rand5_sub": 17.30869622298345,
+          "rand5_var": 16.2406320458736,
+          "binds": {
+            "nf": 27
+          },
+          "moved": "nf",
+          "value": 0.7,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.8,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.022112173212023495,
+          "sub_per_start_mean": 0.027476224808596836,
+          "var_pooled_rate": 0.026876689540445,
+          "var_per_start_mean": 0.033118030271221066,
+          "sub_feasible": 192,
+          "var_feasible": 517,
+          "N_sub_empty": 46,
+          "N_rescued": 6,
+          "N_both_empty": 40,
+          "ceiling_d1_sub": 27,
+          "ceiling_d1_var": 33,
+          "rand5_sub": 7.824110743522424,
+          "rand5_var": 8.036213202649607,
+          "binds": {
+            "nf": 46
+          },
+          "moved": "nf",
+          "value": 0.8,
+          "informative": true
+        }
+      ]
+    },
+    "S": {
+      "property": "sol",
+      "direction": "tightening solubility = RAISING t_sol",
+      "points": [
+        {
+          "thresholds": {
+            "sol": 0.2,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.22837728895543016,
+          "sub_per_start_mean": 0.2426013924391718,
+          "var_pooled_rate": 0.26621958827199,
+          "var_per_start_mean": 0.29124585404205283,
+          "sub_feasible": 1983,
+          "var_feasible": 5121,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 47.23308172512514,
+          "rand5_var": 49.72119570651312,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "sol",
+          "value": 0.2,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.3,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.22307958079004953,
+          "sub_per_start_mean": 0.2364490252197534,
+          "var_pooled_rate": 0.2626325639426076,
+          "var_per_start_mean": 0.28718081408669655,
+          "sub_feasible": 1937,
+          "var_feasible": 5052,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 47.15625506057095,
+          "rand5_var": 49.682003171281764,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "sol",
+          "value": 0.3,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.4,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.21409651042266498,
+          "sub_per_start_mean": 0.22606089736587212,
+          "var_pooled_rate": 0.25332709503015177,
+          "var_per_start_mean": 0.2765022392486564,
+          "sub_feasible": 1859,
+          "var_feasible": 4873,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 46.80210098152724,
+          "rand5_var": 49.41168688799756,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "sol",
+          "value": 0.4,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.5,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.207992629275596,
+          "sub_per_start_mean": 0.21942501542357346,
+          "var_pooled_rate": 0.24625701809107922,
+          "var_per_start_mean": 0.26864984475085074,
+          "sub_feasible": 1806,
+          "var_feasible": 4737,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 46.1931281866194,
+          "rand5_var": 48.84770866043323,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "sol",
+          "value": 0.5,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.6,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.20016123459633767,
+          "sub_per_start_mean": 0.21122872561228725,
+          "var_pooled_rate": 0.23804325223539197,
+          "var_per_start_mean": 0.2597795547028465,
+          "sub_feasible": 1738,
+          "var_feasible": 4579,
+          "N_sub_empty": 3,
+          "N_rescued": 3,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 70,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 45.04497280794862,
+          "rand5_var": 47.99697289498264,
+          "binds": {
+            "nf": 3
+          },
+          "moved": "sol",
+          "value": 0.6,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.7,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.18945065069676378,
+          "sub_per_start_mean": 0.200574807712515,
+          "var_pooled_rate": 0.22629444791016842,
+          "var_per_start_mean": 0.2477727475804426,
+          "sub_feasible": 1645,
+          "var_feasible": 4353,
+          "N_sub_empty": 4,
+          "N_rescued": 4,
+          "N_both_empty": 0,
+          "ceiling_d1_sub": 69,
+          "ceiling_d1_var": 73,
+          "rand5_sub": 43.303570221733644,
+          "rand5_var": 46.16951401251994,
+          "binds": {
+            "nf": 3,
+            "nf+sol": 1
+          },
+          "moved": "sol",
+          "value": 0.7,
+          "informative": true
+        },
+        {
+          "thresholds": {
+            "sol": 0.8,
+            "nf": 0.5,
+            "hem": 0.5
+          },
+          "sub_pooled_rate": 0.16802948289761604,
+          "sub_per_start_mean": 0.17862381150052384,
+          "var_pooled_rate": 0.2059679767103348,
+          "var_per_start_mean": 0.2268957343666584,
+          "sub_feasible": 1459,
+          "var_feasible": 3962,
+          "N_sub_empty": 6,
+          "N_rescued": 4,
+          "N_both_empty": 2,
+          "ceiling_d1_sub": 67,
+          "ceiling_d1_var": 71,
+          "rand5_sub": 39.92003572881925,
+          "rand5_var": 43.06268762239396,
+          "binds": {
+            "nf": 3,
+            "nf+sol": 3
+          },
+          "moved": "sol",
+          "value": 0.8,
+          "informative": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "unit": "evaluated candidate sequences per start, excluding the start",
+  "n_starts": 73,
+  "input_blobs_sha256": {
+    "experiments/feedback_refine/analysis/cross_model_v1_73.json": "53d63cac60f3b194ec76042adc368354ae98bd2344c15df868286d21341d17d2",
+    "results/derived/d4_budget_random_results.json": "febc6fa8df61e9677bce64d85167f0513ac2a1c1cf624f04e6124e455c31f394",
+    "results/derived/margin_v1_results.json": "fdcbfe7952fad2c5bff282c861ef08ada12bc7c4b34f97812570de77b417839c",
+    "results/derived/sweep_c3_results.json": "28527664c779e6782e53505f80843d89a1dae7a7101bb20db6730cd1f1de59be"
+  },
+  "points": {
+    "random": {
+      "x": 2.83972602739726,
+      "y": 49.9,
+      "seeds": 10
+    },
+    "single_shot_exhaustive": {
+      "x": 118.94520547945206,
+      "y": 70,
+      "scope": "one distance-1 substitution from the initial start; not a bound on moving-parent methods"
+    },
+    "luna": {
+      "x": 1.3242009132420092,
+      "y": 71.66666666666667,
+      "seeds": 3
+    },
+    "claude": {
+      "x": 1.4337899543378996,
+      "y": 73.0,
+      "seeds": 3
+    }
+  }
+}

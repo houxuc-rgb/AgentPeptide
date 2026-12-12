@@ -1,0 +1,38 @@
+==============================================================================
+D2 LEAKAGE CHECK ON THE PROMPTS ACTUALLY SENT
+==============================================================================
+Each prompt is rebuilt from the run's own records and its sha256 asserted against
+the digest stored in llm_responses.jsonl, so the inspected string is provably the
+one that was sent.  A reconstruction error fails the digest; it cannot pass.
+Thresholds and Target are permitted content; Target is the categorical residual
+leak declared in advance (AUDIT 57.2, 58.1 #5) and is reported as such.
+
+fb060_luna_blind_v1_73_s0          score-blind gpt-6-luna         prompts  127  digest-verified  127  findings 0
+   line kinds present: {'task': 127, 'current_sequence': 127, 'thresholds': 127, 'target': 127, 'history_blind': 127, 'retry_notes': 127, 'output_format': 127}
+
+fb060_luna_blind_v1_73_s1          score-blind gpt-6-luna         prompts  123  digest-verified  123  findings 0
+   line kinds present: {'task': 123, 'current_sequence': 123, 'thresholds': 123, 'target': 123, 'history_blind': 123, 'retry_notes': 123, 'output_format': 123}
+
+fb060_luna_blind_v1_73_s2          score-blind gpt-6-luna         prompts  126  digest-verified  126  findings 0
+   line kinds present: {'task': 126, 'current_sequence': 126, 'thresholds': 126, 'target': 126, 'history_blind': 126, 'retry_notes': 126, 'output_format': 126}
+
+fb060_claude_blind_v1_73_s0        score-blind claude-sonnet-5-5  prompts  148  digest-verified  148  findings 0
+   line kinds present: {'task': 148, 'current_sequence': 148, 'thresholds': 148, 'target': 148, 'history_blind': 148, 'retry_notes': 148, 'output_format': 148}
+
+fb060_claude_blind_v1_73_s1        score-blind claude-sonnet-5-5  prompts  141  digest-verified  141  findings 0
+   line kinds present: {'task': 141, 'current_sequence': 141, 'thresholds': 141, 'target': 141, 'history_blind': 141, 'retry_notes': 141, 'output_format': 141}
+
+fb060_claude_blind_v1_73_s2        score-blind claude-sonnet-5-5  prompts  151  digest-verified  151  findings 0
+   line kinds present: {'task': 151, 'current_sequence': 151, 'thresholds': 151, 'target': 151, 'history_blind': 151, 'retry_notes': 151, 'output_format': 151}
+
+==============================================================================
+VERDICT
+==============================================================================
+prompts inspected: 816
+digest-verified:   816
+unverified:        0
+findings:          0
+
+CLEAN: no leakage of the ablated content in any prompt actually sent.
+
+wrote results/derived/d2_scoreblind_v1_results.json

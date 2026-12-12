@@ -1,0 +1,107 @@
+{
+  "runs": {
+    "fb060_luna_blind_v1_73_s0": {
+      "arm": "score-blind",
+      "controller": "gpt-6-luna",
+      "prompts": 127,
+      "digest_verified": 127,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 127,
+        "current_sequence": 127,
+        "thresholds": 127,
+        "target": 127,
+        "history_blind": 127,
+        "retry_notes": 127,
+        "output_format": 127
+      },
+      "findings": []
+    },
+    "fb060_luna_blind_v1_73_s1": {
+      "arm": "score-blind",
+      "controller": "gpt-6-luna",
+      "prompts": 123,
+      "digest_verified": 123,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 123,
+        "current_sequence": 123,
+        "thresholds": 123,
+        "target": 123,
+        "history_blind": 123,
+        "retry_notes": 123,
+        "output_format": 123
+      },
+      "findings": []
+    },
+    "fb060_luna_blind_v1_73_s2": {
+      "arm": "score-blind",
+      "controller": "gpt-6-luna",
+      "prompts": 126,
+      "digest_verified": 126,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 126,
+        "current_sequence": 126,
+        "thresholds": 126,
+        "target": 126,
+        "history_blind": 126,
+        "retry_notes": 126,
+        "output_format": 126
+      },
+      "findings": []
+    },
+    "fb060_claude_blind_v1_73_s0": {
+      "arm": "score-blind",
+      "controller": "claude-sonnet-5-5",
+      "prompts": 148,
+      "digest_verified": 148,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 148,
+        "current_sequence": 148,
+        "thresholds": 148,
+        "target": 148,
+        "history_blind": 148,
+        "retry_notes": 148,
+        "output_format": 148
+      },
+      "findings": []
+    },
+    "fb060_claude_blind_v1_73_s1": {
+      "arm": "score-blind",
+      "controller": "claude-sonnet-5-5",
+      "prompts": 141,
+      "digest_verified": 141,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 141,
+        "current_sequence": 141,
+        "thresholds": 141,
+        "target": 141,
+        "history_blind": 141,
+        "retry_notes": 141,
+        "output_format": 141
+      },
+      "findings": []
+    },
+    "fb060_claude_blind_v1_73_s2": {
+      "arm": "score-blind",
+      "controller": "claude-sonnet-5-5",
+      "prompts": 151,
+      "digest_verified": 151,
+      "digest_unverified": 0,
+      "line_kinds_seen": {
+        "task": 151,
+        "current_sequence": 151,
+        "thresholds": 151,
+        "target": 151,
+        "history_blind": 151,
+        "retry_notes": 151,
+        "output_format": 151
+      },
+      "findings": []
+    }
+  },
+  "clean": true
+}

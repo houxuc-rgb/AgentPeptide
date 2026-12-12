@@ -1,0 +1,155 @@
+==============================================================================
+#4 SCORE-BLIND ABLATION AT t_nf = 0.60 (D5)
+==============================================================================
+Two arms, two controllers, three seeds each: 12 runs.  The arms differ in one
+respect only -- the numeric predictor output is removed from what the controller
+sees.  The acceptance rule, the stopping rule, the target choice, the cap, the
+parser and the retry policy are unchanged and still use the predictor.
+Random floor: the EMPIRICAL arm (AUDIT 66).  The closed forms are diagnostics.
+Any distance-1 rate quoted below bounds single-shot exhaustive search only; this
+loop moves the parent on acceptance and is not bounded by it.
+
+analysis shell AGENTP_HARNESS_CONFIG = experiments/config/harness_released_nf060.toml
+
+==============================================================================
+PROVENANCE AND SINGLE-DIFFERENCE GATES
+==============================================================================
+[PASS] all 12 runs at the same thresholds
+        ['{"hem_max": 0.5, "nf_min": 0.6, "sol_min": 0.5}']
+[PASS] that threshold is sol 0.5 / nf 0.60 / hem 0.5
+        {"hem_max": 0.5, "nf_min": 0.6, "sol_min": 0.5}
+[PASS] all 12 runs pin the same starts file (a96fb02e...4039)
+        ['a96fb02ede19df9b52e5ffa84d5d55fbc13513fea14f192327fb97820a114039']
+[PASS] all runs contain each of the 73 starts exactly once
+        {'fb060_luna_v1_73_s0': 73, 'fb060_luna_v1_73_s1': 73, 'fb060_luna_v1_73_s2': 73, 'fb060_luna_blind_v1_73_s0': 73, 'fb060_luna_blind_v1_73_s1': 73, 'fb060_luna_blind_v1_73_s2': 73, 'fb060_claude_v1_73_s0': 73, 'fb060_claude_v1_73_s1_retry2': 73, 'fb060_claude_v1_73_s2': 73, 'fb060_claude_blind_v1_73_s0': 73, 'fb060_claude_blind_v1_73_s1': 73, 'fb060_claude_blind_v1_73_s2': 73}
+[PASS] score_blind is recorded true for exactly the 6 blind runs
+        {'blind_true': 6}
+[PASS] method_source_sha256 identical across all 12 (one optimizer.py for both arms)
+        ['7ab900ec1b84a8d1d8af6593b2cd1faae725caea16f00bdd9f73debdc1749a8b']
+[PASS] checkpoint hashes identical across all 12
+        1
+[PASS] served model matches requested model in every run
+        {'fb060_luna_v1_73_s0': 'gpt-6-luna', 'fb060_luna_v1_73_s1': 'gpt-6-luna', 'fb060_luna_v1_73_s2': 'gpt-6-luna', 'fb060_luna_blind_v1_73_s0': 'gpt-6-luna', 'fb060_luna_blind_v1_73_s1': 'gpt-6-luna', 'fb060_luna_blind_v1_73_s2': 'gpt-6-luna', 'fb060_claude_v1_73_s0': 'claude-sonnet-5-5', 'fb060_claude_v1_73_s1_retry2': 'claude-sonnet-5-5', 'fb060_claude_v1_73_s2': 'claude-sonnet-5-5', 'fb060_claude_blind_v1_73_s0': 'claude-sonnet-5-5', 'fb060_claude_blind_v1_73_s1': 'claude-sonnet-5-5', 'fb060_claude_blind_v1_73_s2': 'claude-sonnet-5-5'}
+[PASS] max k_i <= cap 5 in every run
+        {'max_k_seen': 5}
+[PASS] 0 start-sequence mismatches across all 438 paired peptide-seeds
+        {'luna_s0': 0, 'luna_s1': 0, 'luna_s2': 0, 'claude_s0': 0, 'claude_s1': 0, 'claude_s2': 0}
+[PASS] max |start-score difference| between the arms is 0.000e+00
+        0.000e+00
+
+11/11 gates pass.
+
+==============================================================================
+D5.1  FEASIBLE COUNT PER SEED, PER ARM, PER CONTROLLER (of 73)
+==============================================================================
+controller arm         s0     s1     s2      mean        sd
+-----------------------------------------------------------
+luna       scored      72     73     71     72.00      1.00
+luna       blind       71     72     72     71.67      0.58
+claude     scored      73     73     73     73.00      0.00
+claude     blind       72     73     73     72.67      0.58
+-----------------------------------------------------------
+random     floor   [34, 38, 41, 43, 38, 40, 24, 38, 34, 38]  mean 36.80  sd 5.29
+
+floor for D5 is the empirical 36.80 (AUDIT 66: empirical random arm, the D5 comparator).
+diagnostics only, NOT the baseline: per-start closed form 29.4195, pooled-p 31.4623
+
+==============================================================================
+D5.2  SCORED AGAINST SCORE-BLIND, PAIRED BY PEPTIDE, SEED AS REPLICATE
+==============================================================================
+the same three pairing schemes as the headline McNemar analysis.
+
+-- luna
+   (i)  consensus (majority of 3 seeds): scored 73, blind 72 of 73
+        scored-only 1, blind-only 0, p = 1
+   (ii) seed-index pairing
+        s0: scored-only  2, blind-only  1, p = 1
+        s1: scored-only  1, blind-only  0, p = 1
+        s2: scored-only  1, blind-only  2, p = 1
+   (iii) all 9 pairs: p from 0.5 to 1
+
+-- claude
+   (i)  consensus (majority of 3 seeds): scored 73, blind 73 of 73
+        scored-only 0, blind-only 0, p = 1
+   (ii) seed-index pairing
+        s0: scored-only  1, blind-only  0, p = 1
+        s1: scored-only  0, blind-only  0, p = 1
+        s2: scored-only  0, blind-only  0, p = 1
+   (iii) all 9 pairs: p from 1 to 1
+
+each arm against the empirical random floor (consensus of the 10 random seeds)
+   luna       scored  arm-only 42, random-only  0, p = 4.547e-13
+   luna       blind   arm-only 41, random-only  0, p = 9.095e-13
+   claude     scored  arm-only 42, random-only  0, p = 4.547e-13
+   claude     blind   arm-only 42, random-only  0, p = 4.547e-13
+
+==============================================================================
+D5.3  BOTH COST AXES PER ARM, AND Sigma k_i
+==============================================================================
+controller arm       llm_calls  pred_calls  cache_hits   Sigma k     max k   retries
+------------------------------------------------------------------------------------
+luna       scored          351        1707           3       351         5 {'invalid': 0, 'revisited': 0}
+luna       blind           376        1776           9       376         5 {'invalid': 0, 'revisited': 0}
+claude     scored          426        1800           9       384         5 {'invalid': 42, 'revisited': 0}
+claude     blind           440        1863           9       405         5 {'invalid': 35, 'revisited': 0}
+
+parse retries are counted separately from search calls: the 'invalid' column
+above is the parse/validation retry count, 'revisited' is the duplicate-proposal
+retry count, and neither is a search call.
+AUDIT 58.4 incidental count, rejections that are NOT predictor-derived:
+   luna       scored  non-predictor 0, predictor-derived 27
+   luna       blind   non-predictor 0, predictor-derived 36
+   claude     scored  non-predictor 0, predictor-derived 37
+   claude     blind   non-predictor 0, predictor-derived 41
+
+==============================================================================
+D5.4  FIRST-PROPOSAL FEASIBILITY AGAINST THE BASE RATE AT THIS THRESHOLD
+==============================================================================
+base rate at t_nf = 0.60: poolSUB 0.1066, meanSUB 0.1198
+controller arm            n feasible       rate   vs poolSUB   vs meanSUB
+-------------------------------------------------------------------------
+luna       scored       219      125     0.5708        5.35x        4.76x
+luna       blind        219      119     0.5434        5.10x        4.54x
+claude     scored       219      113     0.5160        4.84x        4.31x
+claude     blind        219      114     0.5205        4.88x        4.35x
+random     floor        730       80     0.1096        1.03x        0.91x
+
+==============================================================================
+D5.5  TERMINAL MARGINS PER ARM (Part B machinery, at the run's own thresholds)
+==============================================================================
+restricted to peptides that ended feasible; the non-feasible count is separate.
+controller arm      n_feas  n_infeas      mean_m        sd_m    median_m     mean_dm
+------------------------------------------------------------------------------------
+luna       scored      216         3    0.091530    0.060948    0.076561    0.310155
+luna       blind       215         4    0.097444    0.061103    0.090298    0.313417
+claude     scored      219         0    0.080982    0.060790    0.065582    0.297386
+claude     blind       218         1    0.083482    0.060484    0.066969    0.300637
+
+per-seed mean terminal margin, so the ordering is not read off a pooled value:
+   luna       scored  ['0.093401', '0.089641', '0.091576']
+   luna       blind   ['0.100179', '0.098647', '0.093544']
+   claude     scored  ['0.081775', '0.080737', '0.080433']
+   claude     blind   ['0.083258', '0.083588', '0.083596']
+
+==============================================================================
+D5.7  SERVED MODEL IDS, git_sha, AND model_id_pinned
+==============================================================================
+run                                requested          served             git_sha    dirty 
+------------------------------------------------------------------------------------------
+fb060_luna_v1_73_s0                gpt-6-luna         gpt-6-luna         55496b6d20 True  
+fb060_luna_v1_73_s1                gpt-6-luna         gpt-6-luna         55496b6d20 True  
+fb060_luna_v1_73_s2                gpt-6-luna         gpt-6-luna         55496b6d20 True  
+fb060_luna_blind_v1_73_s0          gpt-6-luna         gpt-6-luna         55496b6d20 True  
+fb060_luna_blind_v1_73_s1          gpt-6-luna         gpt-6-luna         00e14dfc70 True  
+fb060_luna_blind_v1_73_s2          gpt-6-luna         gpt-6-luna         00e14dfc70 True  
+fb060_claude_v1_73_s0              claude-sonnet-5-5  claude-sonnet-5-5  00e14dfc70 True  
+fb060_claude_v1_73_s1_retry2       claude-sonnet-5-5  claude-sonnet-5-5  962143bbe6 True  
+fb060_claude_v1_73_s2              claude-sonnet-5-5  claude-sonnet-5-5  962143bbe6 True  
+fb060_claude_blind_v1_73_s0        claude-sonnet-5-5  claude-sonnet-5-5  962143bbe6 True  
+fb060_claude_blind_v1_73_s1        claude-sonnet-5-5  claude-sonnet-5-5  962143bbe6 True  
+fb060_claude_blind_v1_73_s2        claude-sonnet-5-5  claude-sonnet-5-5  962143bbe6 True  
+
+model_id_pinned: {'fb060_luna_v1_73_s0': False, 'fb060_luna_v1_73_s1': False, 'fb060_luna_v1_73_s2': False, 'fb060_luna_blind_v1_73_s0': False, 'fb060_luna_blind_v1_73_s1': False, 'fb060_luna_blind_v1_73_s2': False, 'fb060_claude_v1_73_s0': False, 'fb060_claude_v1_73_s1_retry2': False, 'fb060_claude_v1_73_s2': False, 'fb060_claude_blind_v1_73_s0': False, 'fb060_claude_blind_v1_73_s1': False, 'fb060_claude_blind_v1_73_s2': False}
+
+wrote results/derived/d5_scoreblind_v1.csv
+wrote results/derived/d5_scoreblind_v1_results.json

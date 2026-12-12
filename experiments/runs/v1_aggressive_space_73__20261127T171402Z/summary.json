@@ -1,0 +1,87 @@
+{
+  "n_starts": 73,
+  "edit_types": [
+    "substitution",
+    "insertion",
+    "deletion"
+  ],
+  "round_budget_aggressive": 8,
+  "aggressive_proposer": "rule",
+  "aggressive_acceptance": "target_non_regression",
+  "aggressive_target_selection": "fixed_priority",
+  "n_candidates_total": 19236,
+  "n_feasible_total": 4737,
+  "pooled_base_rate_aggressive_space": 0.24625701809107922,
+  "per_start_base_rate_aggressive_space": 0.26864984475085074,
+  "per_start_base_rate_median": 0.26976744186046514,
+  "by_edit_type": {
+    "deletion": {
+      "n": 410,
+      "feasible": 65,
+      "rate": 0.15853658536585366
+    },
+    "insertion": {
+      "n": 10143,
+      "feasible": 2866,
+      "rate": 0.28255940057182294
+    },
+    "substitution": {
+      "n": 8683,
+      "feasible": 1806,
+      "rate": 0.207992629275596
+    }
+  },
+  "by_length_delta": {
+    "-1": {
+      "n": 410,
+      "feasible": 65,
+      "rate": 0.15853658536585366
+    },
+    "0": {
+      "n": 8683,
+      "feasible": 1806,
+      "rate": 0.207992629275596
+    },
+    "1": {
+      "n": 10143,
+      "feasible": 2866,
+      "rate": 0.28255940057182294
+    }
+  },
+  "starts_with_at_least_one_feasible": 73,
+  "per_start_rate_by_length": {
+    "4": {
+      "n_starts": 1,
+      "mean_rate": 0.48295454545454547
+    },
+    "5": {
+      "n_starts": 40,
+      "mean_rate": 0.3283681058312492
+    },
+    "6": {
+      "n_starts": 5,
+      "mean_rate": 0.30813233326071393
+    },
+    "7": {
+      "n_starts": 8,
+      "mean_rate": 0.27459291850244505
+    },
+    "8": {
+      "n_starts": 10,
+      "mean_rate": 0.13453588592215607
+    },
+    "9": {
+      "n_starts": 6,
+      "mean_rate": 0.10425324410598226
+    },
+    "11": {
+      "n_starts": 3,
+      "mean_rate": 0.09515884997566885
+    }
+  },
+  "note_length_delta_equals_type": "For a SINGLE edit, length_delta partitions the space exactly as edit_type does (-1 deletion, 0 substitution, +1 insertion), so the two groupings below are the same partition under two names, not independent evidence.",
+  "note_denominator": "pooled_base_rate_aggressive_space is the aggressive arm's denominator. The 0.208 figure is the substitution-only rate and applies to the conservative arm.",
+  "predictor_calls_this_run": 30600,
+  "cache_hits_this_run": 1059,
+  "substitutions_reused_from": "v1_neighbourhoods_73__20261127T041737Z"
+}
